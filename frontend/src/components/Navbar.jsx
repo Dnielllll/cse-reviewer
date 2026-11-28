@@ -331,11 +331,11 @@ export default function Navbar() {
           .bottom-nav-item.active::after {
             content: '';
             position: absolute;
-            top: 0;
+            bottom: 3px;
             width: 24px;
             height: 3px;
             background: #2563EB;
-            border-radius: 0 0 3px 3px;
+            border-radius: 9999px;
           }
         }
       `}</style>
