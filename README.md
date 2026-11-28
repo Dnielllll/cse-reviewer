@@ -39,7 +39,7 @@ Built with **React 19 (Vite)**, **Node.js (Express)**, and **MySQL / In-Memory M
 
 ### Database & Persistence
 - **Primary Database:** [MySQL 8.0+](https://www.mysql.com/) via [`mysql2/promise`](https://github.com/sidorares/node-mysql2) connection pools
-- **Fallback / Standalone Mode:** Embedded in-memory / JSON fallback with over **712 curated CSE questions and verified solutions**, allowing the frontend and backend to run seamlessly even without a live local MySQL instance.
+- **Fallback / Standalone Mode:** Embedded in-memory / JSON fallback with over **912 curated, subject-pure CSE questions and verified solutions**, allowing the frontend and backend to run seamlessly even without a live local MySQL instance.
 
 ---
 
@@ -54,7 +54,7 @@ Built with **React 19 (Vite)**, **Node.js (Express)**, and **MySQL / In-Memory M
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/your-username/cse-reviewer.git
+git clone https://github.com/Dnielllll/cse-reviewer.git
 cd cse-reviewer
 
 # Install root dependencies
@@ -144,8 +144,14 @@ The system covers both **Professional (2nd-Level Eligibility)** and **Sub-Profes
 - **Subject & Mock Mode (`/reviewers/:reviewerId/levels/:levelId/subjects`):** Select individual subjects or full simulation.
 - **Exam Interface (`/exam/:attemptId`):**
   - Timed examination countdown with automatic submission upon time expiry.
+  - Exit warning & auto-submit protection when navigating back or closing the tab mid-exam.
   - Question navigation palette with answered, unanswered, and flagged indicators.
   - State persistence across accidental browser refresh or navigation.
+- **Practice Mode (`/practice`) & All Questions (`/all-questions`):**
+  - Interactive Practice Setup to choose Reviewer Edition, Professional or Sub-Professional level, and Subject Area.
+  - **Practice Bookmarked Questions** mode to re-drill saved hard questions, plus built-in Scratchpad and Choice Eliminator tools.
+- **Past Exams & Weakest Subject Analytics (`/history`):**
+  - Performance Breakdown by Subject showing average accuracy and highlighting your weakest subject to focus on next.
 - **Scoring & Pass/Fail Analysis (`/results/:attemptId`):**
   - Score breakdown against the 80.00% CSC passing benchmark.
   - Detailed summary of correct, incorrect, and omitted questions.
