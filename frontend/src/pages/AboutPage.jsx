@@ -44,11 +44,11 @@ const FAQS = [
   },
   {
     q: 'Where does the question bank come from?',
-    a: 'All 712 items are compiled from verified civil service reviewer editions (2026–2027 syllabi), complete with mathematical solutions, grammar justifications, and statutory citations (1987 Constitution & RA 6713).'
+    a: 'All 912 items are compiled from verified civil service reviewer editions (2026–2027 syllabi), organized into subject-pure categories with mathematical solutions, grammar justifications, and statutory citations (1987 Constitution & RA 6713).'
   },
   {
     q: 'Is my test progress and history saved?',
-    a: 'Yes. All exam attempts, answers, bookmarks, and scratchpad notes are safely saved in your browser’s local storage. Your data stays on your device and is never uploaded to any remote server.'
+    a: 'Yes. All exam attempts, weakest-subject analytics, bookmarks, and scratchpad notes are safely saved in your browser’s local storage. Your data stays on your device and is never uploaded to any remote server.'
   },
   {
     q: 'Is this website affiliated with the Civil Service Commission (CSC)?',
@@ -184,23 +184,23 @@ export default function AboutPage() {
           <div className="capabilities-four-grid">
             <div className="capability-white-box">
               <div className="cap-number-pill">01</div>
-              <h4>Complete 712-Item Bank</h4>
-              <p>Calibrated across Numerical, Verbal, Analytical, and General Information sections with zero generic placeholders.</p>
+              <h4>912-Item Verified Bank</h4>
+              <p>Subject-pure questions across Verbal, Numerical, Analytical, Clerical, and General Information with zero generic placeholders.</p>
             </div>
             <div className="capability-white-box">
               <div className="cap-number-pill">02</div>
-              <h4>Instant Rationale Mode</h4>
-              <p>Reveal step-by-step math formulas, grammar explanations, and constitutional article citations immediately.</p>
+              <h4>Instant Rationale & Bookmarks</h4>
+              <p>Reveal step-by-step math solutions, grammar rules, and constitutional citations, and bookmark hard items for focused re-drills.</p>
             </div>
             <div className="capability-white-box">
               <div className="cap-number-pill">03</div>
-              <h4>Official CSC Scoring</h4>
-              <p>Simulates the official Civil Service Commission passing standard: 80% benchmark rating with clear passing diagnosis.</p>
+              <h4>Official CSC Simulation</h4>
+              <p>Timed mock exams calibrated to the 80% CSC passing benchmark, complete with exit protection and weakest-subject analytics.</p>
             </div>
             <div className="capability-white-box">
               <div className="cap-number-pill">04</div>
               <h4>Local-First Privacy</h4>
-              <p>No account required. All test histories, scores, and bookmarks are safely saved right inside your personal browser.</p>
+              <p>No account required. All test histories, scores, bookmarks, and scratchpad notes stay safely inside your browser.</p>
             </div>
           </div>
         </div>
