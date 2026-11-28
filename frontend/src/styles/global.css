@@ -452,3 +452,17 @@ input, textarea, select {
     display: none !important;
   }
 }
+
+/* Remove blue tap highlight on mobile when clicking links/buttons */
+a,
+button,
+.btn,
+.bottom-nav-item,
+.nav-btn {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible) {
+  outline: none;
+}
