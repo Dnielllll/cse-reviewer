@@ -331,7 +331,7 @@ export default function Navbar() {
           .bottom-nav-item.active::after {
             content: '';
             position: absolute;
-            bottom: 3px;
+            bottom: 0;
             width: 24px;
             height: 3px;
             background: #2563EB;
