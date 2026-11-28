@@ -1,0 +1,1320 @@
+  1. [Numerical Ability | Word Problems] If a clerk inspects 45 folders in 30 minutes, how many folders can the clerk inspect in 2 hours at the same constant rate?
+     Choices: ['150 folders', '180 folders', '200 folders', '240 folders'] | Corr: 180 folders
+     OrigExpl: Rate = 45 folders / 30 mins = 1.5 folders per minute. In 2 hours (120 mins): 120 × 1.5 = 180 folders.
+
+  2. [Numerical Ability | Word Problems] PSA : Statistics || COMELEC :
+     Choices: ['Elections', 'Health', 'Taxation', 'Infrastructure'] | Corr: Elections
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Elections.
+
+  3. [Numerical Ability | Word Problems] DPWH : Roads || DA :
+     Choices: ['Education', 'Agriculture', 'Justice', 'Elections'] | Corr: Agriculture
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Agriculture.
+
+  4. [Numerical Ability | Word Problems] Rice : Food || Tariff :
+     Choices: ['Harvest', 'Storage', 'Duty', 'Export'] | Corr: Duty
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Duty.
+
+  5. [Numerical Ability | Word Problems] Flood : Water || Drought :
+     Choices: ['Storm', 'Road', 'Shelter', 'Scarcity'] | Corr: Scarcity
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Scarcity.
+
+  6. [Numerical Ability | Word Problems] Audit : Accountability || Census :
+     Choices: ['Election', 'Population', 'Tax', 'Weather'] | Corr: Population
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Population.
+
+  7. [Numerical Ability | Word Problems] Vaccine : Immunity || Budget :
+     Choices: ['Disease', 'Election', 'Population', 'Allocation'] | Corr: Allocation
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Allocation.
+
+  8. [Numerical Ability | Word Problems] Inflation : Prices || Unemployment :
+     Choices: ['Jobs', 'Taxes', 'Imports', 'Exports'] | Corr: Jobs
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Jobs.
+
+  9. [Numerical Ability | Word Problems] Citizen : Government || Voter :
+     Choices: ['Court', 'Budget', 'Election', 'School'] | Corr: Election
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Election.
+
+ 10. [Numerical Ability | Word Problems] Senator : Senate || Mayor :
+     Choices: ['Province', 'Barangay', 'Court', 'City'] | Corr: City
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: City.
+
+ 11. [Numerical Ability | Word Problems] Province : Governor || Municipality :
+     Choices: ['Mayor', 'Senator', 'President', 'Judge'] | Corr: Mayor
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Mayor.
+
+ 12. [Numerical Ability | Word Problems] School : Principal || Hospital :
+     Choices: ['Director', 'Teacher', 'Patient', 'Lawyer'] | Corr: Director
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Director.
+
+ 13. [Numerical Ability | Word Problems] Law : Court || Ordinance :
+     Choices: ['Hospital', 'Local government', 'Bank', 'School'] | Corr: Local government
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Local government.
+
+ 14. [Numerical Ability | Word Problems] Constitution : Rights || Budget :
+     Choices: ['Elections', 'Citizens', 'Resources', 'Courts'] | Corr: Resources
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Resources.
+
+ 15. [Numerical Ability | Word Problems] Transparency : Openness || Accountability :
+     Choices: ['Silence', 'Speed', 'Privacy', 'Answerability'] | Corr: Answerability
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Answerability.
+
+ 16. [Numerical Ability | Word Problems] Resilience : Recovery || Mitigation :
+     Choices: ['Expansion', 'Reduction', 'Conflict', 'Collection'] | Corr: Reduction
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Reduction.
+
+ 17. [Numerical Ability | Word Problems] Archive : Records || Library :
+     Choices: ['Vehicles', 'Funds', 'Taxes', 'Books'] | Corr: Books
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Books.
+
+ 18. [Numerical Ability | Word Problems] Oath : Promise || Veto :
+     Choices: ['Reject', 'Approve', 'Measure', 'Report'] | Corr: Reject
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Reject.
+
+ 19. [Numerical Ability | Word Problems] Ballot : Vote || Census form :
+     Choices: ['Law', 'Tax', 'Data', 'Budget'] | Corr: Data
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Data.
+
+ 20. [Numerical Ability | Word Problems] Embargo : Trade || Evacuation order :
+     Choices: ['Revenue', 'Election', 'Education', 'Safety'] | Corr: Safety
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Safety.
+
+ 21. [Numerical Ability | Word Problems] Coast guard : Maritime || Fire bureau :
+     Choices: ['Fire', 'Roads', 'Schools', 'Taxes'] | Corr: Fire
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Fire.
+
+ 22. [Numerical Ability | Word Problems] GDP : Economy || CPI :
+     Choices: ['Prices', 'Jobs', 'Population', 'Elections'] | Corr: Prices
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Prices.
+
+ 23. [Numerical Ability | Word Problems] Export : Outbound || Import :
+     Choices: ['Local', 'Inbound', 'Domestic', 'Temporary'] | Corr: Inbound
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Inbound.
+
+ 24. [Numerical Ability | Word Problems] Complaint : Feedback || Audit finding :
+     Choices: ['Salary', 'Permit', 'Observation', 'Appointment'] | Corr: Observation
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Observation.
+
+ 25. [Numerical Ability | Word Problems] Subpoena : Attendance || Warrant :
+     Choices: ['Election', 'Budget', 'Payroll', 'Search'] | Corr: Search
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Search.
+
+ 26. [Numerical Ability | Word Problems] Mediator : Dispute || Auditor :
+     Choices: ['Conflict', 'Records', 'Policy', 'Weather'] | Corr: Records
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Records.
+
+ 27. [Numerical Ability | Word Problems] Digital ID : Identity || GIS :
+     Choices: ['Budget', 'Traffic', 'Election', 'Location'] | Corr: Location
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Location.
+
+ 28. [Numerical Ability | Word Problems] Cybersecurity : Data || Flood control :
+     Choices: ['Water', 'Rice', 'Taxes', 'Schools'] | Corr: Water
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Water.
+
+ 29. [Numerical Ability | Word Problems] Curriculum : Learning || Budget proposal :
+     Choices: ['Election result', 'Court decision', 'Spending plan', 'Weather report'] | Corr: Spending plan
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Spending plan.
+
+ 30. [Numerical Ability | Word Problems] NGO : Advocacy || Agency :
+     Choices: ['Product', 'Election', 'Storm', 'Service'] | Corr: Service
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Service.
+
+ 31. [Numerical Ability | Word Problems] Crisis : Response || Opportunity :
+     Choices: ['Action', 'Delay', 'Silence', 'Denial'] | Corr: Action
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Action.
+
+ 32. [Numerical Ability | Word Problems] Ethics : Conduct || Law :
+     Choices: ['Rule', 'Rumor', 'Opinion', 'Forecast'] | Corr: Rule
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Rule.
+
+ 33. [Numerical Ability | Word Problems] Quota : Limit || Tariff :
+     Choices: ['Wage', 'Tax', 'Vote', 'Grant'] | Corr: Tax
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Tax.
+
+ 34. [Numerical Ability | Word Problems] Election : Mandate || Audit :
+     Choices: ['Campaign', 'Promise', 'Finding', 'Budget'] | Corr: Finding
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Finding.
+
+ 35. [Numerical Ability | Word Problems] Headline : News || Indicator :
+     Choices: ['Opinion', 'Rumor', 'Policy', 'Data'] | Corr: Data
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Data.
+
+ 36. [Numerical Ability | Word Problems] Archive : Preserve || Dispose :
+     Choices: ['Publish', 'Discard', 'Vote', 'Measure'] | Corr: Discard
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Discard.
+
+ 37. [Numerical Ability | Word Problems] Pilot project : Test || Full rollout :
+     Choices: ['Stop', 'Hide', 'Audit', 'Scale'] | Corr: Scale
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Scale.
+
+ 38. [Numerical Ability | Word Problems] Benchmark : Standard || Target :
+     Choices: ['Goal', 'Penalty', 'Record', 'Complaint'] | Corr: Goal
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Goal.
+
+ 39. [Numerical Ability | Word Problems] Procurement : Purchase || Disbursement :
+     Choices: ['Election', 'Delivery', 'Payment', 'Complaint'] | Corr: Payment
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Payment.
+
+ 40. [Numerical Ability | Word Problems] Forecast : Future || Census :
+     Choices: ['Past', 'Road', 'Budget', 'Population'] | Corr: Population
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Population.
+
+ 41. [Numerical Ability | Word Problems] Appeal : Challenge || Petition :
+     Choices: ['Request', 'Approve', 'Punish', 'Ignore'] | Corr: Request
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Request.
+
+ 42. [Numerical Ability | Word Problems] Which pair has the same relationship as **verify : confirm**?
+     Choices: ['record : document', 'erase : preserve', 'approve : reject', 'budget : overspend'] | Corr: record : document
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: record : document.
+
+ 43. [Numerical Ability | Word Problems] Which pair has the same relationship as **scarce : abundant**?
+     Choices: ['official : lawful', 'public : civic', 'weak : strong', 'rapid : swift'] | Corr: weak : strong
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: weak : strong.
+
+ 44. [Numerical Ability | Word Problems] Which pair has the same relationship as **mitigate : lessen**?
+     Choices: ['observe : watch', 'aggravate : worsen', 'repair : fix', 'assist : help'] | Corr: aggravate : worsen
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: aggravate : worsen.
+
+ 45. [Numerical Ability | Word Problems] Which pair has the same relationship as **audit : accounts**?
+     Choices: ['election : voters', 'census : residents', 'budget : agencies', 'survey : respondents'] | Corr: survey : respondents
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: survey : respondents.
+
+ 46. [Numerical Ability | Word Problems] Which pair has the same relationship as **teacher : classroom**?
+     Choices: ['judge : courtroom', 'doctor : clinic', 'pilot : aircraft', 'farmer : field'] | Corr: doctor : clinic
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: doctor : clinic.
+
+ 47. [Numerical Ability | Word Problems] Which pair has the same relationship as **ballot : voter**?
+     Choices: ['license : driver', 'permit : applicant', 'receipt : buyer', 'passport : traveler'] | Corr: passport : traveler
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: passport : traveler.
+
+ 48. [Numerical Ability | Word Problems] Which pair has the same relationship as **flood : drainage**?
+     Choices: ['fire : extinguisher', 'drought : irrigation', 'heat : shade', 'quake : shelter'] | Corr: fire : extinguisher
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: fire : extinguisher.
+
+ 49. [Numerical Ability | Word Problems] Which pair has the same relationship as **GDP : output**?
+     Choices: ['census : population', 'budget : spending', 'CPI : prices', 'election : votes'] | Corr: CPI : prices
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: CPI : prices.
+
+ 50. [Numerical Ability | Word Problems] Which pair has the same relationship as **subpoena : witness**?
+     Choices: ['contract : parties', 'invoice : payment', 'memo : office', 'warrant : search'] | Corr: warrant : search
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: warrant : search.
+
+ 51. [Numerical Ability | Word Problems] Which pair has the same relationship as **tariff : import**?
+     Choices: ['tax : income', 'fare : transport', 'fee : service', 'rent : property'] | Corr: tax : income
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: tax : income.
+
+ 52. [Numerical Ability | Word Problems] Which pair has the same relationship as **north : south**?
+     Choices: ['east : west', 'public : private', 'formal : informal', 'inside : outside'] | Corr: east : west
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: east : west.
+
+ 53. [Numerical Ability | Word Problems] Which pair has the same relationship as **ethics : conduct**?
+     Choices: ['policy : implementation', 'budget : spending', 'law : compliance', 'data : analysis'] | Corr: law : compliance
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: law : compliance.
+
+ 54. [Numerical Ability | Word Problems] Which pair has the same relationship as **transparent : opaque**?
+     Choices: ['precise : vague', 'visible : hidden', 'legal : unlawful', 'stable : volatile'] | Corr: visible : hidden
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: visible : hidden.
+
+ 55. [Numerical Ability | Word Problems] Which pair has the same relationship as **expand : enlarge**?
+     Choices: ['strengthen : bolster', 'delay : postpone', 'select : choose', 'reduce : lessen'] | Corr: reduce : lessen
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: reduce : lessen.
+
+ 56. [Numerical Ability | Word Problems] Which pair has the same relationship as **commend : praise**?
+     Choices: ['question : ask', 'criticize : censure', 'assist : help', 'reject : refuse'] | Corr: criticize : censure
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: criticize : censure.
+
+ 57. [Numerical Ability | Word Problems] Which pair has the same relationship as **plant : seed**?
+     Choices: ['school : teacher', 'hospital : nurse', 'library : book', 'house : roof'] | Corr: house : roof
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: house : roof.
+
+ 58. [Numerical Ability | Word Problems] Which pair has the same relationship as **director : agency**?
+     Choices: ['principal : school', 'governor : province', 'mayor : city', 'captain : ship'] | Corr: principal : school
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: principal : school.
+
+ 59. [Numerical Ability | Word Problems] Which pair has the same relationship as **data : analysis**?
+     Choices: ['news : report', 'record : archive', 'evidence : conclusion', 'survey : statistic'] | Corr: evidence : conclusion
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: evidence : conclusion.
+
+ 60. [Numerical Ability | Word Problems] Which pair has the same relationship as **policy : goal**?
+     Choices: ['program : outcome', 'audit : finding', 'election : result', 'project : output'] | Corr: project : output
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: project : output.
+
+ 61. [Numerical Ability | Word Problems] Which pair has the same relationship as **poverty : deprivation**?
+     Choices: ['inflation : prices', 'unemployment : jobs', 'flood : overflow', 'drought : water'] | Corr: inflation : prices
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: inflation : prices.
+
+ 62. [Numerical Ability | Word Problems] Which pair has the same relationship as **justice : fairness**?
+     Choices: ['integrity : honesty', 'resilience : recovery', 'transparency : openness', 'accountability : answerability'] | Corr: integrity : honesty
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: integrity : honesty.
+
+ 63. [Numerical Ability | Word Problems] Which pair has the same relationship as **quarantine : isolation**?
+     Choices: ['mediation : compromise', 'arbitration : decision', 'evacuation : safety', 'inspection : compliance'] | Corr: evacuation : safety
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: evacuation : safety.
+
+ 64. [Numerical Ability | Word Problems] Which pair has the same relationship as **import : entry**?
+     Choices: ['migration : movement', 'export : shipment', 'commute : travel', 'delivery : arrival'] | Corr: export : shipment
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: export : shipment.
+
+ 65. [Numerical Ability | Word Problems] Which pair has the same relationship as **archive : preserve**?
+     Choices: ['publish : release', 'encrypt : protect', 'classify : organize', 'delete : remove'] | Corr: delete : remove
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: delete : remove.
+
+ 66. [Numerical Ability | Word Problems] Which pair has the same relationship as **agenda : topics**?
+     Choices: ['calendar : schedule', 'minutes : proceedings', 'roster : names', 'ledger : accounts'] | Corr: minutes : proceedings
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: minutes : proceedings.
+
+ 67. [Numerical Ability | Word Problems] Which pair has the same relationship as **parliament : lawmakers**?
+     Choices: ['cabinet : secretaries', 'agency : officials', 'board : directors', 'court : judges'] | Corr: court : judges
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: court : judges.
+
+ 68. [Numerical Ability | Word Problems] Which pair has the same relationship as **rice : staple**?
+     Choices: ['water : necessity', 'medicine : treatment', 'fuel : energy', 'data : information'] | Corr: water : necessity
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: water : necessity.
+
+ 69. [Numerical Ability | Word Problems] Which pair has the same relationship as **signal : alert**?
+     Choices: ['forecast : expectation', 'indicator : measure', 'warning : danger', 'headline : news'] | Corr: warning : danger
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: warning : danger.
+
+ 70. [Numerical Ability | Word Problems] Which pair has the same relationship as **review : assess**?
+     Choices: ['verify : confirm', 'validate : support', 'compare : distinguish', 'monitor : observe'] | Corr: monitor : observe
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: monitor : observe.
+
+ 71. [Numerical Ability | Word Problems] Which pair has the same relationship as **budget : allocation**?
+     Choices: ['inventory : stock', 'payroll : salaries', 'registry : entries', 'database : records'] | Corr: inventory : stock
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: inventory : stock.
+
+ 72. [Numerical Ability | Word Problems] Which pair has the same relationship as **coast : shoreline**?
+     Choices: ['river : channel', 'mountain : peak', 'valley : lowland', 'island : archipelago'] | Corr: river : channel
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: river : channel.
+
+ 73. [Numerical Ability | Word Problems] Which pair has the same relationship as **legislator : bill**?
+     Choices: ['court : judgment', 'auditor : report', 'executive : policy', 'voter : ballot'] | Corr: executive : policy
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: executive : policy.
+
+ 74. [Numerical Ability | Word Problems] Which pair has the same relationship as **public trust : accountability**?
+     Choices: ['tax revenue : programs', 'public office : service', 'tariff : protection', 'budget : priorities'] | Corr: public office : service
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: public office : service.
+
+ 75. [Numerical Ability | Word Problems] Which pair has the same relationship as **digitalization : automation**?
+     Choices: ['cybersecurity : protection', 'networking : connectivity', 'analytics : insight', 'digitization : conversion'] | Corr: digitization : conversion
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: digitization : conversion.
+
+ 76. [Numerical Ability | Word Problems] Which pair has the same relationship as **scarce : limited**?
+     Choices: ['fragile : delicate', 'plentiful : abundant', 'durable : lasting', 'urgent : immediate'] | Corr: plentiful : abundant
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: plentiful : abundant.
+
+ 77. [Numerical Ability | Word Problems] Which pair has the same relationship as **question : answer**?
+     Choices: ['complaint : response', 'risk : mitigation', 'need : provision', 'problem : solution'] | Corr: problem : solution
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: problem : solution.
+
+ 78. [Numerical Ability | Word Problems] Which pair has the same relationship as **paragraph : sentences**?
+     Choices: ['report : sections', 'database : tables', 'ledger : entries', 'library : shelves'] | Corr: report : sections
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: report : sections.
+
+ 79. [Numerical Ability | Word Problems] Which pair has the same relationship as **first : last**?
+     Choices: ['cause : effect', 'input : output', 'beginning : end', 'question : response'] | Corr: beginning : end
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: beginning : end.
+
+ 80. [Numerical Ability | Word Problems] Which pair has the same relationship as **CREATE MORE : investment**?
+     Choices: ['EO 105 : rice tariffs', 'RA 12066 : tax incentives', 'UNCLOS : maritime law', 'EO 94 : infrastructure'] | Corr: EO 94 : infrastructure
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: EO 94 : infrastructure.
+
+ 81. [Numerical Ability | Word Problems] Which pair has the same relationship as **public fund : accountability**?
+     Choices: ['law : violation', 'budget : shortage', 'election : rumor', 'public record : transparency'] | Corr: public record : transparency
+     OrigExpl: Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: public record : transparency.
+
+ 82. [Numerical Ability | Word Problems] Arrange the following agency names in alphabetical order. A. Commission on Higher Education B. Commission on Human Rights C. Commission on Elections D. Commission on Audit
+     Choices: ['CADB', 'DCAB', 'ACDB', 'BDCA'] | Corr: DCAB
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: DCAB.
+
+ 83. [Numerical Ability | Number Sequence] Arrange these public-service records alphabetically. A. Bureau of Internal Revenue B. Bureau of Customs C. Bureau of Immigration D. Bureau of Fire Protection
+     Choices: ['BCDA', 'BADC', 'DCBA', 'BDCA'] | Corr: BDCA
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: BDCA.
+
+ 84. [Numerical Ability | Word Problems] Arrange the names alphabetically. A. Santos, Andrea B. Santos, Antonio C. Santos, Angela D. Santos, Anabel
+     Choices: ['DACB', 'DABC', 'CBAD', 'ABCD'] | Corr: DACB
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: DACB.
+
+ 85. [Numerical Ability | Word Problems] Arrange the organizations alphabetically. A. Philippine Economic Zone Authority B. Philippine Statistics Authority C. Philippine Sports Commission D. Philippine Ports Authority
+     Choices: ['ABCD', 'DCAB', 'ADCB', 'ABDC'] | Corr: ADCB
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ADCB.
+
+ 86. [Numerical Ability | Word Problems] Arrange alphabetically. A. Rice Competitiveness Enhancement Fund B. Rice Tariffication Office C. Rice Exporters Association D. Rice Processing Center
+     Choices: ['ADCB', 'CADB', 'ACDB', 'CDAB'] | Corr: ACDB
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ACDB.
+
+ 87. [Numerical Ability | Word Problems] Arrange alphabetically. A. Independent Commission for Infrastructure B. Inter-Agency Group on Rice Tariff Adjustment C. Investment Promotion Agency D. Internal Revenue Service
+     Choices: ['ACBD', 'ABCD', 'BCAD', 'DCBA'] | Corr: ABCD
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ABCD.
+
+ 88. [Numerical Ability | Word Problems] Arrange the following school-related offices alphabetically. A. Department of Education B. Department of Finance C. Department of Health D. Department of Public Works and Highways
+     Choices: ['ACBD', 'BACD', 'ADBC', 'ABCD'] | Corr: ABCD
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ABCD.
+
+ 89. [Numerical Ability | Word Problems] Arrange alphabetically. A. Bangko Sentral ng Pilipinas B. Bureau of the Treasury C. Board of Investments D. Budget and Management Bureau
+     Choices: ['ACDB', 'ABCD', 'CADB', 'DCAB'] | Corr: ACDB
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ACDB.
+
+ 90. [Clerical Ability | Alphabetical Filing] Arrange the names alphabetically. A. Garcia, Miguel R. B. Garcia, Miguel A. C. Garcia, Miguel P. D. Garcia, Michael R.
+     Choices: ['DABC', 'DBCA', 'BDCA', 'DACB'] | Corr: DBCA
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: DBCA.
+
+ 91. [Clerical Ability | Alphabetical Filing] Arrange alphabetically. A. National Economic and Development Authority B. National Food Authority C. National Irrigation Administration D. National Power Corporation
+     Choices: ['BACD', 'ACBD', 'ABCD', 'DCBA'] | Corr: ABCD
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ABCD.
+
+ 92. [Clerical Ability | Alphabetical Filing] Arrange alphabetically. A. Manila Bulletin B. Manila Times C. Manila Water Company D. Manila Electric Company
+     Choices: ['ABCD', 'ACDB', 'DACB', 'ADBC'] | Corr: ADBC
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ADBC.
+
+ 93. [Clerical Ability | Alphabetical Filing] Arrange the surnames alphabetically. A. Dela Cruz, Paolo B. De Leon, Maria C. Del Rosario, Ana D. Delos Santos, Carlo
+     Choices: ['BACD', 'BCDA', 'ABCD', 'CBAD'] | Corr: BACD
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: BACD.
+
+ 94. [Clerical Ability | Alphabetical Filing] Arrange alphabetically. A. Department of Budget and Management B. Department of Social Welfare and Development C. Department of Science and Technology D. Department of Trade and Industry
+     Choices: ['ABCD', 'CABD', 'ACBD', 'BACD'] | Corr: ACBD
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ACBD.
+
+ 95. [Clerical Ability | Alphabetical Filing] Arrange alphabetically. A. Flood Control Project - North B. Flood Control Project - East C. Flood Control Project - Central D. Flood Control Project - West
+     Choices: ['BCAD', 'CBAD', 'ABCD', 'DCBA'] | Corr: CBAD
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: CBAD.
+
+ 96. [Clerical Ability | Alphabetical Filing] Arrange the following digital-service units alphabetically. A. Data Governance Unit B. Digital Services Division C. Digital Records Section D. Data Security Office
+     Choices: ['ABCD', 'DABC', 'ACBD', 'ADCB'] | Corr: ADCB
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ADCB.
+
+ 97. [Clerical Ability | Alphabetical Filing] Arrange alphabetically. A. Philippine Development Plan B. Philippine Health Insurance Corporation C. Philippine Identification System D. Philippine National Police
+     Choices: ['ACBD', 'BACD', 'ABCD', 'DCBA'] | Corr: ABCD
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ABCD.
+
+ 98. [Clerical Ability | Alphabetical Filing] Arrange alphabetically. A. Climate Change Commission B. Commission on Climate Change C. Climate Risk Assessment Unit D. Climate Finance Office
+     Choices: ['ABCD', 'ADCB', 'DACB', 'ACBD'] | Corr: ADCB
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ADCB.
+
+ 99. [Clerical Ability | Alphabetical Filing] Arrange the entries alphabetically. A. Executive Order No. 94 B. Executive Order No. 105 C. Executive Order No. 62 D. Executive Order No. 34
+     Choices: ['DACB', 'CDAB', 'ABCD', 'DCAB'] | Corr: DCAB
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: DCAB.
+
+100. [Clerical Ability | Alphabetical Filing] Arrange alphabetically. A. Aquino, Andrea B. Aquino, Andres C. Aquino, Andrew D. Aquino, Angela
+     Choices: ['DABC', 'DACB', 'ABCD', 'DBCA'] | Corr: DABC
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: DABC.
+
+101. [Clerical Ability | Alphabetical Filing] Arrange alphabetically. A. Office of Civil Defense B. Office of the Ombudsman C. Office of the President D. Office of the Solicitor General
+     Choices: ['ACBD', 'BACD', 'ABCD', 'DCBA'] | Corr: ABCD
+     OrigExpl: Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ABCD.
+
+102. [Clerical Ability | Alphabetical Filing] What is the introductory part of the 1987 Constitution called?
+     Choices: ['Preamble', 'Bill of Rights', 'Article I', 'Declaration'] | Corr: Preamble
+     OrigExpl: Philippine Constitution (1987): Preamble. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+103. [Clerical Ability | Alphabetical Filing] Under Article II, what form of government does the Philippines have?
+     Choices: ['Monarchic and federal', 'Republican and democratic', 'Parliamentary only', 'Unitary monarchy'] | Corr: Republican and democratic
+     OrigExpl: Philippine Constitution (1987): Republican and democratic. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+104. [Clerical Ability | Alphabetical Filing] The power of the State to take private property for public use upon payment of just compensation is called ____.
+     Choices: ['police power', 'taxation', 'eminent domain', 'judicial review'] | Corr: eminent domain
+     OrigExpl: General Information: eminent domain. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+105. [Clerical Ability | Alphabetical Filing] Which official issues a warrant of arrest or a search warrant under the Constitution?
+     Choices: ['Senator', 'Judge', 'President', 'Congressman'] | Corr: Judge
+     OrigExpl: Philippine Constitution (1987): Judge. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+106. [Clerical Ability | Alphabetical Filing] A foreigner may become a Filipino citizen through a legal process known as ____.
+     Choices: ['naturalization', 'extradition', 'repatriation only', 'plebiscite'] | Corr: naturalization
+     OrigExpl: General Information: naturalization. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+107. [Clerical Ability | Alphabetical Filing] The right to vote is known as ____.
+     Choices: ['naturalization', 'suffrage', 'amnesty', 'referendum'] | Corr: suffrage
+     OrigExpl: Human Rights: suffrage. The Universal Declaration of Human Rights (UDHR, 1948) and Philippine laws protect fundamental human rights and freedoms.
+
+108. [Clerical Ability | Alphabetical Filing] How many senators compose the Philippine Senate under the Constitution?
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution (1987): . The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+109. [Clerical Ability | Alphabetical Filing] What is the minimum age for a Senator?
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: General Information: . This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+110. [Clerical Ability | Alphabetical Filing] Which type of bill must originate exclusively in the House of Representatives?
+     Choices: ['Appropriation, revenue, tariff, and bills authorizing increase of public debt', 'Treaties', 'Judicial appointments', 'Amnesty proclamations'] | Corr: Appropriation, revenue, tariff, and bills authorizing increase of public debt
+     OrigExpl: General Information: Appropriation, revenue, tariff, and bills authorizing increase of public debt. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+111. [Clerical Ability | Alphabetical Filing] Members of the House of Representatives are elected primarily by ____.
+     Choices: ['district and party-list systems', 'regional appointment', 'Senate nomination', 'Presidential appointment'] | Corr: district and party-list systems
+     OrigExpl: General Information: district and party-list systems. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+112. [Verbal Ability | Reading Comprehension] Legislative power is vested in ____.
+     Choices: ['the President', 'Congress', 'the Supreme Court', 'the Cabinet'] | Corr: Congress
+     OrigExpl: General Information: Congress. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+113. [Verbal Ability | Reading Comprehension] Which person is qualified for election as President?
+     Choices: ['A 35-year-old naturalized citizen', 'A 38-year-old natural-born citizen', 'A 42-year-old natural-born citizen, registered voter, literate, resident for at least 10 years', 'A 45-year-old foreign-born naturalized citizen'] | Corr: A 42-year-old natural-born citizen, registered voter, literate, resident for at least 10 years
+     OrigExpl: General Information: A 42-year-old natural-born citizen, registered voter, literate, resident for at least 10 years. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+114. [Verbal Ability | Reading Comprehension] If the President is unable to discharge the powers and duties of office, who constitutionally succeeds first?
+     Choices: ['Senate President', 'Vice-President', 'House Speaker', 'Chief Justice'] | Corr: Vice-President
+     OrigExpl: Philippine Constitution (1987): Vice-President. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+115. [Verbal Ability | Reading Comprehension] A member of the Supreme Court must have been a member of the Philippine Bar for at least ____.
+     Choices: ['5 years', '10 years', '15 years', '20 years'] | Corr: 15 years
+     OrigExpl: Philippine Constitution (1987): 15 years. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+116. [Verbal Ability | Reading Comprehension] How many members are on the Supreme Court?
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: General Information: . This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+117. [Verbal Ability | Reading Comprehension] Which is one of the three Constitutional Commissions?
+     Choices: ['Commission on Human Rights', 'Civil Service Commission', 'National Economic Council', 'Commission on Natural Resources'] | Corr: Civil Service Commission
+     OrigExpl: Philippine Constitution (1987): Civil Service Commission. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+118. [Verbal Ability | Reading Comprehension] Which body has the sole power to initiate all cases of impeachment?
+     Choices: ['Senate', 'Supreme Court', 'House of Representatives', 'Ombudsman'] | Corr: House of Representatives
+     OrigExpl: General Information: House of Representatives. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+119. [Verbal Ability | Reading Comprehension] Which of the following is removable by impeachment?
+     Choices: ['A sitting mayor', 'A Senator', 'A Member of the Supreme Court', 'A barangay captain'] | Corr: A Member of the Supreme Court
+     OrigExpl: General Information: A Member of the Supreme Court. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+120. [Verbal Ability | Reading Comprehension] What is the national language of the Philippines?
+     Choices: ['Tagalog', 'Pilipino', 'Filipino', 'English'] | Corr: Filipino
+     OrigExpl: Philippine Constitution (1987): Filipino. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+121. [Verbal Ability | Reading Comprehension] Who may propose amendments to or revisions of the Constitution?
+     Choices: ['Congress or a constitutional convention, in the modes provided by the Constitution', 'The Supreme Court alone', 'The President alone', 'The Ombudsman'] | Corr: Congress or a constitutional convention, in the modes provided by the Constitution
+     OrigExpl: Philippine Constitution (1987): Congress or a constitutional convention, in the modes provided by the Constitution. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+122. [Verbal Ability | Reading Comprehension] A tax imposed on compensation income is generally called ____.
+     Choices: ['VAT', 'income tax', 'estate tax', 'excise tax'] | Corr: income tax
+     OrigExpl: General Information: income tax. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+123. [Verbal Ability | Reading Comprehension] For individuals, the usual annual income tax return deadline is ____.
+     Choices: ['March 15', 'April 15', 'June 30', 'December 31'] | Corr: April 15
+     OrigExpl: General Information: April 15. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+124. [Verbal Ability | Reading Comprehension] Taxes are best described as ____.
+     Choices: ['voluntary donations', 'enforced contributions for public purposes', 'private fees', 'penalties only'] | Corr: enforced contributions for public purposes
+     OrigExpl: General Information: enforced contributions for public purposes. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+125. [Verbal Ability | Reading Comprehension] What tax is imposed on transfers of property from a decedent at death?
+     Choices: ['Donor tax', 'Estate tax', 'Value-added tax', 'Excise tax'] | Corr: Estate tax
+     OrigExpl: General Information: Estate tax. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+126. [Verbal Ability | Reading Comprehension] Under Article III, which protection guards against unreasonable searches and seizures?
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution (1987): . The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+127. [Verbal Ability | Reading Comprehension] No person shall be deprived of life, liberty, or property without ____.
+     Choices: ['majority vote', 'due process of law', 'administrative convenience', 'public opinion'] | Corr: due process of law
+     OrigExpl: General Information: due process of law. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+128. [Verbal Ability | Reading Comprehension] The Constitution guarantees equal protection of the ____.
+     Choices: ['government only', 'law', 'executive branch', 'courts only'] | Corr: law
+     OrigExpl: Philippine Constitution (1987): law. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+129. [Verbal Ability | Reading Comprehension] Freedom of speech, expression, and of the press is protected under ____.
+     Choices: ['Article II', 'Article III', 'Article VI', 'Article XI'] | Corr: Article III
+     OrigExpl: Human Rights: Article III. The Universal Declaration of Human Rights (UDHR, 1948) and Philippine laws protect fundamental human rights and freedoms.
+
+130. [Verbal Ability | Reading Comprehension] The privilege of the writ of habeas corpus may be suspended only in cases of ____.
+     Choices: ['economic recession', 'invasion or rebellion, when public safety requires it', 'ordinary crime', 'tax disputes'] | Corr: invasion or rebellion, when public safety requires it
+     OrigExpl: General Information: invasion or rebellion, when public safety requires it. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+131. [Verbal Ability | Reading Comprehension] Citizenship by birth to Filipino parents is generally described as ____.
+     Choices: ['natural-born citizenship', 'naturalization', 'residence', 'repatriation'] | Corr: natural-born citizenship
+     OrigExpl: General Information: natural-born citizenship. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+132. [Verbal Ability | Reading Comprehension] Suffrage may be exercised by citizens at least ____.
+     Choices: ['16 years old', '18 years old', '21 years old', '25 years old'] | Corr: 18 years old
+     OrigExpl: General Information: 18 years old. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+133. [Verbal Ability | Reading Comprehension] What is the term of office of a Philippine Senator?
+     Choices: ['3 years', '4 years', '6 years', '9 years'] | Corr: 6 years
+     OrigExpl: Philippine Constitution (1987): 6 years. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+134. [Verbal Ability | Reading Comprehension] What is the term of office of a member of the House of Representatives?
+     Choices: ['2 years', '3 years', '4 years', '6 years'] | Corr: 3 years
+     OrigExpl: General Information: 3 years. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+135. [Verbal Ability | Reading Comprehension] The President of the Philippines serves for ____.
+     Choices: ['4 years', '5 years', '6 years', '7 years'] | Corr: 6 years
+     OrigExpl: Philippine Constitution (1987): 6 years. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+136. [Verbal Ability | Reading Comprehension] Judicial power is vested in the Supreme Court and in such lower courts as may be ____.
+     Choices: ['created by the President', 'established by law', 'appointed by the Senate', 'recognized by the Cabinet'] | Corr: established by law
+     OrigExpl: General Information: established by law. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+137. [Verbal Ability | Reading Comprehension] Judicial review refers to the courts' power to ____.
+     Choices: ['draft laws', 'review the constitutionality of governmental acts', 'collect taxes', 'appoint senators'] | Corr: review the constitutionality of governmental acts
+     OrigExpl: General Information: review the constitutionality of governmental acts. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+138. [Verbal Ability | Reading Comprehension] Which Constitutional Commission administers elections?
+     Choices: ['CSC', 'COMELEC', 'COA', 'CHR'] | Corr: COMELEC
+     OrigExpl: Philippine Constitution (1987): COMELEC. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+139. [Verbal Ability | Reading Comprehension] Which Constitutional Commission audits government funds?
+     Choices: ['CSC', 'COMELEC', 'COA', 'Ombudsman'] | Corr: COA
+     OrigExpl: Philippine Constitution (1987): COA. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+140. [Analytical Ability | Word Analogy] The principle that public office is a public trust means public officers must be ____.
+     Choices: ['loyal to a political party', 'accountable to the people and serve with responsibility, integrity, loyalty, and efficiency', 'free from all public scrutiny', 'immune from administrative discipline'] | Corr: accountable to the people and serve with responsibility, integrity, loyalty, and efficiency
+     OrigExpl: General Information: accountable to the people and serve with responsibility, integrity, loyalty, and efficiency. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+141. [Analytical Ability | Word Analogy] Which office investigates and prosecutes certain public officials for graft and corruption under its constitutional mandate and related laws?
+     Choices: ['Ombudsman', 'COMELEC', 'NEDA', 'CSC'] | Corr: Ombudsman
+     OrigExpl: Philippine Constitution (1987): Ombudsman. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+142. [Analytical Ability | Word Analogy] The right of the people to information on matters of public concern is found in ____.
+     Choices: ['Article III,', 'Article VI,', 'Article VIII,', 'Article XI,'] | Corr: Article III,
+     OrigExpl: General Information: Article III,. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+143. [Analytical Ability | Word Analogy] Which RA 6713 norm requires officials to put public welfare above personal interest?
+     Choices: ['Commitment to public interest', 'Simple living', 'Political neutrality', 'Nationalism only'] | Corr: Commitment to public interest
+     OrigExpl: RA 6713 (Code of Conduct and Ethical Standards): Commitment to public interest. RA 6713 governs the conduct and ethical standards of public officials and employees, including SALN filing, gift prohibitions, and norms of conduct.
+
+144. [Analytical Ability | Word Analogy] A government employee treats clients politely and without discrimination. Which norm is most directly demonstrated?
+     Choices: ['Professionalism', 'Simple living', 'Political neutrality', 'Nationalism and patriotism'] | Corr: Professionalism
+     OrigExpl: RA 6713 (Code of Conduct and Ethical Standards): Professionalism. RA 6713 governs the conduct and ethical standards of public officials and employees, including SALN filing, gift prohibitions, and norms of conduct.
+
+145. [Analytical Ability | Word Analogy] An employee avoids favoritism and makes decisions based on facts and law. Which norm applies?
+     Choices: ['Justness and sincerity', 'Simple living', 'Commitment to democracy', 'Political neutrality'] | Corr: Justness and sincerity
+     OrigExpl: Philippine Laws and Governance: Justness and sincerity. This question tests knowledge of key Philippine laws and their provisions relevant to civil service and public administration.
+
+146. [Analytical Ability | Word Analogy] A public employee refuses to campaign during office hours. This most directly supports ____.
+     Choices: ['Political neutrality', 'Simple living', 'Nationalism', 'Public interest'] | Corr: Political neutrality
+     OrigExpl: General Information: Political neutrality. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+147. [Analytical Ability | Word Analogy] A frontline clerk explains a delay and gives the citizen a clear next step. Which norm is illustrated?
+     Choices: ['Responsiveness to the public', 'Simple living', 'Nationalism', 'Political neutrality'] | Corr: Responsiveness to the public
+     OrigExpl: General Information: Responsiveness to the public. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+148. [Analytical Ability | Word Analogy] Promoting Philippine-made products where appropriate reflects ____.
+     Choices: ['Nationalism and patriotism', 'Political neutrality', 'Justness', 'Simple living'] | Corr: Nationalism and patriotism
+     OrigExpl: Philippine Constitution (1987): Nationalism and patriotism. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+149. [Analytical Ability | Word Analogy] An employee places loyalty to the Constitution above loyalty to a political personality. This reflects ____.
+     Choices: ['Commitment to democracy', 'Simple living', 'Professionalism', 'Responsiveness'] | Corr: Commitment to democracy
+     OrigExpl: Philippine Constitution (1987): Commitment to democracy. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+150. [Analytical Ability | Word Analogy] Living modestly and avoiding extravagant display of wealth reflects ____.
+     Choices: ['Simple living', 'Political neutrality', 'Responsiveness', 'Justness'] | Corr: Simple living
+     OrigExpl: General Information: Simple living. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+151. [Analytical Ability | Word Analogy] A supplier offers a public employee an expensive gift while a procurement decision is pending. The most ethical response is to ____.
+     Choices: ['accept quietly', 'decline and report when appropriate', 'accept and disclose later', 'ask for a more useful gift'] | Corr: decline and report when appropriate
+     OrigExpl: General Information: decline and report when appropriate. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+152. [Analytical Ability | Word Analogy] A public official learns confidential information about a planned government transaction and uses it for personal profit. This is ____.
+     Choices: ['proper entrepreneurship', 'misuse of privileged information', 'political neutrality', 'simple living'] | Corr: misuse of privileged information
+     OrigExpl: RA 6713 (Code of Conduct and Ethical Standards): misuse of privileged information. RA 6713 governs the conduct and ethical standards of public officials and employees, including SALN filing, gift prohibitions, and norms of conduct.
+
+153. [Analytical Ability | Word Analogy] A public employee owns a financial interest in a private company directly affected by an agency contract. The employee should ____.
+     Choices: ['hide the interest', 'participate fully', 'avoid the conflict and comply with disclosure rules', 'ask a colleague to conceal it'] | Corr: avoid the conflict and comply with disclosure rules
+     OrigExpl: General Information: avoid the conflict and comply with disclosure rules. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+154. [Analytical Ability | Word Analogy] SALN stands for ____.
+     Choices: ['Statement of Assets, Liabilities and Net Worth', 'Summary of Administrative Laws and Notices', 'Statement of Agency Liens and Numbers', 'Schedule of Assets and Legal Notices'] | Corr: Statement of Assets, Liabilities and Net Worth
+     OrigExpl: RA 6713 (Code of Conduct and Ethical Standards): Statement of Assets, Liabilities and Net Worth. RA 6713 governs the conduct and ethical standards of public officials and employees, including SALN filing, gift prohibitions, and norms of conduct.
+
+155. [Analytical Ability | Word Analogy] A citizen submits a legitimate request that the agency is authorized to answer. The employee should ____.
+     Choices: ['ignore it until convenient', 'act promptly within the applicable rules', 'demand a personal favor', 'refer it indefinitely'] | Corr: act promptly within the applicable rules
+     OrigExpl: General Information: act promptly within the applicable rules. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+156. [Analytical Ability | Word Analogy] A public servant avoids using government property for a private family business. This demonstrates ____.
+     Choices: ['integrity in public service', 'political neutrality only', 'amnesty', 'judicial review'] | Corr: integrity in public service
+     OrigExpl: General Information: integrity in public service. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+157. [Analytical Ability | Word Analogy] Which is NOT one of the eight norms under RA 6713?
+     Choices: ['Commitment to public interest', 'Professionalism', 'Political neutrality', 'Personal enrichment'] | Corr: Personal enrichment
+     OrigExpl: RA 6713 (Code of Conduct and Ethical Standards): Personal enrichment. RA 6713 governs the conduct and ethical standards of public officials and employees, including SALN filing, gift prohibitions, and norms of conduct.
+
+158. [Analytical Ability | Word Analogy] The Gawad Dangal ng Bayan recognizes public servants for ____.
+     Choices: ['exemplary ethical conduct and integrity', 'largest personal wealth', 'political influence', 'commercial success'] | Corr: exemplary ethical conduct and integrity
+     OrigExpl: General Information: exemplary ethical conduct and integrity. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+159. [Analytical Ability | Word Analogy] A government employee is pressured by a friend to prioritize the friend's permit. The best response is to ____.
+     Choices: ['prioritize the friend', 'apply the same lawful process to all applicants', 'ask for payment', 'delay all other applications'] | Corr: apply the same lawful process to all applicants
+     OrigExpl: RA 6713 (Code of Conduct and Ethical Standards): apply the same lawful process to all applicants. RA 6713 governs the conduct and ethical standards of public officials and employees, including SALN filing, gift prohibitions, and norms of conduct.
+
+160. [Analytical Ability | Word Analogy] A supervisor tells staff to remove an unfavorable record before a public inspection. The ethical employee should ____.
+     Choices: ['destroy it', 'follow the instruction automatically', 'preserve accurate records and report improper pressure through lawful channels', 'edit it secretly'] | Corr: preserve accurate records and report improper pressure through lawful channels
+     OrigExpl: General Information: preserve accurate records and report improper pressure through lawful channels. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+161. [Analytical Ability | Word Analogy] A public employee posts political campaign material using an official government social-media account. This may violate ____.
+     Choices: ['political neutrality and proper use of government resources', 'simple living only', 'judicial independence', 'suffrage'] | Corr: political neutrality and proper use of government resources
+     OrigExpl: General Information: political neutrality and proper use of government resources. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+162. [Analytical Ability | Word Analogy] The central question in an ethical public-service dilemma should be: ____.
+     Choices: ['What benefits me?', 'What is fastest regardless of law?', 'What best serves the public interest while obeying law and ethics?', 'What avoids criticism?'] | Corr: What best serves the public interest while obeying law and ethics?
+     OrigExpl: General Information: What best serves the public interest while obeying law and ethics?. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+163. [Analytical Ability | Word Analogy] The Universal Declaration of Human Rights (UDHR) was adopted by the UN General Assembly in ____.
+     Choices: ['1945', '1948', '1951', '1965'] | Corr: 1948
+     OrigExpl: Human Rights: 1948. The Universal Declaration of Human Rights (UDHR, 1948) and Philippine laws protect fundamental human rights and freedoms.
+
+164. [Analytical Ability | Word Analogy] The first article of the UDHR emphasizes that all human beings are born ____.
+     Choices: ['with unequal rights', 'free and equal in dignity and rights', 'as citizens of one state', 'with political office'] | Corr: free and equal in dignity and rights
+     OrigExpl: Philippine Constitution (1987): free and equal in dignity and rights. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+165. [Analytical Ability | Word Analogy] Which Philippine body is an independent constitutional office mandated to investigate human-rights violations involving civil and political rights?
+     Choices: ['COA', 'CHR', 'CSC', 'COMELEC'] | Corr: CHR
+     OrigExpl: Philippine Constitution (1987): CHR. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+166. [Analytical Ability | Word Analogy] When resolving a community conflict, the most sustainable approach generally emphasizes ____.
+     Choices: ['dialogue, inclusion, and lawful nonviolent processes', 'retaliation', 'exclusion of affected groups', 'rumor-based decisions'] | Corr: dialogue, inclusion, and lawful nonviolent processes
+     OrigExpl: General Information: dialogue, inclusion, and lawful nonviolent processes. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+167. [Analytical Ability | Word Analogy] A peace agreement is more durable when affected communities have ____.
+     Choices: ['no role', 'meaningful participation', 'only symbolic attendance', 'no access to information'] | Corr: meaningful participation
+     OrigExpl: General Information: meaningful participation. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+168. [Analytical Ability | Word Analogy] A civilian facing abuse by an armed actor seeks help. The first principle should be ____.
+     Choices: ['respect for human dignity and protection from abuse', 'political loyalty', 'retaliation', 'public shaming'] | Corr: respect for human dignity and protection from abuse
+     OrigExpl: General Information: respect for human dignity and protection from abuse. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+169. [Analytical Ability | Word Analogy] Freedom from torture is best classified as a ____.
+     Choices: ['fundamental human right', 'tax privilege', 'political campaign promise', 'commercial right only'] | Corr: fundamental human right
+     OrigExpl: General Information: fundamental human right. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+170. [Analytical Ability | Word Analogy] Equal protection means government should ____.
+     Choices: ['treat similarly situated persons under the law without unjust discrimination', 'give benefits only to officials', 'ignore differences in all circumstances', 'deny legal remedies'] | Corr: treat similarly situated persons under the law without unjust discrimination
+     OrigExpl: General Information: treat similarly situated persons under the law without unjust discrimination. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+171. [Analytical Ability | Word Analogy] A lawful peaceful assembly is primarily connected to the right to ____.
+     Choices: ['freedom of peaceful assembly and expression', 'own government property', 'avoid taxes', 'hold public office automatically'] | Corr: freedom of peaceful assembly and expression
+     OrigExpl: Human Rights: freedom of peaceful assembly and expression. The Universal Declaration of Human Rights (UDHR, 1948) and Philippine laws protect fundamental human rights and freedoms.
+
+172. [Analytical Ability | Word Analogy] A peacebuilding program that includes women, youth, indigenous peoples, and affected communities demonstrates ____.
+     Choices: ['inclusive governance', 'political patronage', 'secrecy', 'exclusion'] | Corr: inclusive governance
+     OrigExpl: General Information: inclusive governance. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+173. [Analytical Ability | Word Analogy] The CHR may investigate human-rights violations on its own or ____.
+     Choices: ['only after a court orders it', 'upon complaint by a party', 'only if Congress approves each case', 'only during elections'] | Corr: upon complaint by a party
+     OrigExpl: General Information: upon complaint by a party. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+174. [Analytical Ability | Word Analogy] A citizen whose rights were allegedly violated asks an agency to keep records accurate and accessible. This supports ____.
+     Choices: ['accountability and transparency', 'secrecy', 'retaliation', 'partisanship'] | Corr: accountability and transparency
+     OrigExpl: General Information: accountability and transparency. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+175. [Analytical Ability | Word Analogy] In conflict-sensitive communication, an official should avoid language that ____.
+     Choices: ['dehumanizes groups and inflames hostility', 'acknowledges uncertainty', 'encourages dialogue', 'uses verified information'] | Corr: dehumanizes groups and inflames hostility
+     OrigExpl: General Information: dehumanizes groups and inflames hostility. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+176. [Analytical Ability | Word Analogy] The rule of law requires disputes to be addressed primarily through ____.
+     Choices: ['lawful institutions and due process', 'private retaliation', 'mob action', 'threats'] | Corr: lawful institutions and due process
+     OrigExpl: Philippine Laws and Governance: lawful institutions and due process. This question tests knowledge of key Philippine laws and their provisions relevant to civil service and public administration.
+
+177. [Analytical Ability | Word Analogy] A government program designed to assist displaced families should prioritize ____.
+     Choices: ['safety, dignity, basic rights, and fair access to services', 'political affiliation', 'media popularity', 'punishment for all displaced people'] | Corr: safety, dignity, basic rights, and fair access to services
+     OrigExpl: General Information: safety, dignity, basic rights, and fair access to services. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+178. [Analytical Ability | Word Analogy] Which law is known as the Philippine Clean Air Act?
+     Choices: ['RA 8749', 'RA 9003', 'RA 9729', 'RA 10121'] | Corr: RA 8749
+     OrigExpl: Philippine Constitution (1987): RA 8749. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+179. [Analytical Ability | Word Analogy] Which law is the Ecological Solid Waste Management Act of 2000?
+     Choices: ['RA 8749', 'RA 9003', 'RA 9729', 'RA 11038'] | Corr: RA 9003
+     OrigExpl: Environmental Protection: RA 9003. Philippine environmental laws (RA 9003 — Ecological Solid Waste Management, RA 8749 — Clean Air Act) mandate waste management and pollution control standards.
+
+180. [Analytical Ability | Word Analogy] Which law institutionalizes the Philippine climate-change framework?
+     Choices: ['RA 9729', 'RA 9003', 'RA 8749', 'RA 7586'] | Corr: RA 9729
+     OrigExpl: Philippine Constitution (1987): RA 9729. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+181. [Analytical Ability | Word Analogy] Waste segregation at source is strongly associated with ____.
+     Choices: ['RA 9003', 'RA 8749', 'RA 9729', 'RA 11032'] | Corr: RA 9003
+     OrigExpl: General Information: RA 9003. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+182. [Analytical Ability | Word Analogy] The main greenhouse gas responsible for much of human-caused warming is ____.
+     Choices: ['carbon dioxide', 'oxygen', 'helium', 'neon'] | Corr: carbon dioxide
+     OrigExpl: General Information: carbon dioxide. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+183. [Analytical Ability | Word Analogy] Reducing electricity use from fossil-fuel generation generally helps reduce ____.
+     Choices: ['greenhouse-gas emissions', 'soil fertility', 'rainfall', 'biodiversity immediately'] | Corr: greenhouse-gas emissions
+     OrigExpl: General Information: greenhouse-gas emissions. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+184. [Analytical Ability | Word Analogy] A protected watershed is important because it helps ____.
+     Choices: ['regulate water, reduce erosion, and support ecosystems', 'increase illegal dumping', 'remove all storms', 'replace all forests with concrete'] | Corr: regulate water, reduce erosion, and support ecosystems
+     OrigExpl: General Information: regulate water, reduce erosion, and support ecosystems. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+185. [Analytical Ability | Word Analogy] An environmental impact assessment is intended to ____.
+     Choices: ['identify likely environmental effects of proposed projects', 'guarantee zero environmental effects', 'replace all permits automatically', 'increase waste generation'] | Corr: identify likely environmental effects of proposed projects
+     OrigExpl: Environmental Protection: identify likely environmental effects of proposed projects. Philippine environmental laws (RA 9003 — Ecological Solid Waste Management, RA 8749 — Clean Air Act) mandate waste management and pollution control standards.
+
+186. [Analytical Ability | Word Analogy] Climate adaptation differs from mitigation because adaptation primarily seeks to ____.
+     Choices: ['reduce vulnerability to climate impacts', 'eliminate all greenhouse gases immediately', 'ban all construction', 'measure population only'] | Corr: reduce vulnerability to climate impacts
+     OrigExpl: Environmental Protection: reduce vulnerability to climate impacts. Philippine environmental laws (RA 9003 — Ecological Solid Waste Management, RA 8749 — Clean Air Act) mandate waste management and pollution control standards.
+
+187. [Analytical Ability | Word Analogy] Mangroves are valuable to coastal communities because they can help ____.
+     Choices: ['reduce coastal erosion and provide habitat', 'increase saltwater intrusion', 'remove all typhoons', 'replace all coral reefs'] | Corr: reduce coastal erosion and provide habitat
+     OrigExpl: General Information: reduce coastal erosion and provide habitat. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+188. [Analytical Ability | Word Analogy] A barangay that establishes a materials recovery facility is acting consistently with ____.
+     Choices: ['ecological solid waste management', 'judicial review', 'impeachment', 'taxation'] | Corr: ecological solid waste management
+     OrigExpl: General Information: ecological solid waste management. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+189. [Analytical Ability | Word Analogy] The Climate Change Commission is a national policy body focused on ____.
+     Choices: ['climate policy coordination and resilience', 'tax collection', 'election administration', 'court decisions'] | Corr: climate policy coordination and resilience
+     OrigExpl: Environmental Protection: climate policy coordination and resilience. Philippine environmental laws (RA 9003 — Ecological Solid Waste Management, RA 8749 — Clean Air Act) mandate waste management and pollution control standards.
+
+190. [Analytical Ability | Word Analogy] The Philippine context makes disaster risk reduction important because the country faces frequent ____.
+     Choices: ['typhoons, floods, earthquakes, and other hazards', 'desertification only', 'snowstorms only', 'volcanic activity only'] | Corr: typhoons, floods, earthquakes, and other hazards
+     OrigExpl: Philippine Constitution (1987): typhoons, floods, earthquakes, and other hazards. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+191. [Analytical Ability | Word Analogy] A city requiring buildings to be designed for flood risk is an example of ____.
+     Choices: ['climate and disaster-risk adaptation', 'tax evasion', 'political neutrality', 'censorship'] | Corr: climate and disaster-risk adaptation
+     OrigExpl: General Information: climate and disaster-risk adaptation. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+192. [Analytical Ability | Word Analogy] Protecting biodiversity is important because ecosystems provide ____.
+     Choices: ['services such as food, water regulation, and habitat', 'only tourism revenue', 'no human benefits', 'guaranteed immunity from disasters'] | Corr: services such as food, water regulation, and habitat
+     OrigExpl: Environmental Protection: services such as food, water regulation, and habitat. Philippine environmental laws (RA 9003 — Ecological Solid Waste Management, RA 8749 — Clean Air Act) mandate waste management and pollution control standards.
+
+193. [Analytical Ability | Word Analogy] Who was President of the Philippines in 2026?
+     Choices: ['Rodrigo Duterte', 'Ferdinand R. Marcos Jr.', 'Benigno Aquino III', 'Joseph Estrada'] | Corr: Ferdinand R. Marcos Jr.
+     OrigExpl: Philippine Constitution (1987): Ferdinand R. Marcos Jr.. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+194. [Analytical Ability | Word Analogy] Who was Vice President of the Philippines in 2026?
+     Choices: ['Leni Robredo', 'Sara Z. Duterte', 'Jejomar Binay', 'Noli de Castro'] | Corr: Sara Z. Duterte
+     OrigExpl: Philippine Constitution (1987): Sara Z. Duterte. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+195. [Analytical Ability | Word Analogy] Who served as Speaker of the House of Representatives in August 2026?
+     Choices: ['Ferdinand Martin Romualdez', 'Faustino “Bojie” G. Dy III', 'Alan Peter Cayetano', 'Martin Andanar'] | Corr: Faustino “Bojie” G. Dy III
+     OrigExpl: General Information: Faustino “Bojie” G. Dy III. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+196. [Verbal Ability | Sentence Completion] Who served as Senate President in May 2026 after a leadership change?
+     Choices: ['Francis Escudero', 'Vicente Sotto III', 'Alan Peter Cayetano', 'Panfilo Lacson'] | Corr: Alan Peter Cayetano
+     OrigExpl: General Information: Alan Peter Cayetano. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+197. [Verbal Ability | Sentence Completion] How many elective positions were listed by COMELEC for the May 12, 2025 National, Local and BARMM Elections?
+     Choices: ['12,000', '15,500', '18,320', '20,240'] | Corr: 18,320
+     OrigExpl: General Information: 18,320. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+198. [Verbal Ability | Sentence Completion] In Q2 2026, Philippine GDP grew year-on-year by ____.
+     Choices: ['0.6%', '2.3%', '5.2%', '8.3%'] | Corr: 2.3%
+     OrigExpl: Philippine Constitution (1987): 2.3%. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+199. [Verbal Ability | Sentence Completion] Which sector posted 12.7% year-on-year growth in Q2 2026 according to PSA?
+     Choices: ['Education', 'Agriculture', 'Mining', 'Construction'] | Corr: Education
+     OrigExpl: General Information: Education. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+200. [Verbal Ability | Sentence Completion] Government final consumption expenditure grew by how much year-on-year in Q2 2026?
+     Choices: ['2.3%', '5.5%', '8.3%', '12.2%'] | Corr: 8.3%
+     OrigExpl: General Information: 8.3%. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+201. [Verbal Ability | Sentence Completion] What was Philippine headline inflation in August 2026?
+     Choices: ['4.1%', '5.2%', '6.1%', '6.8%'] | Corr: 6.1%
+     OrigExpl: Philippine Constitution (1987): 6.1%. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+202. [Verbal Ability | Sentence Completion] What was the January-August 2026 average headline inflation rate?
+     Choices: ['3.7%', '5.2%', '6.1%', '8.3%'] | Corr: 5.2%
+     OrigExpl: General Information: 5.2%. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+203. [Verbal Ability | Sentence Completion] What was the Philippines' unemployment rate in June 2026?
+     Choices: ['3.7%', '4.9%', '6.1%', '12.1%'] | Corr: 4.9%
+     OrigExpl: Philippine Constitution (1987): 4.9%. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+204. [Verbal Ability | Sentence Completion] What was the employment rate in June 2026?
+     Choices: ['91.2%', '93.7%', '95.1%', '96.3%'] | Corr: 95.1%
+     OrigExpl: General Information: 95.1%. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+205. [Verbal Ability | Sentence Completion] According to PSA, poverty incidence among families in 2025 was ____.
+     Choices: ['4.0%', '6.4%', '9.7%', '12.8%'] | Corr: 6.4%
+     OrigExpl: General Information: 6.4%. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+206. [Verbal Ability | Sentence Completion] How many Filipinos were estimated to be poor in 2025, according to PSA?
+     Choices: ['about 5.8 million', 'about 8.4 million', 'about 11.08 million', 'about 18.3 million'] | Corr: about 11.08 million
+     OrigExpl: General Information: about 11.08 million. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+207. [Verbal Ability | Sentence Completion] Which body was created by Executive Order No. 94 in 2025 to investigate alleged corruption in flood- control and related infrastructure projects?
+     Choices: ['Independent Commission for Infrastructure', 'National Flood Council', 'National Economic and Development Board', 'Public Works Arbitration Board'] | Corr: Independent Commission for Infrastructure
+     OrigExpl: General Information: Independent Commission for Infrastructure. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+208. [Verbal Ability | Sentence Completion] What period of government flood-control and related projects was covered by the ICI investigation mandate?
+     Choices: ['the last 2 years', 'the last 5 years', 'the last 10 years', 'since 1987'] | Corr: the last 10 years
+     OrigExpl: General Information: the last 10 years. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+209. [Verbal Ability | Sentence Completion] Executive Order No. 105 in 2025 concerned the modification of import duties on ____.
+     Choices: ['steel', 'rice', 'cement', 'fuel'] | Corr: rice
+     OrigExpl: General Information: rice. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+210. [Verbal Ability | Sentence Completion] Beginning January 1, 2026, EO 105 linked rice MFN tariff adjustments to ____.
+     Choices: ['international rice prices', 'local election results', 'GDP only', 'exchange-rate forecasts only'] | Corr: international rice prices
+     OrigExpl: General Information: international rice prices. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+211. [Verbal Ability | Sentence Completion] RA 12066 is commonly known as the ____.
+     Choices: ['CREATE MORE Act', 'Universal Health Care Act', 'New Government Procurement Act', 'PPP Code'] | Corr: CREATE MORE Act
+     OrigExpl: Philippine Laws and Governance: CREATE MORE Act. This question tests knowledge of key Philippine laws and their provisions relevant to civil service and public administration.
+
+212. [Verbal Ability | Sentence Completion] In 2025, the IRR of RA 12009 was published. RA 12009 is the ____.
+     Choices: ['New Government Procurement Act', 'PPP Code', 'Data Privacy Act', 'Rice Tariff Act'] | Corr: New Government Procurement Act
+     OrigExpl: Philippine Laws and Governance: New Government Procurement Act. This question tests knowledge of key Philippine laws and their provisions relevant to civil service and public administration.
+
+213. [Verbal Ability | Sentence Completion] Under the New Government Procurement Act, procurement reforms emphasize ____.
+     Choices: ['transparency, competitiveness, efficiency, accountability, and public monitoring', 'secrecy and restricted disclosure', 'political patronage', 'cash-only procurement'] | Corr: transparency, competitiveness, efficiency, accountability, and public monitoring
+     OrigExpl: General Information: transparency, competitiveness, efficiency, accountability, and public monitoring. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+214. [Verbal Ability | Sentence Completion] RA 11966 is known as the ____.
+     Choices: ['Public-Private Partnership Code of the Philippines', 'Government Procurement Reform Act', 'Climate Change Act', 'Online Consumer Protection Act'] | Corr: Public-Private Partnership Code of the Philippines
+     OrigExpl: Philippine Laws and Governance: Public-Private Partnership Code of the Philippines. This question tests knowledge of key Philippine laws and their provisions relevant to civil service and public administration.
+
+215. [Verbal Ability | Sentence Completion] The PPP Code provides a unified legal framework for PPP projects at the ____.
+     Choices: ['national level only', 'local level only', 'national and local levels', 'private sector only'] | Corr: national and local levels
+     OrigExpl: General Information: national and local levels. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+216. [Verbal Ability | Sentence Completion] In 2026, the Philippine government reaffirmed its commitment to the 2016 Arbitral Award on the West Philippine Sea. The award is grounded in ____.
+     Choices: ['UNCLOS', 'ASEAN Charter alone', 'Kyoto Protocol', 'Paris Agreement'] | Corr: UNCLOS
+     OrigExpl: Philippine Constitution (1987): UNCLOS. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+217. [Verbal Ability | Sentence Completion] The 2026 commemoration mentioned the ____ anniversary of the 2016 Arbitral Award.
+     Choices: ['5th', '8th', '10th', '15th'] | Corr: 10th
+     OrigExpl: General Information: 10th. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+218. [Verbal Ability | Sentence Completion] Which government agency is responsible for official national statistics such as inflation, GDP, labor, and poverty estimates?
+     Choices: ['PSA', 'BSP', 'COA', 'CSC'] | Corr: PSA
+     OrigExpl: General Information: PSA. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+219. [Verbal Ability | Sentence Completion] Which agency is the central monetary authority of the Philippines?
+     Choices: ['BSP', 'PSA', 'DBM', 'DOF'] | Corr: BSP
+     OrigExpl: Philippine Constitution (1987): BSP. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions.
+
+220. [Verbal Ability | Sentence Completion] Which agency leads national budget preparation and expenditure management?
+     Choices: ['DBM', 'PSA', 'COMELEC', 'CHR'] | Corr: DBM
+     OrigExpl: General Information: DBM. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+221. [Verbal Ability | Sentence Completion] Which agency is primarily responsible for collecting national internal revenue taxes?
+     Choices: ['BIR', 'COA', 'CSC', 'DOST'] | Corr: BIR
+     OrigExpl: General Information: BIR. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+222. [Verbal Ability | Sentence Completion] Who was appointed Cabinet Secretary by President Marcos in July 2026?
+     Choices: ['Benjamin Abalos Jr.', 'Rex Gatchalian', 'Frederick Go', 'Vince Dizon'] | Corr: Benjamin Abalos Jr.
+     OrigExpl: General Information: Benjamin Abalos Jr.. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+223. [Verbal Ability | Sentence Completion] Who was serving as Executive Secretary in August 2026?
+     Choices: ['Ralph G. Recto', 'Frederick Go', 'Arsenio Balisacan', 'Jonvic Remulla'] | Corr: Ralph G. Recto
+     OrigExpl: General Information: Ralph G. Recto. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+224. [Verbal Ability | Sentence Completion] Who was the Department of Finance Secretary in early 2026?
+     Choices: ['Frederick Go', 'Ralph Recto', 'Amenah Pangandaman', 'Arsenio Balisacan'] | Corr: Frederick Go
+     OrigExpl: General Information: Frederick Go. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+225. [Verbal Ability | Sentence Completion] Who was Secretary of the Department of Public Works and Highways in 2026?
+     Choices: ['Vince Dizon', 'Jonvic Remulla', 'Rex Gatchalian', 'Kiko Laurel Jr.'] | Corr: Vince Dizon
+     OrigExpl: General Information: Vince Dizon. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+226. [Verbal Ability | Sentence Completion] Who was Secretary of the Department of Education in 2026?
+     Choices: ['Sonny Angara', 'Arsenio Balisacan', 'Frederick Go', 'Rex Gatchalian'] | Corr: Sonny Angara
+     OrigExpl: General Information: Sonny Angara. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+227. [Verbal Ability | Sentence Completion] Who was Secretary of the Department of Agriculture in 2026?
+     Choices: ['Francisco Tiu Laurel Jr.', 'Jonvic Remulla', 'Vince Dizon', 'Rex Gatchalian'] | Corr: Francisco Tiu Laurel Jr.
+     OrigExpl: General Information: Francisco Tiu Laurel Jr.. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+228. [Verbal Ability | Sentence Completion] Who was Secretary of the Department of the Interior and Local Government in the August 2026 Cabinet briefing?
+     Choices: ['Jonvic Remulla', 'Benjamin Abalos Jr.', 'Rex Gatchalian', 'Vince Dizon'] | Corr: Jonvic Remulla
+     OrigExpl: General Information: Jonvic Remulla. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+229. [Verbal Ability | Sentence Completion] Who was Secretary of the Department of Social Welfare and Development in the August 2026 Cabinet briefing?
+     Choices: ['Rex Gatchalian', 'Jonvic Remulla', 'Benjamin Abalos Jr.', 'Sonny Angara'] | Corr: Rex Gatchalian
+     OrigExpl: General Information: Rex Gatchalian. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+230. [Verbal Ability | Sentence Completion] The national budget proposal received by Congress begins as the ____.
+     Choices: ['National Expenditure Program', 'General Appropriations Act', 'SALN', 'Local Development Plan\nANSWER KEY\nAnswers correspond to the 129 practice questions.'] | Corr: National Expenditure Program
+     OrigExpl: General Information: National Expenditure Program. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations.
+
+231. [Verbal Ability | Sentence Completion] Choose the word closest in meaning to “meticulous.”
+     Choices: ['Careless', 'Thorough', 'Impatient', 'Ordinary'] | Corr: Thorough
+     OrigExpl: Meticulous means showing great attention to detail; thorough is the closest synonym.
+
+232. [Verbal Ability | Sentence Completion] Choose the word opposite in meaning to “scarce.”
+     Choices: ['Rare', 'Limited', 'Abundant', 'Insufficient'] | Corr: Abundant
+     OrigExpl: Scarce means not plentiful. Abundant means available in large quantities.
+
+233. [Verbal Ability | Sentence Completion] The committee postponed the meeting because several members were ___.
+     Choices: ['absent', 'present', 'punctual', 'prepared'] | Corr: absent
+     OrigExpl: Absent means not present, which explains why the meeting was postponed.
+
+234. [Verbal Ability | Sentence Completion] The new procedure is intended to ___ delays in processing applications.
+     Choices: ['aggravate', 'reduce', 'conceal', 'predict'] | Corr: reduce
+     OrigExpl: Reduce means to make smaller or less; it fits the goal of minimizing delays.
+
+235. [General Information | Philippine Constitution] What do you call the introductory part of the Constitution?
+     Choices: ['Preface', 'Amendments', 'Preamble', 'Bill of Rights'] | Corr: Preface
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+236. [General Information | Philippine Constitution] What form of government does the Philippines adopt?
+     Choices: ['Republican', 'Democratic', 'neither a nor b', 'both a and b'] | Corr: Republican
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+237. [General Information | Philippine Constitution] What is the power of the State to take private property for public use upon payment of a just compensation?
+     Choices: ['right of confiscation', 'right of limiting resources', 'right of sequestration', 'right of eminent domain'] | Corr: right of confiscation
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+238. [General Information | Philippine Constitution] The right to vote is also known as .
+     Choices: ['suffrage', 'naturalization', 'democracy', 'plebiscite'] | Corr: suffrage
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+239. [General Information | Philippine Constitution] How many Senators are there in the Senate?
+     Choices: ['twenty-five', 'twenty-four', 'twelve', 'thirty'] | Corr: twenty-five
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+240. [General Information | Philippine Constitution] What is the minimum age requirements of a Senator?
+     Choices: ['thirty', 'twenty-five', 'twenty', 'thirty-five'] | Corr: thirty
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+241. [General Information | Philippine Constitution] Which of the following bills do not originate from the House of Representative?
+     Choices: ['Appropriation bills', 'Revenue of tariff bills', 'Amnesty', 'Private bills'] | Corr: Appropriation bills
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+242. [General Information | Philippine Constitution] The Members of the Lower House are
+     Choices: ['elected by region and by party list', 'elected by region and appointed by the President', 'elected by district and party list', 'elected by district and appointed by the Senators'] | Corr: elected by region and by party list
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+243. [General Information | Philippine Constitution] The legislative power of the government shall be vested in the
+     Choices: ['President', 'Congress', 'Supreme Court', 'all of the above'] | Corr: President
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+244. [General Information | Philippine Constitution] Which of the following may disqualify a person from running for Presidency?
+     Choices: ['He is sixty years old on the day of the election.', 'He lived abroad five years preceding the election.', 'He has Filipino parents but was born in the United States.', 'He is a registered voter.'] | Corr: He is sixty years old on the day of the election.
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+245. [General Information | Philippine Constitution] Which of the following shows the transfer of power should the President be incapable of discharging his duties?
+     Choices: ['President -→ Vice-President -→ Senate President -→ House Speaker', 'President -→ Vice-President -→ Chief Justice -→ Senate President', 'President -→ Vice-President -→ Chief Justice -→ House Speaker', 'President -→ Vice-President -→ House Speaker -→ Senate President'] | Corr: President -→ Vice-President -→ Senate President -→ House Speaker
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+246. [General Information | Philippine Constitution] A member of the Supreme Court
+     Choices: ['must have been for fifteen years or more, a judge of a lower court.', 'must have been for ten years, a judge of the Court of Appeals', 'may not be a member of the Philippine Bar', 'may be a naturalized citizen'] | Corr: must have been for fifteen years or more, a judge of a lower court.
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+247. [General Information | Philippine Constitution] The Supreme Court is composed of
+     Choices: ['a Chief Justice and fourteen Associate Justices', 'two Chief Justices and fourteen Associate Justices', 'a Chief Justic and twelve Associate Justices', 'a Chief Justice and an indefinite number of Associate Justices'] | Corr: a Chief Justice and fourteen Associate Justices
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+248. [General Information | Philippine Constitution] Which of the following is a Constitutional Commission?
+     Choices: ['Commission of Human Rights', 'Philippine Commission on Good Government', 'Civil Service Commission', 'Commission on Natural Resources'] | Corr: Commission of Human Rights
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+249. [General Information | Philippine Constitution] Which of the following is not removable from office by impeachment?
+     Choices: ['Member of the Supreme Court', 'Member of the Constitutional Commissions', 'The Ombudsman', 'Senators'] | Corr: Member of the Supreme Court
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+250. [General Information | Philippine Constitution] The national language of the Philippines is
+     Choices: ['Pilipino', 'English and Filipino', 'Tagalog', 'Filipino'] | Corr: Pilipino
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+251. [General Information | Philippine Constitution] Who may propose any amendment to, or revision of the Constitution?
+     Choices: ['Congress or a Constitutional Convention', 'Congress and a Constitutional Convention', 'Judiciary and Congress', 'Judiciary and Constitutional Convention'] | Corr: Congress or a Constitutional Convention
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+252. [General Information | Philippine Constitution] What tax is paid by individuals who derive compensation income?
+     Choices: ['Value added tax', 'Excise tax', 'Income tax', 'Real estate tax'] | Corr: Value added tax
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+253. [General Information | Philippine Constitution] Which of the following statements is true about taxes?
+     Choices: ['It is a voluntary payment', 'It is payable both in cash and in kind', 'It is an enforced contribution', 'It is based on one’s desire to pay.'] | Corr: It is a voluntary payment
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+254. [General Information | Philippine Constitution] What tax is imposed on one’s right to transmit property at death, and is measured by the value of the property?
+     Choices: ['Excise tax', 'Withholding tax', 'Donor’s tax', 'Estate tax'] | Corr: Excise tax
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+255. [General Information | Philippine Constitution] Which of the following is classified as being a “Head of the Family” for income tax purposes?
+     Choices: ['a married individual with dependents', 'an unmarried individual with dependents', 'a married individual without dependents', 'an unmarried individual without dependents'] | Corr: a married individual with dependents
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+256. [General Information | Philippine Constitution] What Act implements the mandate for the “State to make essential goods, health and other social services available to all the people at affordable cost?”
+     Choices: ['Land Reform Program', 'Generics Act', 'Resettlement Act', 'Freedom Act'] | Corr: Land Reform Program
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+257. [General Information | Philippine Constitution] Which of the following is true about elective local officials?
+     Choices: ['The term of office is three years', 'Barangay officials’ term of office is indefinite', 'An official may be reelected indefinitely', 'An official may not serve for less than three terms'] | Corr: The term of office is three years
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+258. [General Information | Philippine Constitution] What may be classified as alienable lands of the public domain?
+     Choices: ['forest', 'mineral lands', 'national park', 'agricultural lands'] | Corr: forest
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+259. [General Information | Philippine Constitution] What is the maximum equity for aliens in a corporation or association in the exploration development and utilization of natural resources?
+     Choices: ['60%', '40%', '50%', '30%'] | Corr: 60%
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+260. [General Information | Philippine Constitution] What is recognized by the State as the foundation of the nation?
+     Choices: ['barangay', 'community', 'family', 'municipality\nInductive Reasoning'] | Corr: barangay
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+261. [General Information | Philippine Constitution] 3 6 9 12 15
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+262. [General Information | Philippine Constitution] 10 17 26 37
+     Choices: ['', '', '', 'Discover the principle involved in each of the following series. Choose the\nletterthatcorresponds to the best answer.'] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+263. [General Information | Philippine Constitution] 37 50 65 82
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+264. [General Information | Philippine Constitution] 3 9 5 25 8 64 12 144
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+265. [General Information | Philippine Constitution] AB EF IJ MN
+     Choices: ['OP', 'PQ', 'QR', 'RS'] | Corr: OP
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+266. [General Information | Philippine Constitution] ZY WV TS QP
+     Choices: ['NM', 'ML', 'LK', 'KJ'] | Corr: NM
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+267. [General Information | Philippine Constitution] DC HG LK PO
+     Choices: ['OP', 'RQ', 'SR', 'TS'] | Corr: OP
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+268. [General Information | Philippine Constitution] 1 2 5 6 11 12 19 20
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+269. [General Information | Philippine Constitution] 4 9 5 11 6 13 7 15
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+270. [General Information | Philippine Constitution] 6 12 36 72 216
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+271. [General Information | Philippine Constitution] A C C F F F
+     Choices: ['J', 'G', 'K', 'V'] | Corr: J
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+272. [General Information | Philippine Constitution] 1 2 6 12 36
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+273. [General Information | Philippine Constitution] H H L L P P T T
+     Choices: ['V', 'X', 'Y', 'Z'] | Corr: V
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+274. [General Information | Philippine Constitution] 6 12 7 11 8 10
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+275. [General Information | Philippine Constitution] A B C D E F
+     Choices: ['J', 'I', 'H', 'G'] | Corr: J
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+276. [General Information | Philippine Constitution] N O P Q R S
+     Choices: ['W', 'V', 'U', 'T'] | Corr: W
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+277. [General Information | Philippine Constitution] 3 8 48 55 440
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+278. [General Information | Philippine Constitution] 29 58 29 145 29
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+279. [General Information | Philippine Constitution] MZ KX IV GT
+     Choices: ['ER', 'FS', 'DQ', 'CP'] | Corr: ER
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+280. [General Information | Philippine Constitution] LO KP JQ IR HS
+     Choices: ['GT', 'FU', 'EV', 'DW'] | Corr: GT
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+281. [General Information | Philippine Constitution] AZ BY CX DW EV
+     Choices: ['GT', 'FU', 'HS', 'IR'] | Corr: GT
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+282. [General Information | Philippine Constitution] 396 384 370 354 336
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+283. [General Information | Philippine Constitution] 15 17 18 21 22
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+284. [General Information | Philippine Constitution] 314 321 322 330 332
+     Choices: ['', '', '', ''] | Corr: 
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+285. [General Information | Philippine Constitution] F21 H19 K16 O12 T7
+     Choices: ['A26', 'Z1', 'X3', 'B25'] | Corr: A26
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+286. [General Information | Philippine Constitution] I18 K16 M14 O12
+     Choices: ['P10', 'Q11', 'Q10', 'P11'] | Corr: P10
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+287. [General Information | Philippine Constitution] BO DQ FS HU JW
+     Choices: ['KX', 'IV', 'LY', 'MZ'] | Corr: KX
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+288. [General Information | Philippine Constitution] E4 G6 I8 K10 M12
+     Choices: ['O14', 'Q16', 'N14', 'L16'] | Corr: O14
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+289. [General Information | Philippine Constitution] DQ4 GT7 CP3 HU8 BO2
+     Choices: ['IV9', 'KX11', 'JW10', 'MZ13'] | Corr: IV9
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+290. [General Information | Philippine Constitution] AN1 CP3 ER5 GT7 IV9 KX11
+     Choices: ['LY12', 'MZ13', 'JW10', 'HU8'] | Corr: LY12
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+291. [General Information | Philippine Constitution] A26 C24 EF21
+     Choices: ['P12', 'H14', 'J17', 'L19'] | Corr: P12
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+292. [General Information | Philippine Constitution] J10 L12 N14
+     Choices: ['O15', 'P16', 'G14', 'U34'] | Corr: O15
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+293. [General Information | Philippine Constitution] J1017 L1215 N1413
+     Choices: ['R125', 'P1611', 'T416', 'Q678'] | Corr: R125
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+294. [General Information | Philippine Constitution] 1516 1819 2122
+     Choices: ['1716', '1115', '2324', '2425'] | Corr: 1716
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+295. [General Information | Philippine Constitution] 1121 2242 3483
+     Choices: ['4964', '6766', '4844', '4994'] | Corr: 4964
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+296. [General Information | Philippine Constitution] aa33bb cc77dd ee1111ff
+     Choices: ['gg1516hh', 'gg1515hh', 'gg1717hh', 'gg1816hh'] | Corr: gg1516hh
+     OrigExpl: Philippine Constitution review item from 2026 Reviewer.
+
+297. [General Information | Philippine Constitution] According to the 1987 Philippine Constitution, sovereignty resides in the _____ and all government authority emanates from them.
+     Choices: ['people', 'President', 'Congress', 'Armed Forces'] | Corr: people
+     OrigExpl: Article II, Section 1 of the 1987 Constitution explicitly states that sovereignty resides in the people.
+
+298. [General Information | Philippine Constitution] What is the term of office of the President of the Philippines under the 1987 Constitution?
+     Choices: ['6 years without reelection', '4 years with one reelection', '6 years with one reelection', '5 years without reelection'] | Corr: 6 years without reelection
+     OrigExpl: Article VII, Section 4: The President shall be elected by direct vote for a term of six years and shall not be eligible for any reelection.
+
+299. [General Information | Philippine Constitution] How many Senators compose the Senate of the Philippines according to the 1987 Constitution?
+     Choices: ['24 Senators', '12 Senators', '30 Senators', '250 Senators'] | Corr: 24 Senators
+     OrigExpl: Article VI, Section 2: The Senate shall be composed of twenty-four Senators elected at large.
+
+300. [General Information | Philippine Constitution] The Supreme Court of the Philippines is composed of a Chief Justice and how many Associate Justices?
+     Choices: ['14 Associate Justices', '12 Associate Justices', '15 Associate Justices', '10 Associate Justices'] | Corr: 14 Associate Justices
+     OrigExpl: Article VIII, Section 4: The Supreme Court is composed of a Chief Justice and fourteen Associate Justices (total of 15 members).
+
+301. [General Information | Philippine Constitution] Which chamber of Congress has the exclusive power to initiate all cases of impeachment?
+     Choices: ['House of Representatives', 'Senate', 'Supreme Court', 'Sandiganbayan'] | Corr: House of Representatives
+     OrigExpl: Article XI, Section 3: The House of Representatives shall have the exclusive power to initiate all cases of impeachment.
+
+302. [General Information | Philippine Constitution] Which chamber of Congress has the sole power to try and decide all cases of impeachment?
+     Choices: ['Senate', 'House of Representatives', 'Supreme Court', 'Commission on Appointments'] | Corr: Senate
+     OrigExpl: Article XI, Section 3(6): The Senate shall have the sole power to try and decide all cases of impeachment.
+
+303. [General Information | Philippine Constitution] What is the mandatory retirement age for members of the Supreme Court and judges of lower courts?
+     Choices: ['70 years old', '65 years old', '60 years old', '75 years old'] | Corr: 70 years old
+     OrigExpl: Article VIII, Section 11 specifies the mandatory retirement age for Supreme Court justices and lower court judges is 70 years.
+
+304. [General Information | Republic Act No. 6713] Under RA 6713, public officials and employees must respond to letters and requests from the public within how many working days?
+     Choices: ['15 working days', '5 working days', '10 working days', '30 working days'] | Corr: 15 working days
+     OrigExpl: Section 5(a) of RA 6713 requires public officials and employees to respond within fifteen (15) working days from receipt.
+
+305. [General Information | Republic Act No. 6713] Under RA 6713, public officials and employees must file their annual SALN on or before:
+     Choices: ['April 30 of every year', 'March 31 of every year', 'May 15 of every year', 'December 31 of every year'] | Corr: April 30 of every year
+     OrigExpl: Section 8 of RA 6713 mandates filing the Statement of Assets, Liabilities, and Net Worth on or before April 30 of every year.
+
+306. [General Information | Republic Act No. 6713] Under RA 6713, a public official must submit a SALN within how many days after assumption of office?
+     Choices: ['30 days', '15 days', '60 days', '90 days'] | Corr: 30 days
+     OrigExpl: Section 8(A) of RA 6713 mandates submission of the SALN within thirty (30) days after assumption of office.
+
+307. [General Information | Republic Act No. 6713] A government worker who maintains a modest and frugal lifestyle commensurate with lawful earnings demonstrates:
+     Choices: ['Simple living', 'Political neutrality', 'Nationalism and patriotism', 'Professionalism'] | Corr: Simple living
+     OrigExpl: Section 4(h) of RA 6713 defines Simple Living as leading modest lives appropriate to their positions and income.
+
+308. [General Information | Environmental Management and Protection] Republic Act No. 9003 is officially titled the:
+     Choices: ['Ecological Solid Waste Management Act of 2000', 'Philippine Clean Air Act', 'Philippine Clean Water Act', 'Climate Change Act'] | Corr: Ecological Solid Waste Management Act of 2000
+     OrigExpl: RA 9003 provides the comprehensive legal framework for ecological solid waste management in the Philippines.
+
+309. [General Information | Environmental Management and Protection] Republic Act No. 8749 is commonly known as the:
+     Choices: ['Philippine Clean Air Act of 1999', 'Toxic Substances Act', 'Clean Water Act', 'Renewable Energy Act'] | Corr: Philippine Clean Air Act of 1999
+     OrigExpl: RA 8749 is the comprehensive air pollution control policy of the Philippines.
+
+310. [General Information | Peace and Human Rights] The Universal Declaration of Human Rights (UDHR) was adopted by the UN General Assembly on:
+     Choices: ['December 10, 1948', 'June 12, 1898', 'July 4, 1946', 'October 24, 1945'] | Corr: December 10, 1948
+     OrigExpl: Human Rights Day is celebrated worldwide every December 10, marking the adoption of the UDHR in 1948.
+
+311. [Verbal Ability | Word Meaning] The arbiter was commended for maintaining an IMPARTIAL disposition. The word IMPARTIAL means:
+     Choices: ['Unbiased and fair', 'Strict and punitive', 'Indifferent and cold', 'Hesitant'] | Corr: Unbiased and fair
+     OrigExpl: Impartial means treating all rivals or disputants equally; fair and unbiased.
+
+312. [Verbal Ability | Word Meaning] Choose the word OPPOSITE in meaning to CANDID:
+     Choices: ['Deceitful', 'Frank', 'Honest', 'Direct'] | Corr: Deceitful
+     OrigExpl: Candid means straightforward, open, and sincere. Its opposite is deceitful or secretive.
+
+313. [Verbal Ability | Word Meaning] The report was edited to remove all SUPERFLUOUS information. The word SUPERFLUOUS means:
+     Choices: ['Unnecessary and excessive', 'Essential', 'Confidential', 'Highly technical'] | Corr: Unnecessary and excessive
+     OrigExpl: Superfluous means exceeding what is sufficient or necessary; extra or redundant.
+
+314. [Verbal Ability | Sentence Completion] Choose the grammatically correct sentence:
+     Choices: ['Neither the supervisor nor the clerks were informed about the schedule.', 'Neither the supervisor nor the clerks was informed about the schedule.', 'Neither the supervisor or the clerks were informed about the schedule.', 'Neither the supervisor nor the clerks is informed about the schedule.'] | Corr: Neither the supervisor nor the clerks were informed about the schedule.
+     OrigExpl: When subjects are joined by neither... nor, the verb agrees with the nearer subject ('clerks' is plural, so 'were' is correct).
+
+315. [Verbal Ability | Sentence Completion] Between you and _____, the new civil service compensation plan is more equitable.
+     Choices: ['me', 'I', 'myself', 'mine'] | Corr: me
+     OrigExpl: The preposition 'between' requires objective pronoun cases: 'between you and me'.
+
+316. [Verbal Ability | Sentence Completion] One of the applicants _____ successfully passed the qualifying examination.
+     Choices: ['has', 'have', 'are', 'were'] | Corr: has
+     OrigExpl: The subject is 'One' (singular), so it takes the singular verb 'has'.
+
+317. [Numerical Ability | Basic Operations] What is 25% of ₱1,600?
+     Choices: ['₱400', '₱350', '₱450', '₱500'] | Corr: ₱400
+     OrigExpl: 0.25 × 1,600 = ₱400.
+
+318. [Numerical Ability | Word Problems] If 6 clerks process 240 document folders in 4 hours, how many document folders can 8 clerks process in 5 hours at the same rate?
+     Choices: ['400 folders', '360 folders', '320 folders', '450 folders'] | Corr: 400 folders
+     OrigExpl: One clerk's rate = 240 ÷ (6 × 4) = 10 folders/hr. For 8 clerks in 5 hours: 8 × 5 × 10 = 400 folders.
+
+319. [Numerical Ability | Word Problems] A father is currently 3 times as old as his son. In 12 years, he will be twice as old as his son. How old is the son now?
+     Choices: ['12 years old', '10 years old', '15 years old', '8 years old'] | Corr: 12 years old
+     OrigExpl: Let son's age = x. Father's age = 3x. In 12 years: 3x + 12 = 2(x + 12) => 3x + 12 = 2x + 24 => x = 12.
+
+320. [Numerical Ability | Word Problems] An office computer tagged at ₱25,000 is purchased with a 12% government discount. What is the final price?
+     Choices: ['₱22,000', '₱21,500', '₱22,500', '₱23,000'] | Corr: ₱22,000
+     OrigExpl: Discount = 0.12 × 25,000 = ₱3,000. Final price = ₱25,000 - ₱3,000 = ₱22,000.
+
+321. [Numerical Ability | Word Problems] The ratio of male to female applicants is 3:5. If there are 320 applicants, how many are female?
+     Choices: ['200 female applicants', '120 female applicants', '180 female applicants', '160 female applicants'] | Corr: 200 female applicants
+     OrigExpl: Total parts = 3 + 5 = 8 parts. Value of 1 part = 320 ÷ 8 = 40. Female applicants = 5 × 40 = 200.
+
+322. [Numerical Ability | Number Sequence] Find the next number in the sequence: 4, 9, 19, 39, 79, ____
+     Choices: ['159', '149', '169', '139'] | Corr: 159
+     OrigExpl: Pattern: multiply previous term by 2 and add 1 (79 × 2 + 1 = 159).
+
+323. [Numerical Ability | Number Sequence] Find the next number in the sequence: 2, 5, 10, 17, 26, ____
+     Choices: ['37', '35', '36', '38'] | Corr: 37
+     OrigExpl: Pattern: differences between terms are consecutive odd numbers (+3, +5, +7, +9, +11). 26 + 11 = 37.
+
+324. [Analytical Ability | Word Analogy] PEDIATRICIAN : CHILDREN ::
+     Choices: ['Geriatrician : Elderly', 'Dermatologist : Eyes', 'Cardiologist : Bones', 'Neurologist : Teeth'] | Corr: Geriatrician : Elderly
+     OrigExpl: A pediatrician specializes in treating children, just as a geriatrician specializes in treating the elderly.
+
+325. [Analytical Ability | Word Analogy] OASIS : DESERT ::
+     Choices: ['Island : Ocean', 'Forest : Tree', 'Cave : Mountain', 'Glacier : Ice'] | Corr: Island : Ocean
+     OrigExpl: An oasis is a fertile spot surrounded by a desert, just as an island is land surrounded by an ocean.
+
+326. [Analytical Ability | Word Analogy] EPILOGUE : NOVEL ::
+     Choices: ['Postscript : Letter', 'Preface : Book', 'Index : Chapter', 'Title : Page'] | Corr: Postscript : Letter
+     OrigExpl: An epilogue comes at the end of a novel, just as a postscript (P.S.) comes at the end of a letter.
+
+327. [Analytical Ability | Symbolic Logic] Statement: All public officials must file a SALN. Juan is a public official. Which conclusion must follow logically?
+     Choices: ['Juan must file a SALN.', 'Juan is exempt from filing a SALN.', 'Only Juan must file a SALN.', 'Juan may delay filing his SALN.'] | Corr: Juan must file a SALN.
+     OrigExpl: By deductive syllogism (Modus Ponens), if all public officials must file a SALN, and Juan is a public official, Juan must file a SALN.
+
+328. [Clerical Ability | Alphabetical Filing] Under standard Civil Service alphabetical filing rules, which of the following names should be filed FIRST?
+     Choices: ['De Castro, Antonio', 'De la Cruz, Juan', 'Dela Cruz, Arthur', 'Delos Santos, Ben'] | Corr: De Castro, Antonio
+     OrigExpl: Under letter-by-letter indexing rules: 'De Castro' precedes 'De la Cruz' because 'C-a' precedes 'C-r'.
+
+329. [Clerical Ability | Spelling] Which of the following government terms is spelled CORRECTLY?
+     Choices: ['Bureaucracy', 'Beauracracy', 'Burocracy', 'Bureaucrasy'] | Corr: Bureaucracy
+     OrigExpl: The correct English spelling is Bureaucracy (B-U-R-E-A-U-C-R-A-C-Y).
+
+330. [Clerical Ability | Spelling] Which of the following words is spelled CORRECTLY?
+     Choices: ['Liaison', 'Liason', 'Liaizon', 'Liasone'] | Corr: Liaison
+     OrigExpl: The correct English spelling is Liaison (L-I-A-I-S-O-N).
+

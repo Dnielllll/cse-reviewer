@@ -1,0 +1,5630 @@
+{
+  "constitution": [
+    {
+      "num": 1,
+      "question": "What do you call the introductory part of the Constitution?",
+      "choices": [
+        [
+          "A",
+          "Preface"
+        ],
+        [
+          "B",
+          "Amendments"
+        ],
+        [
+          "C",
+          "Preamble"
+        ],
+        [
+          "D",
+          "Bill of Rights"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 2,
+      "question": "What form of government does the Philippines adopt?",
+      "choices": [
+        [
+          "A",
+          "Republican"
+        ],
+        [
+          "B",
+          "Democratic"
+        ],
+        [
+          "C",
+          "neither a nor b"
+        ],
+        [
+          "D",
+          "both a and b"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 3,
+      "question": "What is the power of the State to take private property for public use upon payment of a just compensation?",
+      "choices": [
+        [
+          "A",
+          "right of confiscation"
+        ],
+        [
+          "B",
+          "right of limiting resources"
+        ],
+        [
+          "C",
+          "right of sequestration"
+        ],
+        [
+          "D",
+          "right of eminent domain"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 4,
+      "question": "Who among the following may issue a warrant of arrest or a search warrant?",
+      "choices": [
+        [
+          "A",
+          "a senator"
+        ],
+        [
+          "B",
+          "a judge"
+        ],
+        [
+          "C",
+          "a congressman"
+        ],
+        [
+          "D",
+          "the President"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 5,
+      "question": "A foreigner may acquire Filipino citizenship through",
+      "choices": [
+        [
+          "A",
+          "naturalization"
+        ],
+        [
+          "B",
+          "extradition"
+        ],
+        [
+          "C",
+          "rebirth"
+        ],
+        [
+          "D",
+          "Visa application"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 6,
+      "question": "The right to vote is also known as .",
+      "choices": [
+        [
+          "A",
+          "suffrage"
+        ],
+        [
+          "B",
+          "naturalization"
+        ],
+        [
+          "C",
+          "democracy"
+        ],
+        [
+          "D",
+          "plebiscite"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 7,
+      "question": "How many Senators are there in the Senate?",
+      "choices": [
+        [
+          "A",
+          "twenty-five"
+        ],
+        [
+          "B",
+          "twenty-four"
+        ],
+        [
+          "C",
+          "twelve"
+        ],
+        [
+          "D",
+          "thirty"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 8,
+      "question": "What is the minimum age requirements of a Senator?",
+      "choices": [
+        [
+          "A",
+          "thirty"
+        ],
+        [
+          "B",
+          "twenty-five"
+        ],
+        [
+          "C",
+          "twenty"
+        ],
+        [
+          "D",
+          "thirty-five"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 9,
+      "question": "Which of the following bills do not originate from the House of Representative?",
+      "choices": [
+        [
+          "A",
+          "Appropriation bills"
+        ],
+        [
+          "B",
+          "Revenue of tariff bills"
+        ],
+        [
+          "C",
+          "Amnesty"
+        ],
+        [
+          "D",
+          "Private bills"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 10,
+      "question": "The Members of the Lower House are",
+      "choices": [
+        [
+          "A",
+          "elected by region and by party list"
+        ],
+        [
+          "B",
+          "elected by region and appointed by the President"
+        ],
+        [
+          "C",
+          "elected by district and party list"
+        ],
+        [
+          "D",
+          "elected by district and appointed by the Senators"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 11,
+      "question": "The legislative power of the government shall be vested in the",
+      "choices": [
+        [
+          "A",
+          "President"
+        ],
+        [
+          "B",
+          "Congress"
+        ],
+        [
+          "C",
+          "Supreme Court"
+        ],
+        [
+          "D",
+          "all of the above"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 12,
+      "question": "Which of the following may disqualify a person from running for Presidency?",
+      "choices": [
+        [
+          "A",
+          "He is sixty years old on the day of the election."
+        ],
+        [
+          "B",
+          "He lived abroad five years preceding the election."
+        ],
+        [
+          "C",
+          "He has Filipino parents but was born in the United States."
+        ],
+        [
+          "D",
+          "He is a registered voter."
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 13,
+      "question": "Which of the following shows the transfer of power should the President be incapable of discharging his duties? → → →",
+      "choices": [
+        [
+          "A",
+          "President - Vice-President - Senate President - House Speaker"
+        ],
+        [
+          "B",
+          "President -→ Vice-President -→ Chief Justice -→ Senate President"
+        ],
+        [
+          "C",
+          "President -→ Vice-President -→ Chief Justice -→ House Speaker"
+        ],
+        [
+          "D",
+          "President -→ Vice-President -→ House Speaker -→ Senate President"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 14,
+      "question": "A member of the Supreme Court",
+      "choices": [
+        [
+          "A",
+          "must have been for fifteen years or more, a judge of a lower court."
+        ],
+        [
+          "B",
+          "must have been for ten years, a judge of the Court of Appeals"
+        ],
+        [
+          "C",
+          "may not be a member of the Philippine Bar"
+        ],
+        [
+          "D",
+          "may be a naturalized citizen"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 15,
+      "question": "The Supreme Court is composed of",
+      "choices": [
+        [
+          "A",
+          "a Chief Justice and fourteen Associate Justices"
+        ],
+        [
+          "B",
+          "two Chief Justices and fourteen Associate Justices"
+        ],
+        [
+          "C",
+          "a Chief Justic and twelve Associate Justices"
+        ],
+        [
+          "D",
+          "a Chief Justice and an indefinite number of Associate Justices"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 16,
+      "question": "Which of the following is a Constitutional Commission?",
+      "choices": [
+        [
+          "A",
+          "Commission of Human Rights"
+        ],
+        [
+          "B",
+          "Philippine Commission on Good Government"
+        ],
+        [
+          "C",
+          "Civil Service Commission"
+        ],
+        [
+          "D",
+          "Commission on Natural Resources"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 17,
+      "question": "What branch of government has the sole right to initiate all cases of impeachment?",
+      "choices": [
+        [
+          "A",
+          "Senate"
+        ],
+        [
+          "B",
+          "Commission of Election"
+        ],
+        [
+          "C",
+          "House of Representative"
+        ],
+        [
+          "D",
+          "Judiciary"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 18,
+      "question": "Which of the following is not removable from office by impeachment?",
+      "choices": [
+        [
+          "A",
+          "Member of the Supreme Court"
+        ],
+        [
+          "B",
+          "Member of the Constitutional Commissions"
+        ],
+        [
+          "C",
+          "The Ombudsman"
+        ],
+        [
+          "D",
+          "Senators"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 19,
+      "question": "The national language of the Philippines is",
+      "choices": [
+        [
+          "A",
+          "Pilipino"
+        ],
+        [
+          "B",
+          "English and Filipino"
+        ],
+        [
+          "C",
+          "Tagalog"
+        ],
+        [
+          "D",
+          "Filipino"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 20,
+      "question": "Who may propose any amendment to, or revision of the Constitution?",
+      "choices": [
+        [
+          "A",
+          "Congress or a Constitutional Convention"
+        ],
+        [
+          "B",
+          "Congress and a Constitutional Convention"
+        ],
+        [
+          "C",
+          "Judiciary and Congress"
+        ],
+        [
+          "D",
+          "Judiciary and Constitutional Convention"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 21,
+      "question": "What tax is paid by individuals who derive compensation income?",
+      "choices": [
+        [
+          "A",
+          "Value added tax"
+        ],
+        [
+          "B",
+          "Excise tax"
+        ],
+        [
+          "C",
+          "Income tax"
+        ],
+        [
+          "D",
+          "Real estate tax"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 23,
+      "question": "Which of the following statements is true about taxes?",
+      "choices": [
+        [
+          "A",
+          "It is a voluntary payment"
+        ],
+        [
+          "B",
+          "It is payable both in cash and in kind"
+        ],
+        [
+          "C",
+          "It is an enforced contribution"
+        ],
+        [
+          "D",
+          "It is based on one’s desire to pay."
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 24,
+      "question": "What tax is imposed on one’s right to transmit property at death, and is measured by the value of the property?",
+      "choices": [
+        [
+          "A",
+          "Excise tax"
+        ],
+        [
+          "B",
+          "Withholding tax"
+        ],
+        [
+          "C",
+          "Donor’s tax"
+        ],
+        [
+          "D",
+          "Estate tax"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 25,
+      "question": "Which of the following is classified as being a “Head of the Family” for income tax purposes?",
+      "choices": [
+        [
+          "A",
+          "a married individual with dependents"
+        ],
+        [
+          "B",
+          "an unmarried individual with dependents"
+        ],
+        [
+          "C",
+          "a married individual without dependents"
+        ],
+        [
+          "D",
+          "an unmarried individual without dependents"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 26,
+      "question": "What Act implements the mandate for the “State to make essential goods, health and other social services available to all the people at affordable cost?”",
+      "choices": [
+        [
+          "A",
+          "Land Reform Program"
+        ],
+        [
+          "B",
+          "Generics Act"
+        ],
+        [
+          "C",
+          "Resettlement Act"
+        ],
+        [
+          "D",
+          "Freedom Act"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 27,
+      "question": "Which of the following is true about elective local officials?",
+      "choices": [
+        [
+          "A",
+          "The term of office is three years"
+        ],
+        [
+          "B",
+          "Barangay officials’ term of office is indefinite"
+        ],
+        [
+          "C",
+          "An official may be reelected indefinitely"
+        ],
+        [
+          "D",
+          "An official may not serve for less than three terms"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 28,
+      "question": "What may be classified as alienable lands of the public domain?",
+      "choices": [
+        [
+          "A",
+          "forest"
+        ],
+        [
+          "B",
+          "mineral lands"
+        ],
+        [
+          "C",
+          "national park"
+        ],
+        [
+          "D",
+          "agricultural lands"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 29,
+      "question": "What is the maximum equity for aliens in a corporation or association in the exploration development and utilization of natural resources?",
+      "choices": [
+        [
+          "A",
+          "60%"
+        ],
+        [
+          "B",
+          "40%"
+        ],
+        [
+          "C",
+          "50%"
+        ],
+        [
+          "D",
+          "30%"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 30,
+      "question": "What is recognized by the State as the foundation of the nation?",
+      "choices": [
+        [
+          "A",
+          "barangay"
+        ],
+        [
+          "B",
+          "community"
+        ],
+        [
+          "C",
+          "family"
+        ],
+        [
+          "D",
+          "municipality **"
+        ]
+      ],
+      "correct": "C"
+    }
+  ],
+  "inductive": [
+    {
+      "num": 1,
+      "question": "3 6 9 12 15",
+      "choices": [
+        [
+          "A",
+          "2"
+        ],
+        [
+          "B",
+          "18"
+        ],
+        [
+          "C",
+          "22"
+        ],
+        [
+          "D",
+          "20"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 2,
+      "question": "C E G I K",
+      "choices": [
+        [
+          "A",
+          "L"
+        ],
+        [
+          "B",
+          "M"
+        ],
+        [
+          "C",
+          "N"
+        ],
+        [
+          "D",
+          "O"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 3,
+      "question": "I K M O Q",
+      "choices": [
+        [
+          "A",
+          "R"
+        ],
+        [
+          "B",
+          "T"
+        ],
+        [
+          "C",
+          "S"
+        ],
+        [
+          "D",
+          "P"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 4,
+      "question": "B D F H J",
+      "choices": [
+        [
+          "A",
+          "L"
+        ],
+        [
+          "B",
+          "M"
+        ],
+        [
+          "C",
+          "N"
+        ],
+        [
+          "D",
+          "P"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 5,
+      "question": "10 17 26 37",
+      "choices": [
+        [
+          "A",
+          "48"
+        ],
+        [
+          "B",
+          "49"
+        ],
+        [
+          "C",
+          "50"
+        ],
+        [
+          "D",
+          "51"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 6,
+      "question": "37 50 65 82",
+      "choices": [
+        [
+          "A",
+          "98"
+        ],
+        [
+          "B",
+          "99"
+        ],
+        [
+          "C",
+          "100"
+        ],
+        [
+          "D",
+          "101"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 7,
+      "question": "3 9 5 25 8 64 12 144",
+      "choices": [
+        [
+          "A",
+          "15"
+        ],
+        [
+          "B",
+          "17"
+        ],
+        [
+          "C",
+          "20"
+        ],
+        [
+          "D",
+          "16"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 8,
+      "question": "AB EF IJ MN",
+      "choices": [
+        [
+          "A",
+          "OP"
+        ],
+        [
+          "B",
+          "PQ"
+        ],
+        [
+          "C",
+          "QR"
+        ],
+        [
+          "D",
+          "RS"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 9,
+      "question": "ZY WV TS QP",
+      "choices": [
+        [
+          "A",
+          "NM"
+        ],
+        [
+          "B",
+          "ML"
+        ],
+        [
+          "C",
+          "LK"
+        ],
+        [
+          "D",
+          "KJ"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 10,
+      "question": "DC HG LK PO",
+      "choices": [
+        [
+          "A",
+          "OP"
+        ],
+        [
+          "B",
+          "RQ"
+        ],
+        [
+          "C",
+          "SR"
+        ],
+        [
+          "D",
+          "TS"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 11,
+      "question": "1 2 5 6 11 12 19 20",
+      "choices": [
+        [
+          "A",
+          "25"
+        ],
+        [
+          "B",
+          "27"
+        ],
+        [
+          "C",
+          "29"
+        ],
+        [
+          "D",
+          "31"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 12,
+      "question": "4 9 5 11 6 13 7 15",
+      "choices": [
+        [
+          "A",
+          "19"
+        ],
+        [
+          "B",
+          "9"
+        ],
+        [
+          "C",
+          "8"
+        ],
+        [
+          "D",
+          "17"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 13,
+      "question": "6 12 36 72 216",
+      "choices": [
+        [
+          "A",
+          "250"
+        ],
+        [
+          "B",
+          "300"
+        ],
+        [
+          "C",
+          "400"
+        ],
+        [
+          "D",
+          "432"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 14,
+      "question": "A C C F F F",
+      "choices": [
+        [
+          "A",
+          "J"
+        ],
+        [
+          "B",
+          "G"
+        ],
+        [
+          "C",
+          "K"
+        ],
+        [
+          "D",
+          "V"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 15,
+      "question": "1 2 6 12 36",
+      "choices": [
+        [
+          "A",
+          "50"
+        ],
+        [
+          "B",
+          "52"
+        ],
+        [
+          "C",
+          "70"
+        ],
+        [
+          "D",
+          "72"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 16,
+      "question": "H H L L P P T T",
+      "choices": [
+        [
+          "A",
+          "V"
+        ],
+        [
+          "B",
+          "X"
+        ],
+        [
+          "C",
+          "Y"
+        ],
+        [
+          "D",
+          "Z"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 17,
+      "question": "E F H G I J",
+      "choices": [
+        [
+          "A",
+          "LK"
+        ],
+        [
+          "B",
+          "JL"
+        ],
+        [
+          "C",
+          "KM"
+        ],
+        [
+          "D",
+          "MN"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 18,
+      "question": "6 12 7 11 8 10",
+      "choices": [
+        [
+          "A",
+          "13"
+        ],
+        [
+          "B",
+          "7"
+        ],
+        [
+          "C",
+          "10"
+        ],
+        [
+          "D",
+          "9"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 19,
+      "question": "A C F J O",
+      "choices": [
+        [
+          "A",
+          "T"
+        ],
+        [
+          "B",
+          "U"
+        ],
+        [
+          "C",
+          "S"
+        ],
+        [
+          "D",
+          "R"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 20,
+      "question": "B DE GHI",
+      "choices": [
+        [
+          "A",
+          "MNDP"
+        ],
+        [
+          "B",
+          "LMNO"
+        ],
+        [
+          "C",
+          "JKLM"
+        ],
+        [
+          "D",
+          "KLMN"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 21,
+      "question": "A B C D E F",
+      "choices": [
+        [
+          "A",
+          "J"
+        ],
+        [
+          "B",
+          "I"
+        ],
+        [
+          "C",
+          "H"
+        ],
+        [
+          "D",
+          "G"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 22,
+      "question": "N O P Q R S",
+      "choices": [
+        [
+          "A",
+          "W"
+        ],
+        [
+          "B",
+          "V"
+        ],
+        [
+          "C",
+          "U"
+        ],
+        [
+          "D",
+          "T"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 23,
+      "question": "3 8 48 55 440",
+      "choices": [
+        [
+          "A",
+          "448"
+        ],
+        [
+          "B",
+          "449"
+        ],
+        [
+          "C",
+          "450"
+        ],
+        [
+          "D",
+          "451"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 24,
+      "question": "16 12 17 11 18",
+      "choices": [
+        [
+          "A",
+          "7"
+        ],
+        [
+          "B",
+          "9"
+        ],
+        [
+          "C",
+          "10"
+        ],
+        [
+          "D",
+          "12"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 25,
+      "question": "29 58 29 145 29",
+      "choices": [
+        [
+          "A",
+          "231"
+        ],
+        [
+          "B",
+          "232"
+        ],
+        [
+          "C",
+          "233"
+        ],
+        [
+          "D",
+          "234"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 26,
+      "question": "MZ KX IV GT",
+      "choices": [
+        [
+          "A",
+          "ER"
+        ],
+        [
+          "B",
+          "FS"
+        ],
+        [
+          "C",
+          "DQ"
+        ],
+        [
+          "D",
+          "CP"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 27,
+      "question": "LO KP JQ IR HS",
+      "choices": [
+        [
+          "A",
+          "GT"
+        ],
+        [
+          "B",
+          "FU"
+        ],
+        [
+          "C",
+          "EV"
+        ],
+        [
+          "D",
+          "DW"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 28,
+      "question": "G F I H K",
+      "choices": [
+        [
+          "A",
+          "J"
+        ],
+        [
+          "B",
+          "M"
+        ],
+        [
+          "C",
+          "L"
+        ],
+        [
+          "D",
+          "O"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 29,
+      "question": "AZ BY CX DW EV",
+      "choices": [
+        [
+          "A",
+          "GT"
+        ],
+        [
+          "B",
+          "FU"
+        ],
+        [
+          "C",
+          "HS"
+        ],
+        [
+          "D",
+          "IR"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 30,
+      "question": "396 384 370 354 336",
+      "choices": [
+        [
+          "A",
+          "318"
+        ],
+        [
+          "B",
+          "314"
+        ],
+        [
+          "C",
+          "316"
+        ],
+        [
+          "D",
+          "314"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 31,
+      "question": "15 17 18 21 22",
+      "choices": [
+        [
+          "A",
+          "23"
+        ],
+        [
+          "B",
+          "25"
+        ],
+        [
+          "C",
+          "24"
+        ],
+        [
+          "D",
+          "26"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 32,
+      "question": "7 21 14 42 42",
+      "choices": [
+        [
+          "A",
+          "84"
+        ],
+        [
+          "B",
+          "96"
+        ],
+        [
+          "C",
+          "124"
+        ],
+        [
+          "D",
+          "126"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 33,
+      "question": "314 321 322 330 332",
+      "choices": [
+        [
+          "A",
+          "340"
+        ],
+        [
+          "B",
+          "341"
+        ],
+        [
+          "C",
+          "342"
+        ],
+        [
+          "D",
+          "343"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 34,
+      "question": "F21 H19 K16 O12 T7",
+      "choices": [
+        [
+          "A",
+          "A26"
+        ],
+        [
+          "B",
+          "Z1"
+        ],
+        [
+          "C",
+          "X3"
+        ],
+        [
+          "D",
+          "B25"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 35,
+      "question": "I18 K16 M14 O12",
+      "choices": [
+        [
+          "A",
+          "P10"
+        ],
+        [
+          "B",
+          "Q11"
+        ],
+        [
+          "C",
+          "Q10"
+        ],
+        [
+          "D",
+          "P11"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 36,
+      "question": "BO DQ FS HU JW",
+      "choices": [
+        [
+          "A",
+          "KX"
+        ],
+        [
+          "B",
+          "IV"
+        ],
+        [
+          "C",
+          "LY"
+        ],
+        [
+          "D",
+          "MZ"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 37,
+      "question": "BC PQ EF HU JW",
+      "choices": [
+        [
+          "A",
+          "UJ"
+        ],
+        [
+          "B",
+          "KL"
+        ],
+        [
+          "C",
+          "VW"
+        ],
+        [
+          "D",
+          "HI"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 38,
+      "question": "E4 G6 I8 K10 M12",
+      "choices": [
+        [
+          "A",
+          "O14"
+        ],
+        [
+          "B",
+          "Q16"
+        ],
+        [
+          "C",
+          "N14"
+        ],
+        [
+          "D",
+          "L16"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 39,
+      "question": "DQ4 GT7 CP3 HU8 BO2",
+      "choices": [
+        [
+          "A",
+          "IV9"
+        ],
+        [
+          "B",
+          "KX11"
+        ],
+        [
+          "C",
+          "JW10"
+        ],
+        [
+          "D",
+          "MZ13"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 40,
+      "question": "AN1 CP3 ER5 GT7 IV9 KX11",
+      "choices": [
+        [
+          "A",
+          "LY12"
+        ],
+        [
+          "B",
+          "MZ13"
+        ],
+        [
+          "C",
+          "JW10"
+        ],
+        [
+          "D",
+          "HU8"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 41,
+      "question": "A1 C3 E5",
+      "choices": [
+        [
+          "A",
+          "F6"
+        ],
+        [
+          "B",
+          "G7"
+        ],
+        [
+          "C",
+          "J11"
+        ],
+        [
+          "D",
+          "K19"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 42,
+      "question": "A26 C24 EF21",
+      "choices": [
+        [
+          "A",
+          "P12"
+        ],
+        [
+          "B",
+          "H14"
+        ],
+        [
+          "C",
+          "J17"
+        ],
+        [
+          "D",
+          "L19"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 43,
+      "question": "J10 L12 N14",
+      "choices": [
+        [
+          "A",
+          "O15"
+        ],
+        [
+          "B",
+          "P16"
+        ],
+        [
+          "C",
+          "G14"
+        ],
+        [
+          "D",
+          "U34"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 44,
+      "question": "8R 6T 4V",
+      "choices": [
+        [
+          "A",
+          "17j"
+        ],
+        [
+          "B",
+          "15e"
+        ],
+        [
+          "C",
+          "24w"
+        ],
+        [
+          "D",
+          "2x"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 45,
+      "question": "J1017 L1215 N1413",
+      "choices": [
+        [
+          "A",
+          "R125"
+        ],
+        [
+          "B",
+          "P1611"
+        ],
+        [
+          "C",
+          "T416"
+        ],
+        [
+          "D",
+          "Q678"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 46,
+      "question": "AC FH KM",
+      "choices": [
+        [
+          "A",
+          "AB"
+        ],
+        [
+          "B",
+          "EF"
+        ],
+        [
+          "C",
+          "PR"
+        ],
+        [
+          "D",
+          "VW"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 47,
+      "question": "1516 1819 2122",
+      "choices": [
+        [
+          "A",
+          "1716"
+        ],
+        [
+          "B",
+          "1115"
+        ],
+        [
+          "C",
+          "2324"
+        ],
+        [
+          "D",
+          "2425"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 48,
+      "question": "1121 2242 3483",
+      "choices": [
+        [
+          "A",
+          "4964"
+        ],
+        [
+          "B",
+          "6766"
+        ],
+        [
+          "C",
+          "4844"
+        ],
+        [
+          "D",
+          "4994"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 49,
+      "question": "aa33bb cc77dd ee1111ff",
+      "choices": [
+        [
+          "A",
+          "gg1516hh"
+        ],
+        [
+          "B",
+          "gg1515hh"
+        ],
+        [
+          "C",
+          "gg1717hh"
+        ],
+        [
+          "D",
+          "gg1816hh"
+        ]
+      ],
+      "correct": "B"
+    }
+  ],
+  "alphabetizing": [
+    {
+      "num": 1,
+      "question": "A. Commission on the Filipino Language B. Commission on Human Rights C. Commission on Higher Education D. Commission on Population",
+      "choices": [
+        [
+          "A",
+          "ABCD"
+        ],
+        [
+          "B",
+          "CBDA"
+        ],
+        [
+          "C",
+          "BCDA"
+        ],
+        [
+          "D",
+          "ACBD"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 2,
+      "question": "A. Cooperative Development Authority B. Cottage Industry Development Enterprise C. Cottage Industry Technology Center D. Council for the Welfare of Children",
+      "choices": [
+        [
+          "A",
+          "ABCD"
+        ],
+        [
+          "B",
+          "ACBD"
+        ],
+        [
+          "C",
+          "BCAD"
+        ],
+        [
+          "D",
+          "CBAD"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 3,
+      "question": "A. Food and Nutrition Research Institute B. Fiber Industry Development Authority C. Foreign Service Institute D. Family Planning Organization of the Philippines",
+      "choices": [
+        [
+          "A",
+          "ABCD"
+        ],
+        [
+          "B",
+          "BACD"
+        ],
+        [
+          "C",
+          "DBCA"
+        ],
+        [
+          "D",
+          "DBAC"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 4,
+      "question": "A. Insurance Commission B. Industrial Technology Development Institute C. Institute of Labor and Manpower Studies D. Instructional Materials Corporation",
+      "choices": [
+        [
+          "A",
+          "BDCA"
+        ],
+        [
+          "B",
+          "BACD"
+        ],
+        [
+          "C",
+          "BCDA"
+        ],
+        [
+          "D",
+          "BADC"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 5,
+      "question": "A. Presidential Commission on Good Governance B. Presidential Commission to Fight Poverty C. Presidential Commission for the Urban Poor D. Presidential Commission on Human Rights",
+      "choices": [
+        [
+          "A",
+          "CBAD"
+        ],
+        [
+          "B",
+          "CBAD"
+        ],
+        [
+          "C",
+          "CABD"
+        ],
+        [
+          "D",
+          "CADB"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 6,
+      "question": "A. AA Industrial Chemical Supply B. AB Capital and Investment Corporation C. A Soriano Aviation Incorporated D. A-1 Driving Company Incorporated",
+      "choices": [
+        [
+          "A",
+          "DCAB"
+        ],
+        [
+          "B",
+          "DCBA"
+        ],
+        [
+          "C",
+          "ABCD"
+        ],
+        [
+          "D",
+          "CABD"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 7,
+      "question": "A. Ayala Plans Inc. B. Ayala Health Care, Inc. C. Ayala Land Inc. D. Ayala Life Assurance Inc.",
+      "choices": [
+        [
+          "A",
+          "BCDA"
+        ],
+        [
+          "B",
+          "ABCD"
+        ],
+        [
+          "C",
+          "DCBA"
+        ],
+        [
+          "D",
+          "BACD"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 8,
+      "question": "A. Filspin Incorporated B. Filway Marketing Inc. C. Filsov Shipping Company D. Fina Products Inc.",
+      "choices": [
+        [
+          "A",
+          "ACDB"
+        ],
+        [
+          "B",
+          "CABD"
+        ],
+        [
+          "C",
+          "BCAD"
+        ],
+        [
+          "D",
+          "BACD"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 9,
+      "question": "A. John Shannon Montessori B. John Paul Hospital C. John Robert Powers D. John Nelson and Associates",
+      "choices": [
+        [
+          "A",
+          "DACB"
+        ],
+        [
+          "B",
+          "DBCA"
+        ],
+        [
+          "C",
+          "DCBA"
+        ],
+        [
+          "D",
+          "DABC"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 10,
+      "question": "A. Sports Zone Restaurant B. Sports Resources Inc. C. Sports Values Inc. D. Sports House and General Merchandise",
+      "choices": [
+        [
+          "A",
+          "ABCD"
+        ],
+        [
+          "B",
+          "BCDA"
+        ],
+        [
+          "C",
+          "CBDA"
+        ],
+        [
+          "D",
+          "DBCA"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 11,
+      "question": "A. Abad, Josephine B. Abad, Jason C. Abad, Joseph D. Abad, June",
+      "choices": [
+        [
+          "A",
+          "DBCA"
+        ],
+        [
+          "B",
+          "DBAC"
+        ],
+        [
+          "C",
+          "BDCA"
+        ],
+        [
+          "D",
+          "BCDA"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 12,
+      "question": "A. St. Stephen’s School B. St. Stephen’s University C. St. Scholastica’s Academy D. St. Scholastica’s College",
+      "choices": [
+        [
+          "A",
+          "ABCD"
+        ],
+        [
+          "B",
+          "CDBA"
+        ],
+        [
+          "C",
+          "CDAB"
+        ],
+        [
+          "D",
+          "DCAB"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 13,
+      "question": "A. Santos, Anita B. Santos, Ana C. Santos, Antonio D. Santos, Anthony",
+      "choices": [
+        [
+          "A",
+          "CDBA"
+        ],
+        [
+          "B",
+          "DCBA"
+        ],
+        [
+          "C",
+          "BADC"
+        ],
+        [
+          "D",
+          "BACD"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 14,
+      "question": "A. Philippine Daily Inquirer B. Philippine Star C. Philippine Herald D. Philippine Tribune",
+      "choices": [
+        [
+          "A",
+          "ABCD"
+        ],
+        [
+          "B",
+          "ACBD"
+        ],
+        [
+          "C",
+          "ADCB"
+        ],
+        [
+          "D",
+          "ACDB"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 15,
+      "question": "A. Luna, Antonio B. Luna, Juan C. Luna, Olive D. Luna, Oliver",
+      "choices": [
+        [
+          "A",
+          "ABCD"
+        ],
+        [
+          "B",
+          "ABDC"
+        ],
+        [
+          "C",
+          "ACBD"
+        ],
+        [
+          "D",
+          "ADCB"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 16,
+      "question": "A. Felimon, Jason B. Felipe, Julian C. Felimon, Jamie D. Felipe, Julia",
+      "choices": [
+        [
+          "A",
+          "CADB"
+        ],
+        [
+          "B",
+          "ACBD"
+        ],
+        [
+          "C",
+          "CABD"
+        ],
+        [
+          "D",
+          "ACDB"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 17,
+      "question": "A. UP Institute for Small Scale Industries B. UP Institute for Science and Math Education C. UP Institute of Biology D. UP Institute of Chemistry",
+      "choices": [
+        [
+          "A",
+          "ABCD"
+        ],
+        [
+          "B",
+          "BACD"
+        ],
+        [
+          "C",
+          "CDAB"
+        ],
+        [
+          "D",
+          "CDBA"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 18,
+      "question": "A. Bureau of Post B. Bureau of Internal Revenue C. Bureau of Mines D. Bureau of Fisheries and Aquatic Resources",
+      "choices": [
+        [
+          "A",
+          "DBCA"
+        ],
+        [
+          "B",
+          "DABC"
+        ],
+        [
+          "C",
+          "DCBA"
+        ],
+        [
+          "D",
+          "DBAC"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 20,
+      "question": "A.Quesada, Arianne B. Quisumbing, Armie C. Quintin, Adela D. Quezon, Aurora",
+      "choices": [
+        [
+          "A",
+          "ABCD"
+        ],
+        [
+          "B",
+          "ADCB"
+        ],
+        [
+          "C",
+          "ACBD"
+        ],
+        [
+          "D",
+          "ABDC"
+        ]
+      ],
+      "correct": "B"
+    }
+  ],
+  "synonyms": [
+    {
+      "num": 1,
+      "question": "We should never be **apathetic** towards other people for we have a social responsibility to fulfill.",
+      "choices": [
+        [
+          "A",
+          "i ndi ffere nt"
+        ],
+        [
+          "B",
+          "con c ern ed"
+        ],
+        [
+          "C",
+          "generous"
+        ],
+        [
+          "D",
+          "worried"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 2,
+      "question": "A good leader should be **cognizant** of the numerous issues that affect his constituents.",
+      "choices": [
+        [
+          "A",
+          "aware"
+        ],
+        [
+          "B",
+          "uninformed"
+        ],
+        [
+          "C",
+          "confused"
+        ],
+        [
+          "D",
+          "idealistic"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 3,
+      "question": "Always be careful not to issue any **disparaging** remarks against other people.",
+      "choices": [
+        [
+          "A",
+          "praising"
+        ],
+        [
+          "B",
+          "confusing"
+        ],
+        [
+          "C",
+          "damaging"
+        ],
+        [
+          "D",
+          "discouragin"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 4,
+      "question": "Flowers are **ephemeral** ; they bloom yet wither in a week or so later.",
+      "choices": [
+        [
+          "A",
+          "shrivel"
+        ],
+        [
+          "B",
+          "long lasting"
+        ],
+        [
+          "C",
+          "beautiful"
+        ],
+        [
+          "D",
+          "short lived"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 5,
+      "question": "A **fastidious** person will never find true happiness.",
+      "choices": [
+        [
+          "A",
+          "simple"
+        ],
+        [
+          "B",
+          "choosy"
+        ],
+        [
+          "C",
+          "greedy"
+        ],
+        [
+          "D",
+          "contented"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 6,
+      "question": "The Ortigas Center is filled with **gargantuan** buildings, some having up to 50 floors.",
+      "choices": [
+        [
+          "A",
+          "crowded"
+        ],
+        [
+          "B",
+          "old and weak"
+        ],
+        [
+          "C",
+          "fist class"
+        ],
+        [
+          "D",
+          "gigantic"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 7,
+      "question": "Nobody like **haughty** Monty who kept bragging about his riches.",
+      "choices": [
+        [
+          "A",
+          "arrogant"
+        ],
+        [
+          "B",
+          "foolish"
+        ],
+        [
+          "C",
+          "respectable"
+        ],
+        [
+          "D",
+          "dependable"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 8,
+      "question": "The corrupt policeman was discharged form service due to his **ignominious** act of accepting bribes.",
+      "choices": [
+        [
+          "A",
+          "honorable"
+        ],
+        [
+          "B",
+          "disrespectable"
+        ],
+        [
+          "C",
+          "unwanted"
+        ],
+        [
+          "D",
+          "remarkable"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 9,
+      "question": "The **impudent** child was scolded for answering back to older people.",
+      "choices": [
+        [
+          "A",
+          "respectful"
+        ],
+        [
+          "B",
+          "honorable"
+        ],
+        [
+          "C",
+          "clever"
+        ],
+        [
+          "D",
+          "rude"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 10,
+      "question": "Spores are **infinitesimal** reproductive units of fungi and lower plants.",
+      "choices": [
+        [
+          "A",
+          "invisible"
+        ],
+        [
+          "B",
+          "interesting"
+        ],
+        [
+          "C",
+          "microscopic"
+        ],
+        [
+          "D",
+          "large"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 11,
+      "question": "Never trust an **insidious** person because you’ll never know what goes in his mind.",
+      "choices": [
+        [
+          "A",
+          "honest"
+        ],
+        [
+          "B",
+          "treacherous"
+        ],
+        [
+          "C",
+          "loyal"
+        ],
+        [
+          "D",
+          "trustworthy"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 12,
+      "question": "Jessa is an **irascible** girl who frequently has tantrums.",
+      "choices": [
+        [
+          "A",
+          "impatient"
+        ],
+        [
+          "B",
+          "cheerful"
+        ],
+        [
+          "C",
+          "hot-tempered"
+        ],
+        [
+          "D",
+          "jolly"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 13,
+      "question": "Surgeons should be **meticulous** especially when performing operations.",
+      "choices": [
+        [
+          "A",
+          "careful"
+        ],
+        [
+          "B",
+          "car el es s"
+        ],
+        [
+          "C",
+          "strict"
+        ],
+        [
+          "D",
+          "lenient"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 14,
+      "question": "Christ teaches us to be concerned about putting up riches in heaven and not to be obsessed with **mundane** things.",
+      "choices": [
+        [
+          "A",
+          "temporary"
+        ],
+        [
+          "B",
+          "worldly"
+        ],
+        [
+          "C",
+          "insignificant"
+        ],
+        [
+          "D",
+          "important"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 15,
+      "question": "Rochelle has difficulty seeing things from afar because she is **myophic** .",
+      "choices": [
+        [
+          "A",
+          "cross-eyed"
+        ],
+        [
+          "B",
+          "eagle-yed"
+        ],
+        [
+          "C",
+          "farsighted"
+        ],
+        [
+          "D",
+          "nearsighted"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 16,
+      "question": "Regina, being a chilld of three, is **oblivious** to the world around her.",
+      "choices": [
+        [
+          "A",
+          "careful"
+        ],
+        [
+          "B",
+          "carefree"
+        ],
+        [
+          "C",
+          "aware"
+        ],
+        [
+          "D",
+          "unmindful"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 18,
+      "question": "The **piquant** mouse was able to find its way out of the maze in a short while.",
+      "choices": [
+        [
+          "A",
+          "dumb"
+        ],
+        [
+          "B",
+          "clever"
+        ],
+        [
+          "C",
+          "small"
+        ],
+        [
+          "D",
+          "unusual"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 20,
+      "question": "A **prudent** person is not easily deceived.",
+      "choices": [
+        [
+          "A",
+          "loyal"
+        ],
+        [
+          "B",
+          "careless"
+        ],
+        [
+          "C",
+          "wise"
+        ],
+        [
+          "D",
+          "foolish"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 21,
+      "question": "“Spare the rod and spoil the child” is a common **aphorism** .",
+      "choices": [
+        [
+          "A",
+          "slogan"
+        ],
+        [
+          "B",
+          "battle cry"
+        ],
+        [
+          "C",
+          "proverb"
+        ],
+        [
+          "D",
+          "motto"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 22,
+      "question": "Charlie’s **deportment** is highly commendable.",
+      "choices": [
+        [
+          "A",
+          "belief"
+        ],
+        [
+          "B",
+          "behavior"
+        ],
+        [
+          "C",
+          "intelligence"
+        ],
+        [
+          "D",
+          "competence"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 23,
+      "question": "For **enmity** and hate are contrary to friendship and concord.",
+      "choices": [
+        [
+          "A",
+          "agreement"
+        ],
+        [
+          "B",
+          "mutual hatred"
+        ],
+        [
+          "C",
+          "confusion"
+        ],
+        [
+          "D",
+          "division"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 24,
+      "question": "The Filipino’s **fortitude** is the reason why he seldom complains.",
+      "choices": [
+        [
+          "A",
+          "endurance"
+        ],
+        [
+          "B",
+          "peace-loving"
+        ],
+        [
+          "C",
+          "discontent"
+        ],
+        [
+          "D",
+          "satisfaction"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 25,
+      "question": "Poverty should never be viewed as an **impediment** towards attaining good education.",
+      "choices": [
+        [
+          "A",
+          "reason"
+        ],
+        [
+          "B",
+          "way"
+        ],
+        [
+          "C",
+          "link"
+        ],
+        [
+          "D",
+          "obstruction"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 28,
+      "question": "Clowns are never **vapid** but the sick usually are.",
+      "choices": [
+        [
+          "A",
+          "lively and energetic"
+        ],
+        [
+          "B",
+          "lacking spirit and liveliness"
+        ],
+        [
+          "C",
+          "clumsy"
+        ],
+        [
+          "D",
+          "funny"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 30,
+      "question": "Dentists believe that babies should be **weaned** from feeding bottles as soon as possible to prevent malformation of the infant’s erupting teeth.",
+      "choices": [
+        [
+          "A",
+          "get used to"
+        ],
+        [
+          "B",
+          "develop hatred for"
+        ],
+        [
+          "C",
+          "free from dependence"
+        ],
+        [
+          "D",
+          "make more dependent"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 31,
+      "question": "Some people believe that Balete Drive is haunted because a **wraith** of a woman’s appears there.",
+      "choices": [
+        [
+          "A",
+          "shadow"
+        ],
+        [
+          "B",
+          "statue"
+        ],
+        [
+          "C",
+          "reflection"
+        ],
+        [
+          "D",
+          "ghost"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 32,
+      "question": "She looks **unkempt** with her wavy coarse hair falling freely behind her back.",
+      "choices": [
+        [
+          "A",
+          "pretty"
+        ],
+        [
+          "B",
+          "neat"
+        ],
+        [
+          "C",
+          "prim and proper"
+        ],
+        [
+          "D",
+          "untidy"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 34,
+      "question": "Sherlock Holmes is a famous **sleuth** .",
+      "choices": [
+        [
+          "A",
+          "adventurer"
+        ],
+        [
+          "B",
+          "scientist"
+        ],
+        [
+          "C",
+          "detective"
+        ],
+        [
+          "D",
+          "criminal"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 35,
+      "question": "Mindy **runmaged** through the chest of old clothes for something usable to donate.",
+      "choices": [
+        [
+          "A",
+          "searched thourgh"
+        ],
+        [
+          "B",
+          "wandered through"
+        ],
+        [
+          "C",
+          "passed through"
+        ],
+        [
+          "D",
+          "scattered"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 37,
+      "question": "To **augment** the policemen’s incom, the government allowed them to take parttime jobs.",
+      "choices": [
+        [
+          "A",
+          "increase"
+        ],
+        [
+          "B",
+          "contribute"
+        ],
+        [
+          "C",
+          "limit"
+        ],
+        [
+          "D",
+          "remove"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 38,
+      "question": "A person’s reputation is very important so be very careful not to **calumniate** anybody.",
+      "choices": [
+        [
+          "A",
+          "embarass"
+        ],
+        [
+          "B",
+          "abuse"
+        ],
+        [
+          "C",
+          "tease"
+        ],
+        [
+          "D",
+          "slander"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 39,
+      "question": "The footprints were **effaced** when the floor was mopped.",
+      "choices": [
+        [
+          "A",
+          "printed"
+        ],
+        [
+          "B",
+          "erased"
+        ],
+        [
+          "C",
+          "deformed"
+        ],
+        [
+          "D",
+          "developed"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 40,
+      "question": "The plane **overshot** the runway and landed on a ditch.",
+      "choices": [
+        [
+          "A",
+          "passed through"
+        ],
+        [
+          "B",
+          "passed by"
+        ],
+        [
+          "C",
+          "went beyond"
+        ],
+        [
+          "D",
+          "did not reach"
+        ]
+      ],
+      "correct": "C"
+    }
+  ],
+  "antonyms": [
+    {
+      "num": 1,
+      "question": "Hanna **accompanied** her sister to the drugstore.",
+      "choices": [
+        [
+          "A",
+          "followed"
+        ],
+        [
+          "B",
+          "letgoonone’s own"
+        ],
+        [
+          "C",
+          "left behind"
+        ],
+        [
+          "D",
+          "stopped"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 2,
+      "question": "Beside the **boulevard** are gigantic buildings.",
+      "choices": [
+        [
+          "A",
+          "alley"
+        ],
+        [
+          "B",
+          "str eet"
+        ],
+        [
+          "C",
+          "avenue"
+        ],
+        [
+          "D",
+          "road"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 3,
+      "question": "He often got into trouble because he was **brusque** .",
+      "choices": [
+        [
+          "A",
+          "blunt"
+        ],
+        [
+          "B",
+          "rude"
+        ],
+        [
+          "C",
+          "refined"
+        ],
+        [
+          "D",
+          "curt"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 4,
+      "question": "The reporter’s **candid** remarks caught the mayoralty candidate off-guard.",
+      "choices": [
+        [
+          "A",
+          "secret"
+        ],
+        [
+          "B",
+          "frank"
+        ],
+        [
+          "C",
+          "well-thought"
+        ],
+        [
+          "D",
+          "reserved"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 10,
+      "question": "The **heathens** used to practice cannibalism.",
+      "choices": [
+        [
+          "A",
+          "uncivilized people"
+        ],
+        [
+          "B",
+          "barbaric people"
+        ],
+        [
+          "C",
+          "old people"
+        ],
+        [
+          "D",
+          "d.cultured people"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 11,
+      "question": "Keep on believing that physical disability is not a **hindrance** to success.",
+      "choices": [
+        [
+          "A",
+          "block"
+        ],
+        [
+          "B",
+          "stepping stone"
+        ],
+        [
+          "C",
+          "opportunity"
+        ],
+        [
+          "D",
+          "difficulty"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 12,
+      "question": "Never operate a machine once you are **inebriated** .",
+      "choices": [
+        [
+          "A",
+          "sober"
+        ],
+        [
+          "B",
+          "drunk"
+        ],
+        [
+          "C",
+          "sleepy"
+        ],
+        [
+          "D",
+          "active"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 13,
+      "question": "The people **inveighed** against the sharp increase in oil prices.",
+      "choices": [
+        [
+          "A",
+          "admitted"
+        ],
+        [
+          "B",
+          "amended"
+        ],
+        [
+          "C",
+          "accepted"
+        ],
+        [
+          "D",
+          "deliberated"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 17,
+      "question": "The sickly dog was given a **lethal** dose of morphine tablets.",
+      "choices": [
+        [
+          "A",
+          "fatal"
+        ],
+        [
+          "B",
+          "safe"
+        ],
+        [
+          "C",
+          "deadly"
+        ],
+        [
+          "D",
+          "nasty"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 20,
+      "question": "The free medical and dental checkup conducted by the AFP Group is just a proof of their **munificence** .",
+      "choices": [
+        [
+          "A",
+          "commitment"
+        ],
+        [
+          "B",
+          "generosity"
+        ],
+        [
+          "C",
+          "extravagance"
+        ],
+        [
+          "D",
+          "stingingness"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 23,
+      "question": "You will never get sufficient nourishment if you are **obdurate** in refusing to eat vegetables.",
+      "choices": [
+        [
+          "A",
+          "stubborn"
+        ],
+        [
+          "B",
+          "snoopy"
+        ],
+        [
+          "C",
+          "nosey"
+        ],
+        [
+          "D",
+          "interfering"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 24,
+      "question": "Don’t be so **obtrusive** but instead, mind your own business.",
+      "choices": [
+        [
+          "A",
+          "reserved"
+        ],
+        [
+          "B",
+          "snoopy"
+        ],
+        [
+          "C",
+          "nosey"
+        ],
+        [
+          "D",
+          "interfering"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 28,
+      "question": "Myrna is such a precocious girl who can already read at age three.",
+      "choices": [
+        [
+          "A",
+          "slowlearner"
+        ],
+        [
+          "B",
+          "bright"
+        ],
+        [
+          "C",
+          "inquisitive"
+        ],
+        [
+          "D",
+          "advanced"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 29,
+      "question": "She had the **quixotic** idea that she was a reincarnation of British princess.",
+      "choices": [
+        [
+          "A",
+          "wuild"
+        ],
+        [
+          "B",
+          "fantastic"
+        ],
+        [
+          "C",
+          "realistic"
+        ],
+        [
+          "D",
+          "dreamy"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 31,
+      "question": "An A-rating represents the **ultimate** honor a film will ever have.",
+      "choices": [
+        [
+          "A",
+          "greatest"
+        ],
+        [
+          "B",
+          "pinnacle"
+        ],
+        [
+          "C",
+          "least"
+        ],
+        [
+          "D",
+          "supreme"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 33,
+      "question": "Lea Salonga’s performance was utterly delightful.",
+      "choices": [
+        [
+          "A",
+          "somewhat"
+        ],
+        [
+          "B",
+          "entirely"
+        ],
+        [
+          "C",
+          "thoroughly"
+        ],
+        [
+          "D",
+          "absolutely"
+        ]
+      ],
+      "correct": "A"
+    }
+  ],
+  "single_analogy": [
+    {
+      "num": 39,
+      "question": "Avanti Tutors are all **zealous** tutors who nourish eager minds.",
+      "choices": [
+        [
+          "A",
+          "vigorous"
+        ],
+        [
+          "B",
+          "earnest"
+        ],
+        [
+          "C",
+          "indifferent"
+        ],
+        [
+          "D",
+          "enthusiastic"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 40,
+      "question": "Don’tlet **trivial** things upset you.",
+      "choices": [
+        [
+          "A",
+          "important"
+        ],
+        [
+          "B",
+          "trifling"
+        ],
+        [
+          "C",
+          "ordinary"
+        ],
+        [
+          "D",
+          "inconsequential Single-Word Analogy each analogy."
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 1,
+      "question": "Moby Dick: Herman Melville || The Old Man and the Sea:",
+      "choices": [
+        [
+          "A",
+          "Charles Dickens"
+        ],
+        [
+          "B",
+          "Ernest Hemingway"
+        ],
+        [
+          "C",
+          "Charles Perrault"
+        ],
+        [
+          "D",
+          "Robert Frost"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 2,
+      "question": "Confucius: China || Mahatma Gandhi:",
+      "choices": [
+        [
+          "A",
+          "India"
+        ],
+        [
+          "B",
+          "Japan"
+        ],
+        [
+          "C",
+          "Africa"
+        ],
+        [
+          "D",
+          "Philippines"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 4,
+      "question": "Barangay: Captain || Provincial Government:",
+      "choices": [
+        [
+          "A",
+          "Congressmen"
+        ],
+        [
+          "B",
+          "Mayor"
+        ],
+        [
+          "C",
+          "Senator"
+        ],
+        [
+          "D",
+          "Governor"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 5,
+      "question": "USA: Washington D.C. || Philippines:",
+      "choices": [
+        [
+          "A",
+          "Prime Minister"
+        ],
+        [
+          "B",
+          "King"
+        ],
+        [
+          "C",
+          "Manila"
+        ],
+        [
+          "D",
+          "Cebu"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 7,
+      "question": "Tagbanua: Palawan || Kankanaey:",
+      "choices": [
+        [
+          "A",
+          "Ilocos"
+        ],
+        [
+          "B",
+          "Cavite"
+        ],
+        [
+          "C",
+          "Benguet"
+        ],
+        [
+          "D",
+          "Cebu"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 8,
+      "question": "Pyramid: Egypt || Taj Mahal:",
+      "choices": [
+        [
+          "A",
+          "China"
+        ],
+        [
+          "B",
+          "Japan"
+        ],
+        [
+          "C",
+          "India"
+        ],
+        [
+          "D",
+          "Malaysia"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 10,
+      "question": "Mahabharata: India || Gilgamesh:",
+      "choices": [
+        [
+          "A",
+          "Assyria"
+        ],
+        [
+          "B",
+          "Sumer"
+        ],
+        [
+          "C",
+          "Chaldea"
+        ],
+        [
+          "D",
+          "Babylon"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 11,
+      "question": "Italy: Latin || Greece:",
+      "choices": [
+        [
+          "A",
+          "Grecian"
+        ],
+        [
+          "B",
+          "French"
+        ],
+        [
+          "C",
+          "Greek"
+        ],
+        [
+          "D",
+          "Greece"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 12,
+      "question": "Sistine Madonna: Raphael || Last Supper:",
+      "choices": [
+        [
+          "A",
+          "Michelangelo"
+        ],
+        [
+          "B",
+          "Leonardo da Vinci"
+        ],
+        [
+          "C",
+          "Rembrandt"
+        ],
+        [
+          "D",
+          "Van Gogh"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 13,
+      "question": "Stalagmite: Floor || Stalactite:",
+      "choices": [
+        [
+          "A",
+          "Wall"
+        ],
+        [
+          "B",
+          "Ceiling"
+        ],
+        [
+          "C",
+          "Mouth"
+        ],
+        [
+          "D",
+          "Window"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 14,
+      "question": "Catholic: Priest || Moslem:",
+      "choices": [
+        [
+          "A",
+          "Rajah"
+        ],
+        [
+          "B",
+          "Hajji"
+        ],
+        [
+          "C",
+          "Koran"
+        ],
+        [
+          "D",
+          "Imam"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 15,
+      "question": "Giovanni Boccaccio: Decameron || Niccolo Machiavellli:",
+      "choices": [
+        [
+          "A",
+          "The Little Prince"
+        ],
+        [
+          "B",
+          "Utopia"
+        ],
+        [
+          "C",
+          "The Prince"
+        ],
+        [
+          "D",
+          "Wealth of Nations"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 16,
+      "question": "Samuel Morse: Telegraph || Alexander Graham Bell:",
+      "choices": [
+        [
+          "A",
+          "telescope"
+        ],
+        [
+          "B",
+          "telephone"
+        ],
+        [
+          "C",
+          "teleportation"
+        ],
+        [
+          "D",
+          "door bell"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 17,
+      "question": "Parachute: Andre Jacques Garnerin || Television:",
+      "choices": [
+        [
+          "A",
+          "John LogieBaird"
+        ],
+        [
+          "B",
+          "William Sony"
+        ],
+        [
+          "C",
+          "John Vincent Crowe"
+        ],
+        [
+          "D",
+          "Howard Aiken"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 18,
+      "question": "Earth is the center: Ptolemy || Sun is the center:",
+      "choices": [
+        [
+          "A",
+          "Albert Einstein"
+        ],
+        [
+          "B",
+          "Aristotle"
+        ],
+        [
+          "C",
+          "Galileo"
+        ],
+        [
+          "D",
+          "Copernicus"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 19,
+      "question": "Pythagorean Theorem: Pythagoras || Cubic Equation:",
+      "choices": [
+        [
+          "A",
+          "Alfred Noble"
+        ],
+        [
+          "B",
+          "Isaac Newton"
+        ],
+        [
+          "C",
+          "Tartaglia"
+        ],
+        [
+          "D",
+          "Rene Descartes"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 20,
+      "question": "Henry Cavendish: Hydrogen || Henry Priestly:",
+      "choices": [
+        [
+          "A",
+          "carbonic acid"
+        ],
+        [
+          "B",
+          "oxygen"
+        ],
+        [
+          "C",
+          "radium"
+        ],
+        [
+          "D",
+          "potassium"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 21,
+      "question": "Allied Powers: Russia || Central Powers:",
+      "choices": [
+        [
+          "A",
+          "France"
+        ],
+        [
+          "B",
+          "Britain"
+        ],
+        [
+          "C",
+          "Italy"
+        ],
+        [
+          "D",
+          "Austria"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 22,
+      "question": "Entourage: Attendants || Cortege:",
+      "choices": [
+        [
+          "A",
+          "Procession for a Saint"
+        ],
+        [
+          "B",
+          "Procession in court"
+        ],
+        [
+          "C",
+          "Funeral Procession"
+        ],
+        [
+          "D",
+          "Floral Procession"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 24,
+      "question": "Conspicuous: Obvious || Hideous:",
+      "choices": [
+        [
+          "A",
+          "hidden"
+        ],
+        [
+          "B",
+          "ugly"
+        ],
+        [
+          "C",
+          "expert in hiding"
+        ],
+        [
+          "D",
+          "very bad"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 25,
+      "question": "nose: nasal || abdomen:",
+      "choices": [
+        [
+          "A",
+          "abnormal"
+        ],
+        [
+          "B",
+          "abdominal"
+        ],
+        [
+          "C",
+          "abominate"
+        ],
+        [
+          "D",
+          "adenoma"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 27,
+      "question": "infanticide: killing of infants || genocide:",
+      "choices": [
+        [
+          "A",
+          "killing of genies"
+        ],
+        [
+          "B",
+          "killing of geniuses"
+        ],
+        [
+          "C",
+          "killing of a race or social group"
+        ],
+        [
+          "D",
+          "killing of Geno"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 28,
+      "question": "latrine: toilet || lavatory:",
+      "choices": [
+        [
+          "A",
+          "basin"
+        ],
+        [
+          "B",
+          "tub"
+        ],
+        [
+          "C",
+          "sink"
+        ],
+        [
+          "D",
+          "bathroom"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 29,
+      "question": "masticate: chew || eradicate:",
+      "choices": [
+        [
+          "A",
+          "collect"
+        ],
+        [
+          "B",
+          "count"
+        ],
+        [
+          "C",
+          "complete"
+        ],
+        [
+          "D",
+          "throw"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 30,
+      "question": "sadism: delight in cruelty to others || masochism:",
+      "choices": [
+        [
+          "A",
+          "delight in building houses"
+        ],
+        [
+          "B",
+          "delight in hurting masons"
+        ],
+        [
+          "C",
+          "delight in being abused"
+        ],
+        [
+          "D",
+          "delight in going to Masses"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 31,
+      "question": "Mazurka: Polish || Fandango:",
+      "choices": [
+        [
+          "A",
+          "Russian"
+        ],
+        [
+          "B",
+          "Spanish"
+        ],
+        [
+          "C",
+          "German"
+        ],
+        [
+          "D",
+          "Polish"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 33,
+      "question": "dyslexia: reading || aphasia:",
+      "choices": [
+        [
+          "A",
+          "muscle coordination"
+        ],
+        [
+          "B",
+          "speech"
+        ],
+        [
+          "C",
+          "eye movement"
+        ],
+        [
+          "D",
+          "memory"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 34,
+      "question": "maitre d’: head of a restaurant || busboy:",
+      "choices": [
+        [
+          "A",
+          "bus conductor"
+        ],
+        [
+          "B",
+          "bus cleaner"
+        ],
+        [
+          "C",
+          "waiter’s help"
+        ],
+        [
+          "D",
+          "head waiter"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 35,
+      "question": "figurine: small figure || heroine:",
+      "choices": [
+        [
+          "A",
+          "small hero"
+        ],
+        [
+          "B",
+          "female hero"
+        ],
+        [
+          "C",
+          "small drug"
+        ],
+        [
+          "D",
+          "female drug"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 36,
+      "question": "xerox: photocopier || Adidas",
+      "choices": [
+        [
+          "A",
+          "athlete’s shoes"
+        ],
+        [
+          "B",
+          "dress shoes"
+        ],
+        [
+          "C",
+          "formal wear"
+        ],
+        [
+          "D",
+          "handsome"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 37,
+      "question": "Sayonara: Goodbye || Bonjour:",
+      "choices": [
+        [
+          "A",
+          "Good luck"
+        ],
+        [
+          "B",
+          "Good day"
+        ],
+        [
+          "C",
+          "Good night"
+        ],
+        [
+          "D",
+          "Good evening"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 38,
+      "question": "supeerfluous: excessive || supersede:",
+      "choices": [
+        [
+          "A",
+          "watch over"
+        ],
+        [
+          "B",
+          "full of seeds"
+        ],
+        [
+          "C",
+          "great seed"
+        ],
+        [
+          "D",
+          "take the place of"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 39,
+      "question": "nativity: Christmas || senakulo:",
+      "choices": [
+        [
+          "A",
+          "advent"
+        ],
+        [
+          "B",
+          "lent"
+        ],
+        [
+          "C",
+          "pentecost"
+        ],
+        [
+          "D",
+          "passover"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 40,
+      "question": "theme: main idea || moral:",
+      "choices": [
+        [
+          "A",
+          "a value"
+        ],
+        [
+          "B",
+          "a desire"
+        ],
+        [
+          "C",
+          "a piece of advice"
+        ],
+        [
+          "D",
+          "a standard"
+        ]
+      ],
+      "correct": "C"
+    }
+  ],
+  "double_analogy": [
+    {
+      "num": 1,
+      "question": "blend : mix",
+      "choices": [
+        [
+          "A",
+          "blare : whisper"
+        ],
+        [
+          "B",
+          "bleach : whiten"
+        ],
+        [
+          "C",
+          "blink : blink"
+        ],
+        [
+          "D",
+          "bloom : flower"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 3,
+      "question": "marriageable : nubile",
+      "choices": [
+        [
+          "A",
+          "single : group"
+        ],
+        [
+          "B",
+          "music : mobile"
+        ],
+        [
+          "C",
+          "puzzle : answer"
+        ],
+        [
+          "D",
+          "decipherable : comprehensible"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 4,
+      "question": "numismatist : money",
+      "choices": [
+        [
+          "A",
+          "aesthetics : beauty"
+        ],
+        [
+          "B",
+          "fetish : obsession"
+        ],
+        [
+          "C",
+          "linguist:language"
+        ],
+        [
+          "D",
+          "scientist : sense"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 5,
+      "question": "anxious : uneasy",
+      "choices": [
+        [
+          "A",
+          "egocentric:self-centered"
+        ],
+        [
+          "B",
+          "wary : placid"
+        ],
+        [
+          "C",
+          "feeble : strong"
+        ],
+        [
+          "D",
+          "scornful : admirable"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 7,
+      "question": "key : lock",
+      "choices": [
+        [
+          "A",
+          "litter : trash"
+        ],
+        [
+          "B",
+          "pestle : pound"
+        ],
+        [
+          "C",
+          "table : desk"
+        ],
+        [
+          "D",
+          "sword : scabbard"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 10,
+      "question": "panda : china",
+      "choices": [
+        [
+          "A",
+          "grizzly : Africa"
+        ],
+        [
+          "B",
+          "polar bear : America"
+        ],
+        [
+          "C",
+          "Pooh : Disneyland"
+        ],
+        [
+          "D",
+          "koala : Australia"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 12,
+      "question": "tiny : microscopic",
+      "choices": [
+        [
+          "A",
+          "uproar : laughter"
+        ],
+        [
+          "B",
+          "large : mammoth"
+        ],
+        [
+          "C",
+          "argument : meeting"
+        ],
+        [
+          "D",
+          "storm : weather"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 13,
+      "question": "to smile : to guffaw",
+      "choices": [
+        [
+          "A",
+          "to walk : to stroll"
+        ],
+        [
+          "B",
+          "to frown : to weep"
+        ],
+        [
+          "C",
+          "to munch : to eat"
+        ],
+        [
+          "D",
+          "to lift : to carry"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 14,
+      "question": "hand : arm",
+      "choices": [
+        [
+          "A",
+          "foot : leg"
+        ],
+        [
+          "B",
+          "hips : sway"
+        ],
+        [
+          "C",
+          "waist : belt"
+        ],
+        [
+          "D",
+          "shoulder : neck"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 15,
+      "question": "pre : post",
+      "choices": [
+        [
+          "A",
+          "anti : pro"
+        ],
+        [
+          "B",
+          "semi : equi"
+        ],
+        [
+          "C",
+          "able : can"
+        ],
+        [
+          "D",
+          "demi : half"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 16,
+      "question": "auditorium : audience",
+      "choices": [
+        [
+          "A",
+          "hall : pictures"
+        ],
+        [
+          "B",
+          "movie house : cinema"
+        ],
+        [
+          "C",
+          "coliseum : spectators"
+        ],
+        [
+          "D",
+          "commuters : transportation"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 19,
+      "question": "perspire : sweat",
+      "choices": [
+        [
+          "A",
+          "clouds : rain"
+        ],
+        [
+          "B",
+          "cry : tears"
+        ],
+        [
+          "C",
+          "fan : wind"
+        ],
+        [
+          "D",
+          "sad : lonely"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 20,
+      "question": "extricate : set free",
+      "choices": [
+        [
+          "A",
+          "journey : far"
+        ],
+        [
+          "B",
+          "liquidate : liquefy"
+        ],
+        [
+          "C",
+          "implicate : involve"
+        ],
+        [
+          "D",
+          "migrate : stay"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 21,
+      "question": "maggot : fly",
+      "choices": [
+        [
+          "A",
+          "caterpilla : leaves"
+        ],
+        [
+          "B",
+          "bees : wasp"
+        ],
+        [
+          "C",
+          "butterfly : moth"
+        ],
+        [
+          "D",
+          "tadpole : frog"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 22,
+      "question": "he : him",
+      "choices": [
+        [
+          "A",
+          "me : I"
+        ],
+        [
+          "B",
+          "they :them"
+        ],
+        [
+          "C",
+          "you : yours"
+        ],
+        [
+          "D",
+          "her : she"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 23,
+      "question": "lie : to recline",
+      "choices": [
+        [
+          "A",
+          "lay : put down"
+        ],
+        [
+          "B",
+          "macabre : beauty"
+        ],
+        [
+          "C",
+          "nab : release"
+        ],
+        [
+          "D",
+          "quench : to thirst"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 25,
+      "question": "dictionary : word meanings:",
+      "choices": [
+        [
+          "A",
+          "alamanac : synonyms"
+        ],
+        [
+          "B",
+          "encyclopedia : word origin"
+        ],
+        [
+          "C",
+          "atlas : maps"
+        ],
+        [
+          "D",
+          "thesaurus : dinosaurs"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 26,
+      "question": "extemporaneous : rehearsed",
+      "choices": [
+        [
+          "A",
+          "live : taped"
+        ],
+        [
+          "B",
+          "momentous : important"
+        ],
+        [
+          "C",
+          "nefarious : wicked"
+        ],
+        [
+          "D",
+          "salubrious : healthful"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 27,
+      "question": "tavern : bar",
+      "choices": [
+        [
+          "A",
+          "inn : hotel"
+        ],
+        [
+          "B",
+          "apartment : loft"
+        ],
+        [
+          "C",
+          "condominium : office"
+        ],
+        [
+          "D",
+          "attic : chimney"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 28,
+      "question": "duchess : duke",
+      "choices": [
+        [
+          "A",
+          "count : countess"
+        ],
+        [
+          "B",
+          "ewe : ram"
+        ],
+        [
+          "C",
+          "gentleman : lady"
+        ],
+        [
+          "D",
+          "wizard : witch"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 30,
+      "question": "prowess : cowardice",
+      "choices": [
+        [
+          "A",
+          "adept : skilled"
+        ],
+        [
+          "B",
+          "adroit : uncoordinated"
+        ],
+        [
+          "C",
+          "garrulous : talkative"
+        ],
+        [
+          "D",
+          "hubris : pride"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 36,
+      "question": "verbose : speechless",
+      "choices": [
+        [
+          "A",
+          "voracious : greedy"
+        ],
+        [
+          "B",
+          "vicious : kind"
+        ],
+        [
+          "C",
+          "wanton : lewd"
+        ],
+        [
+          "D",
+          "waspish : irritable"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 39,
+      "question": "firmament : sky",
+      "choices": [
+        [
+          "A",
+          "clouds : air"
+        ],
+        [
+          "B",
+          "moon : planer"
+        ],
+        [
+          "C",
+          "star : gas"
+        ],
+        [
+          "D",
+          "soil : groun"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 40,
+      "question": "languid : strong",
+      "choices": [
+        [
+          "A",
+          "feeble : active"
+        ],
+        [
+          "B",
+          "innocuous : harmless"
+        ],
+        [
+          "C",
+          "opportune : timely"
+        ],
+        [
+          "D",
+          "truculent : restless"
+        ]
+      ],
+      "correct": "A"
+    }
+  ],
+  "correct_usage": [
+    {
+      "num": 1,
+      "question": "Lily remarkable poems even at her young age.",
+      "choices": [
+        [
+          "A",
+          "rites"
+        ],
+        [
+          "B",
+          "rights"
+        ],
+        [
+          "C",
+          "writes"
+        ],
+        [
+          "D",
+          "write"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 2,
+      "question": "Being too will undoubtedly make other men hate you.",
+      "choices": [
+        [
+          "A",
+          "vane"
+        ],
+        [
+          "B",
+          "vain"
+        ],
+        [
+          "C",
+          "vein"
+        ],
+        [
+          "D",
+          "vanity"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 3,
+      "question": "Due to bad weather, the airline company decided postpone the flight.",
+      "choices": [
+        [
+          "A",
+          "two"
+        ],
+        [
+          "B",
+          "to"
+        ],
+        [
+          "C",
+          "too"
+        ],
+        [
+          "D",
+          "then"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 6,
+      "question": "t the three girls, the eldest is the most diligent.",
+      "choices": [
+        [
+          "A",
+          "Between"
+        ],
+        [
+          "B",
+          "Among"
+        ],
+        [
+          "C",
+          "In"
+        ],
+        [
+          "D",
+          "By"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 7,
+      "question": "Exposure to air pollution will your asthma.",
+      "choices": [
+        [
+          "A",
+          "cure"
+        ],
+        [
+          "B",
+          "deteriorate"
+        ],
+        [
+          "C",
+          "aggravate"
+        ],
+        [
+          "D",
+          "annoy"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 8,
+      "question": "His to Mount Apo was carefully documented.",
+      "choices": [
+        [
+          "A",
+          "assent"
+        ],
+        [
+          "B",
+          "ascent"
+        ],
+        [
+          "C",
+          "descent"
+        ],
+        [
+          "D",
+          "decrease"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 9,
+      "question": "The children the ill effects of war.",
+      "choices": [
+        [
+          "A",
+          "have borne"
+        ],
+        [
+          "B",
+          "have born"
+        ],
+        [
+          "C",
+          "has borne"
+        ],
+        [
+          "D",
+          "had born"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 10,
+      "question": "The teachers distributed different outlines for the students to follow.",
+      "choices": [
+        [
+          "A",
+          "coarse"
+        ],
+        [
+          "B",
+          "corps"
+        ],
+        [
+          "C",
+          "course"
+        ],
+        [
+          "D",
+          "corpse"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 11,
+      "question": "Carl juggles oranges, you?",
+      "choices": [
+        [
+          "A",
+          "why"
+        ],
+        [
+          "B",
+          "may"
+        ],
+        [
+          "C",
+          "should"
+        ],
+        [
+          "D",
+          "can"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 12,
+      "question": "The refugees decided to their homes because of the war.",
+      "choices": [
+        [
+          "A",
+          "desert"
+        ],
+        [
+          "B",
+          "dessert"
+        ],
+        [
+          "C",
+          "deserve"
+        ],
+        [
+          "D",
+          "reserve"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 13,
+      "question": "My sister to Zamboanga seven years ago.",
+      "choices": [
+        [
+          "A",
+          "migrated"
+        ],
+        [
+          "B",
+          "migrating"
+        ],
+        [
+          "C",
+          "immigrated"
+        ],
+        [
+          "D",
+          "immigrating"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 14,
+      "question": "We used sauce for the spahetti last Sunday.",
+      "choices": [
+        [
+          "A",
+          "less"
+        ],
+        [
+          "B",
+          "few"
+        ],
+        [
+          "C",
+          "a number of"
+        ],
+        [
+          "D",
+          "pieces of"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 15,
+      "question": "If we work together, we could finish this in a short time.",
+      "choices": [
+        [
+          "A",
+          "piece"
+        ],
+        [
+          "B",
+          "peace"
+        ],
+        [
+          "C",
+          "please"
+        ],
+        [
+          "D",
+          "peas"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 16,
+      "question": "When the Apartheid Policy was still in effect, the Blacks were by the Whites?",
+      "choices": [
+        [
+          "A",
+          "praised"
+        ],
+        [
+          "B",
+          "hailed"
+        ],
+        [
+          "C",
+          "persecuted"
+        ],
+        [
+          "D",
+          "prosecuted"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 17,
+      "question": "When we the flag, we should all stand up.",
+      "choices": [
+        [
+          "A",
+          "rice"
+        ],
+        [
+          "B",
+          "rise"
+        ],
+        [
+          "C",
+          "risen"
+        ],
+        [
+          "D",
+          "raise"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 18,
+      "question": "The DPWH crew worked the night to repair the damaged bridge.",
+      "choices": [
+        [
+          "A",
+          "thre"
+        ],
+        [
+          "B",
+          "through"
+        ],
+        [
+          "C",
+          "trough"
+        ],
+        [
+          "D",
+          "true"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 19,
+      "question": "the leader of your group?",
+      "choices": [
+        [
+          "A",
+          "Who’s"
+        ],
+        [
+          "B",
+          "Whose"
+        ],
+        [
+          "C",
+          "Which"
+        ],
+        [
+          "D",
+          "Whom’s"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 20,
+      "question": "The village elder told many interesting",
+      "choices": [
+        [
+          "A",
+          "tale"
+        ],
+        [
+          "B",
+          "tail"
+        ],
+        [
+          "C",
+          "tails"
+        ],
+        [
+          "D",
+          "tales"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 21,
+      "question": "Marty Evelyn to dinner.",
+      "choices": [
+        [
+          "A",
+          "asked – out"
+        ],
+        [
+          "B",
+          "asked – after"
+        ],
+        [
+          "C",
+          "called – out"
+        ],
+        [
+          "D",
+          "called – up"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 22,
+      "question": "The celebrant candles after we sang.",
+      "choices": [
+        [
+          "A",
+          "blew off"
+        ],
+        [
+          "B",
+          "blew up"
+        ],
+        [
+          "C",
+          "blew out"
+        ],
+        [
+          "D",
+          "blew over"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 23,
+      "question": "The secretary due to stress.",
+      "choices": [
+        [
+          "A",
+          "broke even"
+        ],
+        [
+          "B",
+          "broke out"
+        ],
+        [
+          "C",
+          "broke in"
+        ],
+        [
+          "D",
+          "broke down"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 24,
+      "question": "The Edsa People’s Revolution the Marcos regime.",
+      "choices": [
+        [
+          "A",
+          "brought in"
+        ],
+        [
+          "B",
+          "brought on"
+        ],
+        [
+          "C",
+          "brought forth"
+        ],
+        [
+          "D",
+          "brought down"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 25,
+      "question": "The unexpected of vehicles along Marcos Highway caused heavy traffic.",
+      "choices": [
+        [
+          "A",
+          "build up"
+        ],
+        [
+          "B",
+          "build on"
+        ],
+        [
+          "C",
+          "build in"
+        ],
+        [
+          "D",
+          "build over"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 26,
+      "question": "After cleaning the entire house, I felt .",
+      "choices": [
+        [
+          "A",
+          "burned in"
+        ],
+        [
+          "B",
+          "burned out"
+        ],
+        [
+          "C",
+          "burned up"
+        ],
+        [
+          "D",
+          "burned over"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 27,
+      "question": "The drug pushers tried to the arresting cops.",
+      "choices": [
+        [
+          "A",
+          "buy in"
+        ],
+        [
+          "B",
+          "buy off"
+        ],
+        [
+          "C",
+          "buy out"
+        ],
+        [
+          "D",
+          "buy up"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 28,
+      "question": "The Cabinet meeting was on account of the President’s ill health.",
+      "choices": [
+        [
+          "A",
+          "called in"
+        ],
+        [
+          "B",
+          "called up"
+        ],
+        [
+          "C",
+          "called out"
+        ],
+        [
+          "D",
+          "called off"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 29,
+      "question": "The tele-novela viewers cried helpleslly when they got by the tragedy that befell the main character.",
+      "choices": [
+        [
+          "A",
+          "carried out"
+        ],
+        [
+          "B",
+          "carried away"
+        ],
+        [
+          "C",
+          "carried over"
+        ],
+        [
+          "D",
+          "carried on"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 30,
+      "question": "We should on our expenditures and spend only on our needs.",
+      "choices": [
+        [
+          "A",
+          "cut short"
+        ],
+        [
+          "B",
+          "cut up"
+        ],
+        [
+          "C",
+          "cut back"
+        ],
+        [
+          "D",
+          "cut out"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 31,
+      "question": "People of all races should try to with each other.",
+      "choices": [
+        [
+          "A",
+          "get around"
+        ],
+        [
+          "B",
+          "get along"
+        ],
+        [
+          "C",
+          "get at"
+        ],
+        [
+          "D",
+          "get over"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 32,
+      "question": "We should grow wiser as time .",
+      "choices": [
+        [
+          "A",
+          "goes along"
+        ],
+        [
+          "B",
+          "goes by"
+        ],
+        [
+          "C",
+          "goes down"
+        ],
+        [
+          "D",
+          "goes through"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 33,
+      "question": "The partying teens were told to the noise.",
+      "choices": [
+        [
+          "A",
+          "hold down"
+        ],
+        [
+          "B",
+          "hold forth"
+        ],
+        [
+          "C",
+          "hold on"
+        ],
+        [
+          "D",
+          "hold with"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 34,
+      "question": "A gust of strong wind the old wooden swing.",
+      "choices": [
+        [
+          "A",
+          "knocked around"
+        ],
+        [
+          "B",
+          "knocked back"
+        ],
+        [
+          "C",
+          "knocked down"
+        ],
+        [
+          "D",
+          "knocked out"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 35,
+      "question": "A number of factory workers were due to retrenchment.",
+      "choices": [
+        [
+          "A",
+          "laid aside"
+        ],
+        [
+          "B",
+          "laid away"
+        ],
+        [
+          "C",
+          "laid off"
+        ],
+        [
+          "D",
+          "laid out"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 36,
+      "question": "We should never people with disabilities for they also have the right to live.",
+      "choices": [
+        [
+          "A",
+          "look down on"
+        ],
+        [
+          "B",
+          "look forward to"
+        ],
+        [
+          "C",
+          "look out to"
+        ],
+        [
+          "D",
+          "look up to"
+        ]
+      ],
+      "correct": "A"
+    },
+    {
+      "num": 37,
+      "question": "Stop your younger brother so he will stop crying.",
+      "choices": [
+        [
+          "A",
+          "picking at"
+        ],
+        [
+          "B",
+          "picking on"
+        ],
+        [
+          "C",
+          "picking out"
+        ],
+        [
+          "D",
+          "picking up"
+        ]
+      ],
+      "correct": "B"
+    },
+    {
+      "num": 38,
+      "question": "Always your best effort in everything you do.",
+      "choices": [
+        [
+          "A",
+          "put across"
+        ],
+        [
+          "B",
+          "pud down"
+        ],
+        [
+          "C",
+          "put forth"
+        ],
+        [
+          "D",
+          "put out"
+        ]
+      ],
+      "correct": "C"
+    },
+    {
+      "num": 39,
+      "question": "Did you help in the table?",
+      "choices": [
+        [
+          "A",
+          "setting apart"
+        ],
+        [
+          "B",
+          "settign back"
+        ],
+        [
+          "C",
+          "setting down"
+        ],
+        [
+          "D",
+          "setting up"
+        ]
+      ],
+      "correct": "D"
+    },
+    {
+      "num": 40,
+      "question": "She the details of the program.",
+      "choices": [
+        [
+          "A",
+          "wrote in"
+        ],
+        [
+          "B",
+          "wrote off"
+        ],
+        [
+          "C",
+          "wrote over"
+        ],
+        [
+          "D",
+          "wrote up"
+        ]
+      ],
+      "correct": "D"
+    }
+  ]
+}

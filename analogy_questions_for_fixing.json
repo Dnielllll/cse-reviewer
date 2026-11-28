@@ -1,0 +1,1247 @@
+[
+  {
+    "id": 342,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "PSA : Statistics || COMELEC :",
+    "choices": [
+      "Elections",
+      "Health",
+      "Taxation",
+      "Infrastructure"
+    ],
+    "correct": "Elections",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Elections."
+  },
+  {
+    "id": 343,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "DPWH : Roads || DA :",
+    "choices": [
+      "Education",
+      "Agriculture",
+      "Justice",
+      "Elections"
+    ],
+    "correct": "Agriculture",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Agriculture."
+  },
+  {
+    "id": 344,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Rice : Food || Tariff :",
+    "choices": [
+      "Harvest",
+      "Storage",
+      "Duty",
+      "Export"
+    ],
+    "correct": "Duty",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Duty."
+  },
+  {
+    "id": 345,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Flood : Water || Drought :",
+    "choices": [
+      "Storm",
+      "Road",
+      "Shelter",
+      "Scarcity"
+    ],
+    "correct": "Scarcity",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Scarcity."
+  },
+  {
+    "id": 346,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Audit : Accountability || Census :",
+    "choices": [
+      "Election",
+      "Population",
+      "Tax",
+      "Weather"
+    ],
+    "correct": "Population",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Population."
+  },
+  {
+    "id": 347,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Vaccine : Immunity || Budget :",
+    "choices": [
+      "Disease",
+      "Election",
+      "Population",
+      "Allocation"
+    ],
+    "correct": "Allocation",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Allocation."
+  },
+  {
+    "id": 348,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Inflation : Prices || Unemployment :",
+    "choices": [
+      "Jobs",
+      "Taxes",
+      "Imports",
+      "Exports"
+    ],
+    "correct": "Jobs",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Jobs."
+  },
+  {
+    "id": 349,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Citizen : Government || Voter :",
+    "choices": [
+      "Court",
+      "Budget",
+      "Election",
+      "School"
+    ],
+    "correct": "Election",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Election."
+  },
+  {
+    "id": 350,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Senator : Senate || Mayor :",
+    "choices": [
+      "Province",
+      "Barangay",
+      "Court",
+      "City"
+    ],
+    "correct": "City",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: City."
+  },
+  {
+    "id": 351,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Province : Governor || Municipality :",
+    "choices": [
+      "Mayor",
+      "Senator",
+      "President",
+      "Judge"
+    ],
+    "correct": "Mayor",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Mayor."
+  },
+  {
+    "id": 352,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "School : Principal || Hospital :",
+    "choices": [
+      "Director",
+      "Teacher",
+      "Patient",
+      "Lawyer"
+    ],
+    "correct": "Director",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Director."
+  },
+  {
+    "id": 353,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Law : Court || Ordinance :",
+    "choices": [
+      "Hospital",
+      "Local government",
+      "Bank",
+      "School"
+    ],
+    "correct": "Local government",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Local government."
+  },
+  {
+    "id": 354,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Constitution : Rights || Budget :",
+    "choices": [
+      "Elections",
+      "Citizens",
+      "Resources",
+      "Courts"
+    ],
+    "correct": "Resources",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Resources."
+  },
+  {
+    "id": 355,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Transparency : Openness || Accountability :",
+    "choices": [
+      "Silence",
+      "Speed",
+      "Privacy",
+      "Answerability"
+    ],
+    "correct": "Answerability",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Answerability."
+  },
+  {
+    "id": 356,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Resilience : Recovery || Mitigation :",
+    "choices": [
+      "Expansion",
+      "Reduction",
+      "Conflict",
+      "Collection"
+    ],
+    "correct": "Reduction",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Reduction."
+  },
+  {
+    "id": 357,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Archive : Records || Library :",
+    "choices": [
+      "Vehicles",
+      "Funds",
+      "Taxes",
+      "Books"
+    ],
+    "correct": "Books",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Books."
+  },
+  {
+    "id": 358,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Oath : Promise || Veto :",
+    "choices": [
+      "Reject",
+      "Approve",
+      "Measure",
+      "Report"
+    ],
+    "correct": "Reject",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Reject."
+  },
+  {
+    "id": 359,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Ballot : Vote || Census form :",
+    "choices": [
+      "Law",
+      "Tax",
+      "Data",
+      "Budget"
+    ],
+    "correct": "Data",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Data."
+  },
+  {
+    "id": 360,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Embargo : Trade || Evacuation order :",
+    "choices": [
+      "Revenue",
+      "Election",
+      "Education",
+      "Safety"
+    ],
+    "correct": "Safety",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Safety."
+  },
+  {
+    "id": 361,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Coast guard : Maritime || Fire bureau :",
+    "choices": [
+      "Fire",
+      "Roads",
+      "Schools",
+      "Taxes"
+    ],
+    "correct": "Fire",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Fire."
+  },
+  {
+    "id": 362,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "GDP : Economy || CPI :",
+    "choices": [
+      "Prices",
+      "Jobs",
+      "Population",
+      "Elections"
+    ],
+    "correct": "Prices",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Prices."
+  },
+  {
+    "id": 363,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Export : Outbound || Import :",
+    "choices": [
+      "Local",
+      "Inbound",
+      "Domestic",
+      "Temporary"
+    ],
+    "correct": "Inbound",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Inbound."
+  },
+  {
+    "id": 364,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Complaint : Feedback || Audit finding :",
+    "choices": [
+      "Salary",
+      "Permit",
+      "Observation",
+      "Appointment"
+    ],
+    "correct": "Observation",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Observation."
+  },
+  {
+    "id": 365,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Subpoena : Attendance || Warrant :",
+    "choices": [
+      "Election",
+      "Budget",
+      "Payroll",
+      "Search"
+    ],
+    "correct": "Search",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Search."
+  },
+  {
+    "id": 366,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Mediator : Dispute || Auditor :",
+    "choices": [
+      "Conflict",
+      "Records",
+      "Policy",
+      "Weather"
+    ],
+    "correct": "Records",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Records."
+  },
+  {
+    "id": 367,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Digital ID : Identity || GIS :",
+    "choices": [
+      "Budget",
+      "Traffic",
+      "Election",
+      "Location"
+    ],
+    "correct": "Location",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Location."
+  },
+  {
+    "id": 368,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Cybersecurity : Data || Flood control :",
+    "choices": [
+      "Water",
+      "Rice",
+      "Taxes",
+      "Schools"
+    ],
+    "correct": "Water",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Water."
+  },
+  {
+    "id": 369,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Curriculum : Learning || Budget proposal :",
+    "choices": [
+      "Election result",
+      "Court decision",
+      "Spending plan",
+      "Weather report"
+    ],
+    "correct": "Spending plan",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Spending plan."
+  },
+  {
+    "id": 370,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "NGO : Advocacy || Agency :",
+    "choices": [
+      "Product",
+      "Election",
+      "Storm",
+      "Service"
+    ],
+    "correct": "Service",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Service."
+  },
+  {
+    "id": 371,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Crisis : Response || Opportunity :",
+    "choices": [
+      "Action",
+      "Delay",
+      "Silence",
+      "Denial"
+    ],
+    "correct": "Action",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Action."
+  },
+  {
+    "id": 372,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Ethics : Conduct || Law :",
+    "choices": [
+      "Rule",
+      "Rumor",
+      "Opinion",
+      "Forecast"
+    ],
+    "correct": "Rule",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Rule."
+  },
+  {
+    "id": 373,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Quota : Limit || Tariff :",
+    "choices": [
+      "Wage",
+      "Tax",
+      "Vote",
+      "Grant"
+    ],
+    "correct": "Tax",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Tax."
+  },
+  {
+    "id": 374,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Election : Mandate || Audit :",
+    "choices": [
+      "Campaign",
+      "Promise",
+      "Finding",
+      "Budget"
+    ],
+    "correct": "Finding",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Finding."
+  },
+  {
+    "id": 375,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Headline : News || Indicator :",
+    "choices": [
+      "Opinion",
+      "Rumor",
+      "Policy",
+      "Data"
+    ],
+    "correct": "Data",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Data."
+  },
+  {
+    "id": 376,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Archive : Preserve || Dispose :",
+    "choices": [
+      "Publish",
+      "Discard",
+      "Vote",
+      "Measure"
+    ],
+    "correct": "Discard",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Discard."
+  },
+  {
+    "id": 377,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Pilot project : Test || Full rollout :",
+    "choices": [
+      "Stop",
+      "Hide",
+      "Audit",
+      "Scale"
+    ],
+    "correct": "Scale",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Scale."
+  },
+  {
+    "id": 378,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Benchmark : Standard || Target :",
+    "choices": [
+      "Goal",
+      "Penalty",
+      "Record",
+      "Complaint"
+    ],
+    "correct": "Goal",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Goal."
+  },
+  {
+    "id": 379,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Procurement : Purchase || Disbursement :",
+    "choices": [
+      "Election",
+      "Delivery",
+      "Payment",
+      "Complaint"
+    ],
+    "correct": "Payment",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Payment."
+  },
+  {
+    "id": 380,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Forecast : Future || Census :",
+    "choices": [
+      "Past",
+      "Road",
+      "Budget",
+      "Population"
+    ],
+    "correct": "Population",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Population."
+  },
+  {
+    "id": 381,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Appeal : Challenge || Petition :",
+    "choices": [
+      "Request",
+      "Approve",
+      "Punish",
+      "Ignore"
+    ],
+    "correct": "Request",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Request."
+  },
+  {
+    "id": 382,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **verify : confirm**?",
+    "choices": [
+      "record : document",
+      "erase : preserve",
+      "approve : reject",
+      "budget : overspend"
+    ],
+    "correct": "record : document",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: record : document."
+  },
+  {
+    "id": 383,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **scarce : abundant**?",
+    "choices": [
+      "official : lawful",
+      "public : civic",
+      "weak : strong",
+      "rapid : swift"
+    ],
+    "correct": "weak : strong",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: weak : strong."
+  },
+  {
+    "id": 384,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **mitigate : lessen**?",
+    "choices": [
+      "observe : watch",
+      "aggravate : worsen",
+      "repair : fix",
+      "assist : help"
+    ],
+    "correct": "aggravate : worsen",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: aggravate : worsen."
+  },
+  {
+    "id": 385,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **audit : accounts**?",
+    "choices": [
+      "election : voters",
+      "census : residents",
+      "budget : agencies",
+      "survey : respondents"
+    ],
+    "correct": "survey : respondents",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: survey : respondents."
+  },
+  {
+    "id": 386,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **teacher : classroom**?",
+    "choices": [
+      "judge : courtroom",
+      "doctor : clinic",
+      "pilot : aircraft",
+      "farmer : field"
+    ],
+    "correct": "doctor : clinic",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: doctor : clinic."
+  },
+  {
+    "id": 387,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **ballot : voter**?",
+    "choices": [
+      "license : driver",
+      "permit : applicant",
+      "receipt : buyer",
+      "passport : traveler"
+    ],
+    "correct": "passport : traveler",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: passport : traveler."
+  },
+  {
+    "id": 388,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **flood : drainage**?",
+    "choices": [
+      "fire : extinguisher",
+      "drought : irrigation",
+      "heat : shade",
+      "quake : shelter"
+    ],
+    "correct": "fire : extinguisher",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: fire : extinguisher."
+  },
+  {
+    "id": 389,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **GDP : output**?",
+    "choices": [
+      "census : population",
+      "budget : spending",
+      "CPI : prices",
+      "election : votes"
+    ],
+    "correct": "CPI : prices",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: CPI : prices."
+  },
+  {
+    "id": 390,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **subpoena : witness**?",
+    "choices": [
+      "contract : parties",
+      "invoice : payment",
+      "memo : office",
+      "warrant : search"
+    ],
+    "correct": "warrant : search",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: warrant : search."
+  },
+  {
+    "id": 391,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **tariff : import**?",
+    "choices": [
+      "tax : income",
+      "fare : transport",
+      "fee : service",
+      "rent : property"
+    ],
+    "correct": "tax : income",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: tax : income."
+  },
+  {
+    "id": 392,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **north : south**?",
+    "choices": [
+      "east : west",
+      "public : private",
+      "formal : informal",
+      "inside : outside"
+    ],
+    "correct": "east : west",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: east : west."
+  },
+  {
+    "id": 393,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **ethics : conduct**?",
+    "choices": [
+      "policy : implementation",
+      "budget : spending",
+      "law : compliance",
+      "data : analysis"
+    ],
+    "correct": "law : compliance",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: law : compliance."
+  },
+  {
+    "id": 394,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **transparent : opaque**?",
+    "choices": [
+      "precise : vague",
+      "visible : hidden",
+      "legal : unlawful",
+      "stable : volatile"
+    ],
+    "correct": "visible : hidden",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: visible : hidden."
+  },
+  {
+    "id": 395,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **expand : enlarge**?",
+    "choices": [
+      "strengthen : bolster",
+      "delay : postpone",
+      "select : choose",
+      "reduce : lessen"
+    ],
+    "correct": "reduce : lessen",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: reduce : lessen."
+  },
+  {
+    "id": 396,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **commend : praise**?",
+    "choices": [
+      "question : ask",
+      "criticize : censure",
+      "assist : help",
+      "reject : refuse"
+    ],
+    "correct": "criticize : censure",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: criticize : censure."
+  },
+  {
+    "id": 397,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **plant : seed**?",
+    "choices": [
+      "school : teacher",
+      "hospital : nurse",
+      "library : book",
+      "house : roof"
+    ],
+    "correct": "house : roof",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: house : roof."
+  },
+  {
+    "id": 398,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **director : agency**?",
+    "choices": [
+      "principal : school",
+      "governor : province",
+      "mayor : city",
+      "captain : ship"
+    ],
+    "correct": "principal : school",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: principal : school."
+  },
+  {
+    "id": 399,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **data : analysis**?",
+    "choices": [
+      "news : report",
+      "record : archive",
+      "evidence : conclusion",
+      "survey : statistic"
+    ],
+    "correct": "evidence : conclusion",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: evidence : conclusion."
+  },
+  {
+    "id": 400,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **policy : goal**?",
+    "choices": [
+      "program : outcome",
+      "audit : finding",
+      "election : result",
+      "project : output"
+    ],
+    "correct": "project : output",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: project : output."
+  },
+  {
+    "id": 401,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **poverty : deprivation**?",
+    "choices": [
+      "inflation : prices",
+      "unemployment : jobs",
+      "flood : overflow",
+      "drought : water"
+    ],
+    "correct": "inflation : prices",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: inflation : prices."
+  },
+  {
+    "id": 402,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **justice : fairness**?",
+    "choices": [
+      "integrity : honesty",
+      "resilience : recovery",
+      "transparency : openness",
+      "accountability : answerability"
+    ],
+    "correct": "integrity : honesty",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: integrity : honesty."
+  },
+  {
+    "id": 403,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **quarantine : isolation**?",
+    "choices": [
+      "mediation : compromise",
+      "arbitration : decision",
+      "evacuation : safety",
+      "inspection : compliance"
+    ],
+    "correct": "evacuation : safety",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: evacuation : safety."
+  },
+  {
+    "id": 404,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **import : entry**?",
+    "choices": [
+      "migration : movement",
+      "export : shipment",
+      "commute : travel",
+      "delivery : arrival"
+    ],
+    "correct": "export : shipment",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: export : shipment."
+  },
+  {
+    "id": 405,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **archive : preserve**?",
+    "choices": [
+      "publish : release",
+      "encrypt : protect",
+      "classify : organize",
+      "delete : remove"
+    ],
+    "correct": "delete : remove",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: delete : remove."
+  },
+  {
+    "id": 406,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **agenda : topics**?",
+    "choices": [
+      "calendar : schedule",
+      "minutes : proceedings",
+      "roster : names",
+      "ledger : accounts"
+    ],
+    "correct": "minutes : proceedings",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: minutes : proceedings."
+  },
+  {
+    "id": 407,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **parliament : lawmakers**?",
+    "choices": [
+      "cabinet : secretaries",
+      "agency : officials",
+      "board : directors",
+      "court : judges"
+    ],
+    "correct": "court : judges",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: court : judges."
+  },
+  {
+    "id": 408,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **rice : staple**?",
+    "choices": [
+      "water : necessity",
+      "medicine : treatment",
+      "fuel : energy",
+      "data : information"
+    ],
+    "correct": "water : necessity",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: water : necessity."
+  },
+  {
+    "id": 409,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **signal : alert**?",
+    "choices": [
+      "forecast : expectation",
+      "indicator : measure",
+      "warning : danger",
+      "headline : news"
+    ],
+    "correct": "warning : danger",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: warning : danger."
+  },
+  {
+    "id": 410,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **review : assess**?",
+    "choices": [
+      "verify : confirm",
+      "validate : support",
+      "compare : distinguish",
+      "monitor : observe"
+    ],
+    "correct": "monitor : observe",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: monitor : observe."
+  },
+  {
+    "id": 411,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **budget : allocation**?",
+    "choices": [
+      "inventory : stock",
+      "payroll : salaries",
+      "registry : entries",
+      "database : records"
+    ],
+    "correct": "inventory : stock",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: inventory : stock."
+  },
+  {
+    "id": 412,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **coast : shoreline**?",
+    "choices": [
+      "river : channel",
+      "mountain : peak",
+      "valley : lowland",
+      "island : archipelago"
+    ],
+    "correct": "river : channel",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: river : channel."
+  },
+  {
+    "id": 413,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **legislator : bill**?",
+    "choices": [
+      "court : judgment",
+      "auditor : report",
+      "executive : policy",
+      "voter : ballot"
+    ],
+    "correct": "executive : policy",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: executive : policy."
+  },
+  {
+    "id": 414,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **public trust : accountability**?",
+    "choices": [
+      "tax revenue : programs",
+      "public office : service",
+      "tariff : protection",
+      "budget : priorities"
+    ],
+    "correct": "public office : service",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: public office : service."
+  },
+  {
+    "id": 415,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **digitalization : automation**?",
+    "choices": [
+      "cybersecurity : protection",
+      "networking : connectivity",
+      "analytics : insight",
+      "digitization : conversion"
+    ],
+    "correct": "digitization : conversion",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: digitization : conversion."
+  },
+  {
+    "id": 416,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **scarce : limited**?",
+    "choices": [
+      "fragile : delicate",
+      "plentiful : abundant",
+      "durable : lasting",
+      "urgent : immediate"
+    ],
+    "correct": "plentiful : abundant",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: plentiful : abundant."
+  },
+  {
+    "id": 417,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **question : answer**?",
+    "choices": [
+      "complaint : response",
+      "risk : mitigation",
+      "need : provision",
+      "problem : solution"
+    ],
+    "correct": "problem : solution",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: problem : solution."
+  },
+  {
+    "id": 418,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **paragraph : sentences**?",
+    "choices": [
+      "report : sections",
+      "database : tables",
+      "ledger : entries",
+      "library : shelves"
+    ],
+    "correct": "report : sections",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: report : sections."
+  },
+  {
+    "id": 419,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **first : last**?",
+    "choices": [
+      "cause : effect",
+      "input : output",
+      "beginning : end",
+      "question : response"
+    ],
+    "correct": "beginning : end",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: beginning : end."
+  },
+  {
+    "id": 420,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **CREATE MORE : investment**?",
+    "choices": [
+      "EO 105 : rice tariffs",
+      "RA 12066 : tax incentives",
+      "UNCLOS : maritime law",
+      "EO 94 : infrastructure"
+    ],
+    "correct": "EO 94 : infrastructure",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: EO 94 : infrastructure."
+  },
+  {
+    "id": 421,
+    "level_id": 6,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **public fund : accountability**?",
+    "choices": [
+      "law : violation",
+      "budget : shortage",
+      "election : rumor",
+      "public record : transparency"
+    ],
+    "correct": "public record : transparency",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: public record : transparency."
+  },
+  {
+    "id": 757,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "PEDIATRICIAN : CHILDREN ::",
+    "choices": [
+      "Geriatrician : Elderly",
+      "Dermatologist : Eyes",
+      "Cardiologist : Bones",
+      "Neurologist : Teeth"
+    ],
+    "correct": "Geriatrician : Elderly",
+    "explanation": "A pediatrician specializes in treating children, just as a geriatrician specializes in treating the elderly."
+  },
+  {
+    "id": 758,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "OASIS : DESERT ::",
+    "choices": [
+      "Island : Ocean",
+      "Forest : Tree",
+      "Cave : Mountain",
+      "Glacier : Ice"
+    ],
+    "correct": "Island : Ocean",
+    "explanation": "An oasis is a fertile spot surrounded by a desert, just as an island is land surrounded by an ocean."
+  },
+  {
+    "id": 759,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "EPILOGUE : NOVEL ::",
+    "choices": [
+      "Postscript : Letter",
+      "Preface : Book",
+      "Index : Chapter",
+      "Title : Page"
+    ],
+    "correct": "Postscript : Letter",
+    "explanation": "An epilogue comes at the end of a novel, just as a postscript (P.S.) comes at the end of a letter."
+  }
+]

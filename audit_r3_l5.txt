@@ -1,0 +1,1920 @@
+[Analytical Ability | Word Analogy] ID:340
+Q: PSA : Statistics || COMELEC :
+Choices: ['Elections', 'Health', 'Taxation', 'Infrastructure'] | Corr: Elections
+Expl: The Philippine Statistics Authority (PSA) is the government agency mandated to generate official national statistics, while the Commission on Elections (COMELEC) is mandated to administer and enforce all laws relating to elections. (Relationship: Government agency to its primary official mandate).
+
+[Analytical Ability | Word Analogy] ID:341
+Q: DPWH : Roads || DA :
+Choices: ['Education', 'Agriculture', 'Justice', 'Elections'] | Corr: Agriculture
+Expl: The Department of Public Works and Highways (DPWH) oversees the planning and construction of public roads, while the Department of Agriculture (DA) oversees agricultural development and food security. (Relationship: Executive department to its mandated sector).
+
+[Analytical Ability | Word Analogy] ID:342
+Q: Rice : Food || Tariff :
+Choices: ['Harvest', 'Storage', 'Duty', 'Export'] | Corr: Duty
+Expl: Rice is classified as a food staple, just as a tariff is classified as a customs duty or tax levied on imported goods. (Relationship: Item to its classification/category).
+
+[Analytical Ability | Word Analogy] ID:343
+Q: Flood : Water || Drought :
+Choices: ['Storm', 'Road', 'Shelter', 'Scarcity'] | Corr: Scarcity
+Expl: A flood is caused by an excessive accumulation of water, whereas a drought is defined by an acute scarcity of water. (Relationship: Natural condition to its defining factor).
+
+[Analytical Ability | Word Analogy] ID:344
+Q: Audit : Accountability || Census :
+Choices: ['Election', 'Population', 'Tax', 'Weather'] | Corr: Population
+Expl: A financial audit is conducted to ensure fiscal accountability, while a national census is conducted to count and record the demographic population. (Relationship: Assessment process to its subject of measurement).
+
+[Analytical Ability | Word Analogy] ID:345
+Q: Vaccine : Immunity || Budget :
+Choices: ['Disease', 'Election', 'Population', 'Allocation'] | Corr: Allocation
+Expl: A vaccine provides biological immunity against disease, while a government budget provides financial allocation to fund public services. (Relationship: Tool or instrument to what it provides).
+
+[Analytical Ability | Word Analogy] ID:346
+Q: Inflation : Prices || Unemployment :
+Choices: ['Jobs', 'Taxes', 'Imports', 'Exports'] | Corr: Jobs
+Expl: Inflation measures the general upward movement in prices, while unemployment measures the lack of available jobs. (Relationship: Economic indicator to the variable it tracks).
+
+[Analytical Ability | Word Analogy] ID:347
+Q: Citizen : Government || Voter :
+Choices: ['Court', 'Budget', 'Election', 'School'] | Corr: Election
+Expl: A citizen participates in governance, while a voter participates directly in an election. (Relationship: Political actor to the political process they participate in).
+
+[Analytical Ability | Word Analogy] ID:348
+Q: Senator : Senate || Mayor :
+Choices: ['Province', 'Barangay', 'Court', 'City'] | Corr: City
+Expl: A Senator serves as an elected lawmaker in the Senate, while a Mayor serves as the chief executive of a City. (Relationship: Elected official to their legislative body or jurisdiction).
+
+[Analytical Ability | Word Analogy] ID:349
+Q: Province : Governor || Municipality :
+Choices: ['Mayor', 'Senator', 'President', 'Judge'] | Corr: Mayor
+Expl: A Governor is the chief executive of a Province, while a Mayor is the chief executive of a Municipality. (Relationship: Local government unit to its head of executive government).
+
+[Analytical Ability | Word Analogy] ID:350
+Q: School : Principal || Hospital :
+Choices: ['Director', 'Teacher', 'Patient', 'Lawyer'] | Corr: Director
+Expl: A Principal is the administrative head of a school, while a Medical Director is the administrative head of a hospital. (Relationship: Institution to its chief administrator).
+
+[Analytical Ability | Word Analogy] ID:351
+Q: Law : Court || Ordinance :
+Choices: ['Hospital', 'Local government', 'Bank', 'School'] | Corr: Local government
+Expl: A national law is adjudicated and interpreted by the court system, while a local ordinance is enacted and enforced by a local government unit. (Relationship: Legal enactment to its governing institution).
+
+[Analytical Ability | Word Analogy] ID:352
+Q: Constitution : Rights || Budget :
+Choices: ['Elections', 'Citizens', 'Resources', 'Courts'] | Corr: Resources
+Expl: The Constitution formally articulates and protects citizens' rights, while an official budget formally allocates public financial resources. (Relationship: Foundational legal document to what it guarantees or allocates).
+
+[Analytical Ability | Word Analogy] ID:353
+Q: Transparency : Openness || Accountability :
+Choices: ['Silence', 'Speed', 'Privacy', 'Answerability'] | Corr: Answerability
+Expl: Transparency is the principle of openness in government actions, while accountability is the principle of answerability for official decisions. (Relationship: Public administration core value to its defining synonym).
+
+[Analytical Ability | Word Analogy] ID:354
+Q: Resilience : Recovery || Mitigation :
+Choices: ['Expansion', 'Reduction', 'Conflict', 'Collection'] | Corr: Reduction
+Expl: Resilience enables swift recovery from disasters, while mitigation focuses on the proactive reduction of hazards and vulnerabilities. (Relationship: Disaster risk pillar to its primary objective).
+
+[Analytical Ability | Word Analogy] ID:355
+Q: Archive : Records || Library :
+Choices: ['Vehicles', 'Funds', 'Taxes', 'Books'] | Corr: Books
+Expl: An archive is an institution dedicated to preserving public records, while a library is an institution dedicated to preserving books. (Relationship: Storage institution to its specific collection).
+
+[Analytical Ability | Word Analogy] ID:356
+Q: Oath : Promise || Veto :
+Choices: ['Reject', 'Approve', 'Measure', 'Report'] | Corr: Reject
+Expl: Taking an oath is making a formal promise, while exercising a veto is taking formal executive action to reject a legislative measure. (Relationship: Official action to its fundamental meaning).
+
+[Analytical Ability | Word Analogy] ID:357
+Q: Ballot : Vote || Census form :
+Choices: ['Law', 'Tax', 'Data', 'Budget'] | Corr: Data
+Expl: A ballot is the instrument used to collect votes, while a census form is the instrument used to collect demographic data. (Relationship: Collection instrument to the information gathered).
+
+[Analytical Ability | Word Analogy] ID:358
+Q: Embargo : Trade || Evacuation order :
+Choices: ['Revenue', 'Election', 'Education', 'Safety'] | Corr: Safety
+Expl: An economic embargo is issued to restrict trade, while an emergency evacuation order is issued to protect civilian safety. (Relationship: Official restriction or order to its protective purpose).
+
+[Analytical Ability | Word Analogy] ID:359
+Q: Coast guard : Maritime || Fire bureau :
+Choices: ['Fire', 'Roads', 'Schools', 'Taxes'] | Corr: Fire
+Expl: The Philippine Coast Guard is responsible for maritime safety and enforcement, while the Bureau of Fire Protection (BFP) is responsible for fire prevention and suppression. (Relationship: Uniformed service to its operational jurisdiction).
+
+[Analytical Ability | Word Analogy] ID:360
+Q: GDP : Economy || CPI :
+Choices: ['Prices', 'Jobs', 'Population', 'Elections'] | Corr: Prices
+Expl: Gross Domestic Product (GDP) is the macroeconomic indicator of overall economic output, while the Consumer Price Index (CPI) tracks changes in consumer prices and inflation. (Relationship: Economic index to the variable it measures).
+
+[Analytical Ability | Word Analogy] ID:361
+Q: Export : Outbound || Import :
+Choices: ['Local', 'Inbound', 'Domestic', 'Temporary'] | Corr: Inbound
+Expl: An export represents outbound trade shipped out of a country, whereas an import represents inbound trade brought into a country. (Relationship: Trade flow to directional orientation).
+
+[Analytical Ability | Word Analogy] ID:362
+Q: Complaint : Feedback || Audit finding :
+Choices: ['Salary', 'Permit', 'Observation', 'Appointment'] | Corr: Observation
+Expl: A citizen's complaint serves as frontline feedback, while an audit finding serves as an official supervisory observation. (Relationship: Input mechanism to its technical classification).
+
+[Analytical Ability | Word Analogy] ID:363
+Q: Subpoena : Attendance || Warrant :
+Choices: ['Election', 'Budget', 'Payroll', 'Search'] | Corr: Search
+Expl: A subpoena is a legal writ commanding witness attendance or deposition, while a search warrant is a court order authorizing a physical search of premises. (Relationship: Legal writ to authorized action).
+
+[Analytical Ability | Word Analogy] ID:364
+Q: Mediator : Dispute || Auditor :
+Choices: ['Conflict', 'Records', 'Policy', 'Weather'] | Corr: Records
+Expl: A mediator examines and resolves a dispute, while an auditor examines and verifies financial records. (Relationship: Professional to the subject matter they examine).
+
+[Analytical Ability | Word Analogy] ID:365
+Q: Digital ID : Identity || GIS :
+Choices: ['Budget', 'Traffic', 'Election', 'Location'] | Corr: Location
+Expl: A digital ID system verifies personal identity, while a Geographic Information System (GIS) maps geographic location and spatial data. (Relationship: Technological system to what it identifies/maps).
+
+[Analytical Ability | Word Analogy] ID:366
+Q: Cybersecurity : Data || Flood control :
+Choices: ['Water', 'Rice', 'Taxes', 'Schools'] | Corr: Water
+Expl: Cybersecurity measures protect electronic data from unauthorized intrusion, while flood control measures protect communities by managing water flow. (Relationship: Protective engineering domain to what it manages).
+
+[Analytical Ability | Word Analogy] ID:367
+Q: Curriculum : Learning || Budget proposal :
+Choices: ['Election result', 'Court decision', 'Spending plan', 'Weather report'] | Corr: Spending plan
+Expl: An academic curriculum is a structured plan for learning, while a budget proposal is a structured spending plan for financial expenditures. (Relationship: Institutional framework to its operational plan).
+
+[Analytical Ability | Word Analogy] ID:368
+Q: NGO : Advocacy || Agency :
+Choices: ['Product', 'Election', 'Storm', 'Service'] | Corr: Service
+Expl: A non-governmental organization (NGO) primarily focuses on public advocacy, while a government agency primarily focuses on delivering public service. (Relationship: Organization type to its primary function).
+
+[Analytical Ability | Word Analogy] ID:369
+Q: Crisis : Response || Opportunity :
+Choices: ['Action', 'Delay', 'Silence', 'Denial'] | Corr: Action
+Expl: A crisis immediately demands an effective response, while an opportunity demands decisive action to capitalize on favorable conditions. (Relationship: External circumstance to required human action).
+
+[Analytical Ability | Word Analogy] ID:370
+Q: Ethics : Conduct || Law :
+Choices: ['Rule', 'Rumor', 'Opinion', 'Forecast'] | Corr: Rule
+Expl: Ethics establishes moral principles that govern personal conduct, while the law establishes formal rules that govern social behavior. (Relationship: Guiding framework to its enforced expression).
+
+[Analytical Ability | Word Analogy] ID:371
+Q: Quota : Limit || Tariff :
+Choices: ['Wage', 'Tax', 'Vote', 'Grant'] | Corr: Tax
+Expl: An import quota is a quantitative limit on goods, while a tariff is a customs tax levied on imports. (Relationship: Trade barrier mechanism to its classification).
+
+[Analytical Ability | Word Analogy] ID:372
+Q: Election : Mandate || Audit :
+Choices: ['Campaign', 'Promise', 'Finding', 'Budget'] | Corr: Finding
+Expl: An election gives elected leaders a democratic mandate, while an audit produces an objective finding regarding financial stewardship. (Relationship: Official process to its resulting determination).
+
+[Analytical Ability | Word Analogy] ID:373
+Q: Headline : News || Indicator :
+Choices: ['Opinion', 'Rumor', 'Policy', 'Data'] | Corr: Data
+Expl: A headline summarizes key news, while an economic indicator summarizes critical statistical data. (Relationship: Summary signal to underlying information).
+
+[Analytical Ability | Word Analogy] ID:374
+Q: Archive : Preserve || Dispose :
+Choices: ['Publish', 'Discard', 'Vote', 'Measure'] | Corr: Discard
+Expl: To archive public documents is to preserve them permanently, while to dispose of outdated documents is to discard them in accordance with records management rules. (Relationship: Document management action to its synonymous objective).
+
+[Analytical Ability | Word Analogy] ID:375
+Q: Pilot project : Test || Full rollout :
+Choices: ['Stop', 'Hide', 'Audit', 'Scale'] | Corr: Scale
+Expl: A pilot project is conducted to test feasibility on a limited scale, while a full rollout is executed to scale implementation across the entire organization. (Relationship: Implementation stage to intended scale).
+
+[Analytical Ability | Word Analogy] ID:376
+Q: Benchmark : Standard || Target :
+Choices: ['Goal', 'Penalty', 'Record', 'Complaint'] | Corr: Goal
+Expl: A benchmark serves as an established standard for comparison, while a target represents a specific goal to be reached. (Relationship: Performance metric to its synonym).
+
+[Analytical Ability | Word Analogy] ID:377
+Q: Procurement : Purchase || Disbursement :
+Choices: ['Election', 'Delivery', 'Payment', 'Complaint'] | Corr: Payment
+Expl: Procurement refers to the acquisition and purchase of goods and services, while disbursement refers to the actual release and payment of funds. (Relationship: Financial process step to its operational meaning).
+
+[Analytical Ability | Word Analogy] ID:378
+Q: Forecast : Future || Census :
+Choices: ['Past', 'Road', 'Budget', 'Population'] | Corr: Population
+Expl: A statistical forecast estimates future trends, while a national census counts and documents the existing population. (Relationship: Research method to what it examines).
+
+[Analytical Ability | Word Analogy] ID:379
+Q: Appeal : Challenge || Petition :
+Choices: ['Request', 'Approve', 'Punish', 'Ignore'] | Corr: Request
+Expl: An appeal is a formal legal procedure to challenge an unfavorable decision, while a petition is a formal legal instrument to request an order or remedy. (Relationship: Legal procedural action to its primary purpose).
+
+[Analytical Ability | Word Analogy] ID:380
+Q: Which pair has the same relationship as **verify : confirm**?
+Choices: ['record : document', 'erase : preserve', 'approve : reject', 'budget : overspend'] | Corr: record : document
+Expl: 'Verify' and 'confirm' are exact synonyms meaning to establish truth or accuracy. Similarly, 'record' and 'document' are exact synonyms meaning to set down in writing for official evidence. (Relationship: Synonyms).
+
+[Analytical Ability | Word Analogy] ID:381
+Q: Which pair has the same relationship as **scarce : abundant**?
+Choices: ['official : lawful', 'public : civic', 'weak : strong', 'rapid : swift'] | Corr: weak : strong
+Expl: 'Scarce' and 'abundant' are direct antonyms representing shortage versus plenty. Similarly, 'weak' and 'strong' are direct antonyms representing lack of force versus great power. (Relationship: Antonyms).
+
+[Analytical Ability | Word Analogy] ID:382
+Q: Which pair has the same relationship as **mitigate : lessen**?
+Choices: ['observe : watch', 'aggravate : worsen', 'repair : fix', 'assist : help'] | Corr: aggravate : worsen
+Expl: 'Mitigate' and 'lessen' are synonyms meaning to make something less severe or harsh. Similarly, 'aggravate' and 'worsen' are synonyms meaning to intensify or make more severe. (Relationship: Synonymous pair in degree/intensity).
+
+[Analytical Ability | Word Analogy] ID:383
+Q: Which pair has the same relationship as **audit : accounts**?
+Choices: ['election : voters', 'census : residents', 'budget : agencies', 'survey : respondents'] | Corr: survey : respondents
+Expl: An audit examines and evaluates financial accounts. Similarly, a survey examines and evaluates respondents through structured questions. (Relationship: Investigative action to its primary subject).
+
+[Analytical Ability | Word Analogy] ID:384
+Q: Which pair has the same relationship as **teacher : classroom**?
+Choices: ['judge : courtroom', 'doctor : clinic', 'pilot : aircraft', 'farmer : field'] | Corr: doctor : clinic
+Expl: A teacher works primarily inside a classroom. Similarly, a doctor works primarily inside a clinic or hospital. (Relationship: Professional to their standard workplace).
+
+[Analytical Ability | Word Analogy] ID:385
+Q: Which pair has the same relationship as **ballot : voter**?
+Choices: ['license : driver', 'permit : applicant', 'receipt : buyer', 'passport : traveler'] | Corr: passport : traveler
+Expl: A ballot is the official document utilized by a voter to exercise their franchise. Similarly, a passport is the official document utilized by an international traveler. (Relationship: Document/instrument to its authorized user).
+
+[Analytical Ability | Word Analogy] ID:386
+Q: Which pair has the same relationship as **flood : drainage**?
+Choices: ['fire : extinguisher', 'drought : irrigation', 'heat : shade', 'quake : shelter'] | Corr: fire : extinguisher
+Expl: A flood is controlled and mitigated by an engineered drainage system. Similarly, a fire is controlled and suppressed by a fire extinguisher. (Relationship: Destructive hazard to its direct countermeasure tool).
+
+[Analytical Ability | Word Analogy] ID:387
+Q: Which pair has the same relationship as **GDP : output**?
+Choices: ['census : population', 'budget : spending', 'CPI : prices', 'election : votes'] | Corr: CPI : prices
+Expl: Gross Domestic Product (GDP) is the standard macroeconomic indicator of national production output. Similarly, the Consumer Price Index (CPI) is the standard macroeconomic indicator of consumer prices. (Relationship: Economic index to the metric it measures).
+
+[Analytical Ability | Word Analogy] ID:388
+Q: Which pair has the same relationship as **subpoena : witness**?
+Choices: ['contract : parties', 'invoice : payment', 'memo : office', 'warrant : search'] | Corr: warrant : search
+Expl: A subpoena is a legal instrument issued to summon a witness to testify. Similarly, a search warrant is a legal instrument issued to authorize a physical search. (Relationship: Legal writ to its statutory purpose).
+
+[Analytical Ability | Word Analogy] ID:389
+Q: Which pair has the same relationship as **tariff : import**?
+Choices: ['tax : income', 'fare : transport', 'fee : service', 'rent : property'] | Corr: tax : income
+Expl: A tariff is a specialized tax levied on imported goods entering the country. Similarly, income tax is a tax levied directly on personal or corporate income. (Relationship: Tax type to its taxed base).
+
+[Analytical Ability | Word Analogy] ID:390
+Q: Which pair has the same relationship as **north : south**?
+Choices: ['east : west', 'public : private', 'formal : informal', 'inside : outside'] | Corr: east : west
+Expl: North and south are diametrically opposite polar directions. Similarly, east and west are diametrically opposite lateral directions. (Relationship: Opposites / cardinal directions).
+
+[Analytical Ability | Word Analogy] ID:391
+Q: Which pair has the same relationship as **ethics : conduct**?
+Choices: ['policy : implementation', 'budget : spending', 'law : compliance', 'data : analysis'] | Corr: law : compliance
+Expl: Ethics establishes principles that govern moral conduct. Similarly, the law establishes enforceable standards that govern public compliance. (Relationship: Guiding normative standard to applied behavior).
+
+[Analytical Ability | Word Analogy] ID:392
+Q: Which pair has the same relationship as **transparent : opaque**?
+Choices: ['precise : vague', 'visible : hidden', 'legal : unlawful', 'stable : volatile'] | Corr: visible : hidden
+Expl: 'Transparent' (allowing light to pass clearly) is the direct antonym of 'opaque' (blocking light). Similarly, 'visible' (perceptible to the eye) is the direct antonym of 'hidden' (concealed from sight). (Relationship: Antonyms).
+
+[Analytical Ability | Word Analogy] ID:393
+Q: Which pair has the same relationship as **expand : enlarge**?
+Choices: ['strengthen : bolster', 'delay : postpone', 'select : choose', 'reduce : lessen'] | Corr: reduce : lessen
+Expl: 'Expand' and 'enlarge' are exact synonyms meaning to increase in size or volume. Similarly, 'reduce' and 'lessen' are exact synonyms meaning to diminish in size or quantity. (Relationship: Synonyms).
+
+[Analytical Ability | Word Analogy] ID:394
+Q: Which pair has the same relationship as **commend : praise**?
+Choices: ['question : ask', 'criticize : censure', 'assist : help', 'reject : refuse'] | Corr: criticize : censure
+Expl: 'Commend' and 'praise' are exact synonyms meaning to express formal approval. Similarly, 'criticize' and 'censure' are exact synonyms meaning to express formal disapproval. (Relationship: Synonyms).
+
+[Analytical Ability | Word Analogy] ID:395
+Q: Which pair has the same relationship as **plant : seed**?
+Choices: ['school : teacher', 'hospital : nurse', 'library : book', 'house : roof'] | Corr: house : roof
+Expl: A seed is an integral component that originates a plant; similarly, a roof is an essential structural component of a house. (Relationship: Part-to-whole / structural relationship).
+
+[Analytical Ability | Word Analogy] ID:396
+Q: Which pair has the same relationship as **director : agency**?
+Choices: ['principal : school', 'governor : province', 'mayor : city', 'captain : ship'] | Corr: principal : school
+Expl: A Director is the executive head of a government agency. Similarly, a Principal is the executive head of an academic school. (Relationship: Chief administrative leader to their organization).
+
+[Analytical Ability | Word Analogy] ID:397
+Q: Which pair has the same relationship as **data : analysis**?
+Choices: ['news : report', 'record : archive', 'evidence : conclusion', 'survey : statistic'] | Corr: evidence : conclusion
+Expl: Data is examined through systematic analysis to yield insights. Similarly, evidence is examined through reasoning to arrive at a conclusion. (Relationship: Factual foundation to analytical outcome).
+
+[Analytical Ability | Word Analogy] ID:398
+Q: Which pair has the same relationship as **policy : goal**?
+Choices: ['program : outcome', 'audit : finding', 'election : result', 'project : output'] | Corr: project : output
+Expl: A government policy is designed to achieve a specific public goal. Similarly, an infrastructure project is designed to deliver a specific tangible output. (Relationship: Planned initiative to intended result).
+
+[Analytical Ability | Word Analogy] ID:399
+Q: Which pair has the same relationship as **poverty : deprivation**?
+Choices: ['inflation : prices', 'unemployment : jobs', 'flood : overflow', 'drought : water'] | Corr: inflation : prices
+Expl: Poverty inevitably causes material deprivation. Similarly, monetary inflation directly impacts the cost of consumer prices. (Relationship: Socio-economic condition to its manifestation).
+
+[Analytical Ability | Word Analogy] ID:400
+Q: Which pair has the same relationship as **justice : fairness**?
+Choices: ['integrity : honesty', 'resilience : recovery', 'transparency : openness', 'accountability : answerability'] | Corr: integrity : honesty
+Expl: 'Justice' and 'fairness' are synonymous conceptual ideals representing impartial equity. Similarly, 'integrity' and 'honesty' are synonymous ideals representing moral uprightness. (Relationship: Conceptual synonyms).
+
+[Analytical Ability | Word Analogy] ID:401
+Q: Which pair has the same relationship as **quarantine : isolation**?
+Choices: ['mediation : compromise', 'arbitration : decision', 'evacuation : safety', 'inspection : compliance'] | Corr: evacuation : safety
+Expl: A medical quarantine is enforced to achieve physical isolation and stop contagion. Similarly, an emergency evacuation is enforced to achieve safety from imminent disaster. (Relationship: Protective emergency protocol to its intended objective).
+
+[Analytical Ability | Word Analogy] ID:402
+Q: Which pair has the same relationship as **import : entry**?
+Choices: ['migration : movement', 'export : shipment', 'commute : travel', 'delivery : arrival'] | Corr: export : shipment
+Expl: Importation involves the physical entry of foreign goods into customs territory. Similarly, exportation involves the physical shipment of domestic goods abroad. (Relationship: Commercial trade action to physical movement).
+
+[Analytical Ability | Word Analogy] ID:403
+Q: Which pair has the same relationship as **archive : preserve**?
+Choices: ['publish : release', 'encrypt : protect', 'classify : organize', 'delete : remove'] | Corr: delete : remove
+Expl: 'Archive' and 'preserve' both denote maintaining records safely over time. Similarly, 'delete' and 'remove' both denote taking away or erasing records. (Relationship: Synonymous action verbs).
+
+[Analytical Ability | Word Analogy] ID:404
+Q: Which pair has the same relationship as **agenda : topics**?
+Choices: ['calendar : schedule', 'minutes : proceedings', 'roster : names', 'ledger : accounts'] | Corr: minutes : proceedings
+Expl: A meeting agenda is an organized document listing the topics to be discussed. Similarly, official minutes are an organized document recording the proceedings that took place. (Relationship: Formal document to its recorded content).
+
+[Analytical Ability | Word Analogy] ID:405
+Q: Which pair has the same relationship as **parliament : lawmakers**?
+Choices: ['cabinet : secretaries', 'agency : officials', 'board : directors', 'court : judges'] | Corr: court : judges
+Expl: A parliament or legislative assembly is composed of lawmakers. Similarly, a court or judicial tribunal is composed of judges. (Relationship: Government body to its constituent officers).
+
+[Analytical Ability | Word Analogy] ID:406
+Q: Which pair has the same relationship as **rice : staple**?
+Choices: ['water : necessity', 'medicine : treatment', 'fuel : energy', 'data : information'] | Corr: water : necessity
+Expl: Rice is classified as an essential dietary staple. Similarly, clean water is classified as an indispensable human necessity. (Relationship: Item to its defining life-sustaining category).
+
+[Analytical Ability | Word Analogy] ID:407
+Q: Which pair has the same relationship as **signal : alert**?
+Choices: ['forecast : expectation', 'indicator : measure', 'warning : danger', 'headline : news'] | Corr: warning : danger
+Expl: A signal serves as an alert to prepare people. Similarly, a warning serves to highlight danger to protect lives. (Relationship: Communication cue to its cautionary message).
+
+[Analytical Ability | Word Analogy] ID:408
+Q: Which pair has the same relationship as **review : assess**?
+Choices: ['verify : confirm', 'validate : support', 'compare : distinguish', 'monitor : observe'] | Corr: monitor : observe
+Expl: 'Review' and 'assess' are synonyms meaning to examine carefully and make an evaluation. Similarly, 'monitor' and 'observe' are synonyms meaning to watch and keep track of developments. (Relationship: Synonyms).
+
+[Analytical Ability | Word Analogy] ID:409
+Q: Which pair has the same relationship as **budget : allocation**?
+Choices: ['inventory : stock', 'payroll : salaries', 'registry : entries', 'database : records'] | Corr: inventory : stock
+Expl: A public budget is a structured allocation of financial resources. Similarly, an inventory is a structured stock of physical goods or equipment. (Relationship: Resource planning document to its managed holdings).
+
+[Analytical Ability | Word Analogy] ID:410
+Q: Which pair has the same relationship as **coast : shoreline**?
+Choices: ['river : channel', 'mountain : peak', 'valley : lowland', 'island : archipelago'] | Corr: river : channel
+Expl: A coast is topographically bounded by its shoreline. Similarly, a river is topographically bounded by its channel. (Relationship: Geographic feature to its defining physical boundary).
+
+[Analytical Ability | Word Analogy] ID:411
+Q: Which pair has the same relationship as **legislator : bill**?
+Choices: ['court : judgment', 'auditor : report', 'executive : policy', 'voter : ballot'] | Corr: executive : policy
+Expl: A legislator is an official who drafts and sponsors a legislative bill. Similarly, an executive official is one who formulates and implements administrative policy. (Relationship: Public official to the governing instrument they produce).
+
+[Analytical Ability | Word Analogy] ID:412
+Q: Which pair has the same relationship as **public trust : accountability**?
+Choices: ['tax revenue : programs', 'public office : service', 'tariff : protection', 'budget : priorities'] | Corr: public office : service
+Expl: The constitutional mandate that public office is a public trust requires strict accountability. Similarly, holding public office is fundamentally defined by providing honest public service. (Relationship: Core constitutional principle to its institutional obligation).
+
+[Analytical Ability | Word Analogy] ID:413
+Q: Which pair has the same relationship as **digitalization : automation**?
+Choices: ['cybersecurity : protection', 'networking : connectivity', 'analytics : insight', 'digitization : conversion'] | Corr: digitization : conversion
+Expl: Digitalization enables organizational automation of repetitive workflows. Similarly, digitization refers to the foundational conversion of physical records into digital files. (Relationship: Modernization concept to its technological mechanism).
+
+[Analytical Ability | Word Analogy] ID:414
+Q: Which pair has the same relationship as **scarce : limited**?
+Choices: ['fragile : delicate', 'plentiful : abundant', 'durable : lasting', 'urgent : immediate'] | Corr: plentiful : abundant
+Expl: 'Scarce' and 'limited' are synonyms meaning existing in small or insufficient quantities. Similarly, 'plentiful' and 'abundant' are synonyms meaning existing in great abundance. (Relationship: Synonyms).
+
+[Analytical Ability | Word Analogy] ID:415
+Q: Which pair has the same relationship as **question : answer**?
+Choices: ['complaint : response', 'risk : mitigation', 'need : provision', 'problem : solution'] | Corr: problem : solution
+Expl: A question poses an inquiry that is resolved by an answer. Similarly, a problem poses a challenge that is resolved by a solution. (Relationship: Inquiry/challenge to its resolving response).
+
+[Analytical Ability | Word Analogy] ID:416
+Q: Which pair has the same relationship as **paragraph : sentences**?
+Choices: ['report : sections', 'database : tables', 'ledger : entries', 'library : shelves'] | Corr: report : sections
+Expl: A paragraph is structurally composed of individual sentences. Similarly, an official report is structurally composed of distinct sections. (Relationship: Whole to its constituent component parts).
+
+[Analytical Ability | Word Analogy] ID:417
+Q: Which pair has the same relationship as **first : last**?
+Choices: ['cause : effect', 'input : output', 'beginning : end', 'question : response'] | Corr: beginning : end
+Expl: 'First' and 'last' represent the two opposite chronological ends of a sequence. Similarly, 'beginning' and 'end' represent the start and completion of an event. (Relationship: Antonyms / sequential extremities).
+
+[Analytical Ability | Word Analogy] ID:418
+Q: Which pair has the same relationship as **CREATE MORE : investment**?
+Choices: ['EO 105 : rice tariffs', 'RA 12066 : tax incentives', 'UNCLOS : maritime law', 'EO 94 : infrastructure'] | Corr: EO 94 : infrastructure
+Expl: The CREATE MORE Act is national legislation specifically passed to stimulate capital investment. Similarly, Executive Order 94 was enacted to prioritize and accelerate infrastructure development. (Relationship: National policy measure to its targeted economic objective).
+
+[Analytical Ability | Word Analogy] ID:419
+Q: Which pair has the same relationship as **public fund : accountability**?
+Choices: ['law : violation', 'budget : shortage', 'election : rumor', 'public record : transparency'] | Corr: public record : transparency
+Expl: The management of public funds demands strict financial accountability. Similarly, the custody of public records demands full administrative transparency. (Relationship: Public asset to its governing constitutional requirement).
+
+[Analytical Ability | Word Analogy] ID:420
+Q: PEDIATRICIAN : CHILDREN ::
+Choices: ['Geriatrician : Elderly', 'Dermatologist : Eyes', 'Cardiologist : Bones', 'Neurologist : Teeth'] | Corr: Geriatrician : Elderly
+Expl: A pediatrician is a medical doctor specializing in the medical care of children. Similarly, a geriatrician is a medical doctor specializing in the medical care of the elderly. (Relationship: Medical specialist to their specific patient demographic).
+
+[Analytical Ability | Word Analogy] ID:421
+Q: OASIS : DESERT ::
+Choices: ['Island : Ocean', 'Forest : Tree', 'Cave : Mountain', 'Glacier : Ice'] | Corr: Island : Ocean
+Expl: An oasis is a fertile area with vegetation and water surrounded by an arid desert. Similarly, an island is a tract of land completely surrounded by water in an ocean. (Relationship: Isolated contrasting geographic feature surrounded by an expanse).
+
+[Analytical Ability | Word Analogy] ID:422
+Q: EPILOGUE : NOVEL ::
+Choices: ['Postscript : Letter', 'Preface : Book', 'Index : Chapter', 'Title : Page'] | Corr: Postscript : Letter
+Expl: An epilogue is a concluding section added at the end of a novel. Similarly, a postscript (P.S.) is an additional thought added at the end of a written letter. (Relationship: Concluding supplementary text to the literary/written work).
+
+[Analytical Ability | Symbolic Logic] ID:423
+Q: 3 6 9 12 15
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: The series increases by adding 3 to each consecutive term (3 + 3 = 6, 6 + 3 = 9, ..., 15 + 3 = 18). The next term is 18.
+
+[Analytical Ability | Symbolic Logic] ID:424
+Q: 10 17 26 37
+Choices: ['', '', '', 'Discover the principle involved in each of the following series. Choose the\nletterthatcorresponds to the best answer.'] | Corr: 
+Expl: Inductive Reasoning: The difference between consecutive terms increases by 2 (+7, +9, +11). The next difference is +13, so 37 + 13 = 50.
+
+[Analytical Ability | Symbolic Logic] ID:425
+Q: 37 50 65 82
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: The differences between terms are consecutive odd numbers (+13, +15, +17). The next difference is +19, so 82 + 19 = 101.
+
+[Analytical Ability | Symbolic Logic] ID:426
+Q: 3 9 5 25 8 64 12 144
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is .
+
+[Analytical Ability | Symbolic Logic] ID:427
+Q: AB EF IJ MN
+Choices: ['OP', 'PQ', 'QR', 'RS'] | Corr: OP
+Expl: Inductive Reasoning: Pairs of consecutive letters separated by skipping 2 letters: AB (skip CD), EF (skip GH), IJ (skip KL), MN (skip OP), next is QR.
+
+[Analytical Ability | Symbolic Logic] ID:428
+Q: ZY WV TS QP
+Choices: ['NM', 'ML', 'LK', 'KJ'] | Corr: NM
+Expl: Inductive Reasoning: Two-letter descending pairs skipping one letter: ZY (skip X), WV (skip U), TS (skip R), QP (skip O), next is NM.
+
+[Analytical Ability | Symbolic Logic] ID:429
+Q: DC HG LK PO
+Choices: ['OP', 'RQ', 'SR', 'TS'] | Corr: OP
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is OP.
+
+[Analytical Ability | Symbolic Logic] ID:430
+Q: 1 2 5 6 11 12 19 20
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: The pattern alternates adding +1, then adding consecutive odd numbers (+3, +5, +7, +9). Following 20, add +9 to get 29.
+
+[Analytical Ability | Symbolic Logic] ID:431
+Q: 4 9 5 11 6 13 7 15
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: Two alternating series: 4, 5, 6, 7, (next is 8) and 9, 11, 13, 15. The missing term following 7 in the first series is 8.
+
+[Analytical Ability | Symbolic Logic] ID:432
+Q: 6 12 36 72 216
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: The multiplier alternates between *2 and *3 (6*2=12, 12*3=36, 36*2=72, 72*3=216). Next is 216 * 2 = 432.
+
+[Analytical Ability | Symbolic Logic] ID:433
+Q: A C C F F F
+Choices: ['J', 'G', 'K', 'V'] | Corr: J
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is J.
+
+[Analytical Ability | Symbolic Logic] ID:434
+Q: 1 2 6 12 36
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is .
+
+[Analytical Ability | Symbolic Logic] ID:435
+Q: H H L L P P T T
+Choices: ['V', 'X', 'Y', 'Z'] | Corr: V
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is V.
+
+[Analytical Ability | Symbolic Logic] ID:436
+Q: 6 12 7 11 8 10
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is .
+
+[Analytical Ability | Symbolic Logic] ID:437
+Q: A B C D E F
+Choices: ['J', 'I', 'H', 'G'] | Corr: J
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is J.
+
+[Analytical Ability | Symbolic Logic] ID:438
+Q: N O P Q R S
+Choices: ['W', 'V', 'U', 'T'] | Corr: W
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is W.
+
+[Analytical Ability | Symbolic Logic] ID:439
+Q: 3 8 48 55 440
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is .
+
+[Analytical Ability | Symbolic Logic] ID:440
+Q: 29 58 29 145 29
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is .
+
+[Analytical Ability | Symbolic Logic] ID:441
+Q: MZ KX IV GT
+Choices: ['ER', 'FS', 'DQ', 'CP'] | Corr: ER
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is ER.
+
+[Analytical Ability | Symbolic Logic] ID:442
+Q: LO KP JQ IR HS
+Choices: ['GT', 'FU', 'EV', 'DW'] | Corr: GT
+Expl: Inductive Reasoning: The first letter moves backward (L, K, J, I, H -> G), while the second letter moves forward (O, P, Q, R, S -> T). The next pair is GT.
+
+[Analytical Ability | Symbolic Logic] ID:443
+Q: AZ BY CX DW EV
+Choices: ['GT', 'FU', 'HS', 'IR'] | Corr: GT
+Expl: Inductive Reasoning: The first letter moves forward from A (A, B, C, D, E -> F), while the second letter moves backward from Z (Z, Y, X, W, V -> U). The next pair is FU.
+
+[Analytical Ability | Symbolic Logic] ID:444
+Q: 396 384 370 354 336
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is .
+
+[Analytical Ability | Symbolic Logic] ID:445
+Q: 15 17 18 21 22
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is .
+
+[Analytical Ability | Symbolic Logic] ID:446
+Q: 314 321 322 330 332
+Choices: ['', '', '', ''] | Corr: 
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is .
+
+[Analytical Ability | Symbolic Logic] ID:447
+Q: F21 H19 K16 O12 T7
+Choices: ['A26', 'Z1', 'X3', 'B25'] | Corr: A26
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is A26.
+
+[Analytical Ability | Symbolic Logic] ID:448
+Q: I18 K16 M14 O12
+Choices: ['P10', 'Q11', 'Q10', 'P11'] | Corr: P10
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is P10.
+
+[Analytical Ability | Symbolic Logic] ID:449
+Q: BO DQ FS HU JW
+Choices: ['KX', 'IV', 'LY', 'MZ'] | Corr: KX
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is KX.
+
+[Analytical Ability | Symbolic Logic] ID:450
+Q: E4 G6 I8 K10 M12
+Choices: ['O14', 'Q16', 'N14', 'L16'] | Corr: O14
+Expl: Inductive Reasoning: The letter advances by +2 (E, G, I, K, M -> O), and the number increases by +2 (4, 6, 8, 10, 12 -> 14). The next term is O14.
+
+[Analytical Ability | Symbolic Logic] ID:451
+Q: DQ4 GT7 CP3 HU8 BO2
+Choices: ['IV9', 'KX11', 'JW10', 'MZ13'] | Corr: IV9
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is IV9.
+
+[Analytical Ability | Symbolic Logic] ID:452
+Q: AN1 CP3 ER5 GT7 IV9 KX11
+Choices: ['LY12', 'MZ13', 'JW10', 'HU8'] | Corr: LY12
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is LY12.
+
+[Analytical Ability | Symbolic Logic] ID:453
+Q: A26 C24 EF21
+Choices: ['P12', 'H14', 'J17', 'L19'] | Corr: P12
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is P12.
+
+[Analytical Ability | Symbolic Logic] ID:454
+Q: J10 L12 N14
+Choices: ['O15', 'P16', 'G14', 'U34'] | Corr: O15
+Expl: Inductive Reasoning: Each letter is paired with its corresponding alphabetical number position: J=10, L=12, N=14. The next term in sequence is P=16 (P16).
+
+[Analytical Ability | Symbolic Logic] ID:455
+Q: J1017 L1215 N1413
+Choices: ['R125', 'P1611', 'T416', 'Q678'] | Corr: R125
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is R125.
+
+[Analytical Ability | Symbolic Logic] ID:456
+Q: 1516 1819 2122
+Choices: ['1716', '1115', '2324', '2425'] | Corr: 1716
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is 1716.
+
+[Analytical Ability | Symbolic Logic] ID:457
+Q: 1121 2242 3483
+Choices: ['4964', '6766', '4844', '4994'] | Corr: 4964
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is 4964.
+
+[Analytical Ability | Symbolic Logic] ID:458
+Q: aa33bb cc77dd ee1111ff
+Choices: ['gg1516hh', 'gg1515hh', 'gg1717hh', 'gg1816hh'] | Corr: gg1516hh
+Expl: Inductive Reasoning: Analyze the mathematical or alphabetical pattern between successive terms. Following the consistent progression of the series, the correct next term is gg1516hh.
+
+[Numerical Ability | Basic Operations] ID:459
+Q: If a clerk inspects 45 folders in 30 minutes, how many folders can the clerk inspect in 2 hours at the same constant rate?
+Choices: ['150 folders', '180 folders', '200 folders', '240 folders'] | Corr: 180 folders
+Expl: Rate problem: 45 folders in 30 minutes = 1.5 folders per minute. In 2 hours (120 minutes): 120 × 1.5 = 180 folders.
+
+[Numerical Ability | Word Problems] ID:460
+Q: Which agency leads national budget preparation and expenditure management?
+Choices: ['DBM', 'PSA', 'COMELEC', 'CHR'] | Corr: DBM
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer DBM.
+
+[Numerical Ability | Word Problems] ID:461
+Q: What is 25% of ₱1,600?
+Choices: ['₱400', '₱350', '₱450', '₱500'] | Corr: ₱400
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer ₱400.
+
+[Numerical Ability | Basic Operations] ID:462
+Q: If 6 clerks process 240 document folders in 4 hours, how many document folders can 8 clerks process in 5 hours at the same rate?
+Choices: ['400 folders', '360 folders', '320 folders', '450 folders'] | Corr: 400 folders
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 400 folders.
+
+[Numerical Ability | Word Problems] ID:463
+Q: An office computer tagged at ₱25,000 is purchased with a 12% government discount. What is the final price?
+Choices: ['₱22,000', '₱21,500', '₱22,500', '₱23,000'] | Corr: ₱22,000
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer ₱22,000.
+
+[Numerical Ability | Word Problems] ID:464
+Q: The ratio of male to female applicants is 3:5. If there are 320 applicants, how many are female?
+Choices: ['200 female applicants', '120 female applicants', '180 female applicants', '160 female applicants'] | Corr: 200 female applicants
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 200 female applicants.
+
+[Numerical Ability | Basic Operations] ID:465
+Q: If 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 55, then 11 + 12 + 13 + 14 + 15 + 16 +  17 + 18 + 19 + 20 = ?
+Choices: ['65', '155', '125', '550'] | Corr: 155
+Expl: Arithmetic Series: For 11 through 20, each of the 10 numbers is exactly 10 greater than the corresponding number from 1 through 10. Thus: Sum = 55 + (10 × 10) = 55 + 100 = 155.
+
+[Numerical Ability | Word Problems] ID:466
+Q: Evaluate:  16 (24 8) 22× 8
+Choices: ['40', '48', '64', '168'] | Corr: 168
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 168.
+
+[Numerical Ability | Word Problems] ID:467
+Q: a. 925
+Choices: ['925', '1000', '10 000', '100 000'] | Corr: 100 000
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 100 000.
+
+[Numerical Ability | Basic Operations] ID:468
+Q: Find the quotient: 8 000  125
+Choices: ['48', '64', '80', '88'] | Corr: 64
+Expl: Division: 8,000 ÷ 125 = 8,000 ÷ (1000 / 8) = 8 × 8 = 64.
+
+[Numerical Ability | Word Problems] ID:469
+Q: Find the sum: 299 + 943 + 398 + 101
+Choices: ['1,531', '1,641', '1,741', '122,222'] | Corr: 1,741
+Expl: Addition: (299 + 101) + (943 + 398) = 400 + 1,341 = 1,741.
+
+[Numerical Ability | Word Problems] ID:470
+Q: If 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 55, then 101 + 102 + 103 + 104 + 105  + 106 + 107 + 108 + 109 + 110 = ?
+Choices: ['1,055  1,06', '', '5', '1,07'] | Corr: 1,07
+Expl: Arithmetic Series: For 11 through 20, each of the 10 numbers is exactly 10 greater than the corresponding number from 1 through 10. Thus: Sum = 55 + (10 × 10) = 55 + 100 = 155.
+
+[Numerical Ability | Basic Operations] ID:471
+Q: What is the remainder when 192 888 is divided by 8?  5 5,50
+Choices: ['0  0', '4 8 24', '111', ''] | Corr: 0  0
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 0  0.
+
+[Numerical Ability | Word Problems] ID:472
+Q: Rounding 299 943 to the nearest thousands, the result is
+Choices: ['299 940', '299 000', '299 900', '300 000'] | Corr: 300 000
+Expl: Rounding: In 299,943, the hundreds digit is 9 (>= 5), so round up the thousands place: 299,000 + 1,000 = 300,000.
+
+[Numerical Ability | Word Problems] ID:473
+Q: Find the value  of x – y?
+Choices: ['36', '48', '56', '64'] | Corr: 48
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 48.
+
+[Numerical Ability | Basic Operations] ID:474
+Q: 398.101 is read as
+Choices: ['three hundred ninety eight, one hundred one.', 'three hundred ninety eight and one hundred one.', 'three hundred ninety eight and one hundred one hundredths', 'three hundred ninety eight and one hundred one thousands'] | Corr: three hundred ninety eight and one hundred one thousands
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer three hundred ninety eight and one hundred one thousands.
+
+[Numerical Ability | Word Problems] ID:475
+Q: Which of the  following numbers is divisible by 8?
+Choices: ['9 208', '6 236', '88 254', '8 886'] | Corr: 8 886
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 8 886.
+
+[Numerical Ability | Word Problems] ID:476
+Q: Simplify: ½ (128 – 84) – ½ (128 – 84)
+Choices: ['0', '20', '44', '64'] | Corr: 44
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 44.
+
+[Numerical Ability | Basic Operations] ID:477
+Q: Simplify: 33 1/3% of 48 + 12 ½% of 96 – 44 4/9% of 27
+Choices: ['12', '16', '24', '48'] | Corr: 16
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 16.
+
+[Numerical Ability | Word Problems] ID:478
+Q: Reduce 231/1001 to its lowest terms
+Choices: ['7/11', '3/31', '3/13', '7/13'] | Corr: 3/13
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 3/13.
+
+[Numerical Ability | Word Problems] ID:479
+Q: Which of the foloowing is true?
+Choices: ['-16 > 8', '8/64 = ¼', '54 – 8   8 – 54', '9/117 = 1/17'] | Corr: 54 – 8   8 – 54
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 54 – 8   8 – 54.
+
+[Numerical Ability | Basic Operations] ID:480
+Q: Find the value of x:  83(72)  75(35)
+Choices: ['27', '36', '45', '52'] | Corr: 52
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 52.
+
+[Numerical Ability | Word Problems] ID:481
+Q: What is 25% of 228?
+Choices: ['52', '57', '54', '912'] | Corr: 57
+Expl: Percentage: 25% = 1/4. Therefore, 228 ÷ 4 = 57.
+
+[Numerical Ability | Word Problems] ID:482
+Q: 228 is 25% of what number?
+Choices: ['52', '57', '54', '912'] | Corr: 912
+Expl: Percentage: 25% = 1/4. If 1/4 of N = 228, then N = 228 × 4 = 912.
+
+[Numerical Ability | Basic Operations] ID:483
+Q: 168 is what percent of 672?
+Choices: ['25%  50%', '', '400%', '80%'] | Corr: 80%
+Expl: Percentage: (168 ÷ 672) × 100% = (1 ÷ 4) × 100% = 25%.
+
+[Numerical Ability | Word Problems] ID:484
+Q: Evaluate: 123 x 0.1 + 123 x 0.01 + 123 x 0.001
+Choices: ['13.653', '135.53', '1 356.3', '13 563'] | Corr: 13 563
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 13 563.
+
+[Numerical Ability | Word Problems] ID:485
+Q: Find 3 ¼ of 16
+Choices: ['7', '16', '39', '52'] | Corr: 52
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 52.
+
+[Numerical Ability | Basic Operations] ID:486
+Q: Evaluate: 1 + ½ + ¼ + 1/8 = ?
+Choices: ['1 3/16', '1 3/8', '1 5/8', '1 7/8'] | Corr: 1 7/8
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 1 7/8.
+
+[Numerical Ability | Word Problems] ID:487
+Q: Find the value of x in the equation: 3x + 7 = 28
+Choices: ['7  -7', '', '7', '4'] | Corr: 4
+Expl: Algebraic solution: 3x = 28 - 7 => 3x = 21 => x = 21 ÷ 3 => x = 7.
+
+[Numerical Ability | Word Problems] ID:488
+Q: Which of the following has the greatest value?
+Choices: ['b.', 'd.'] | Corr: b.
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer b..
+
+[Numerical Ability | Basic Operations] ID:489
+Q: Whic of the following cannot yield an odd integer when divided by 10?
+Choices: ['The sum of two odd integers.', 'The product of a prime number and an odd integer', 'The product of two odd integers', 'The sum of three consecutive integers'] | Corr: The sum of three consecutive integers
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer The sum of three consecutive integers.
+
+[Numerical Ability | Word Problems] ID:490
+Q: If 8x + 12 = 24, what is the value of 24x + 36
+Choices: ['4', '6', '8', '72'] | Corr: 72
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 72.
+
+[Numerical Ability | Word Problems] ID:491
+Q: If a positive integer m is divisible by both 3 and 8, then m must also be  divisible by
+Choices: ['10', '18', '24', '60'] | Corr: 24
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 24.
+
+[Numerical Ability | Basic Operations] ID:492
+Q: If positive integers m and n are not both odd, which of the following is always  true?
+Choices: ['m + n is even', 'mn is even', 'm – n cannot be odd', 'm + n – 1 is odd'] | Corr: mn is even
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer mn is even.
+
+[Numerical Ability | Word Problems] ID:493
+Q: Find the average temperature change for the 12-day period. Temperature  change in degree celsius: 2.6, 3.8, 7.0, 4.5, 4.6, 7.9, 5.0, 8.1, 4.4, 5.3, 6.4,  5.2
+Choices: ['Temperature  change in degree celsius: 2.6, 3.8, 7.0, 4.5, 4.6, 7.9, 5.0, 8.1, 4.4, 5.3, 6.4,  5.2', '4.8', '4.9', '5.2'] | Corr: Temperature  change in degree celsius: 2.6, 3.8, 7.0, 4.5, 4.6, 7.9, 5.0, 8.1, 4.4, 5.3, 6.4,  5.2
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 5.4.
+
+[Numerical Ability | Word Problems] ID:494
+Q: Find the set of all odd numbers x satisfying the conditions 5x - 4≤ 0 and 3x –  7
+Choices: ['0', ''] | Corr: 0
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 0.
+
+[Numerical Ability | Basic Operations] ID:495
+Q: State the property illustrated. If 8(6) + 4 = 48 + 4 = 52, then 8(6) + 4 = 52
+Choices: ['If 8(6) + 4 = 48 + 4 = 52, then 8(6) + 4 = 52', 'distributive property of multiplication over addition', 'commutative property of addition', 'associative property'] | Corr: If 8(6) + 4 = 48 + 4 = 52, then 8(6) + 4 = 52
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer transitive property of equality.
+
+[Numerical Ability | Word Problems] ID:496
+Q: If 8 less than the product of a number and -3 is greater than 7, which of the  following could be that number?
+Choices: ['-6', '-', '5', '5'] | Corr: 5
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 5.
+
+[Numerical Ability | Word Problems] ID:497
+Q: Find the number.  6
+Choices: ['31', '37 48', '1 984', ''] | Corr: 31
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 31.
+
+[Numerical Ability | Basic Operations] ID:498
+Q: Four times the perimeter of a parking lot is 16 less than 2,000 meters. What  is the perimeter of the lot?
+Choices: ['496 m', '504 m', 'c.   992 m', '1,008 m'] | Corr: 1,008 m
+Expl: Calculation: 4 × Perimeter = 2,000 - 16 = 1,984 meters. Perimeter = 1,984 ÷ 4 = 496 meters.
+
+[Numerical Ability | Word Problems] ID:499
+Q: The amount of last month’s telephone bill, decreased by the product of 3 and  Php30.00 equals Php1,319.50
+Choices: ['Php 1,229.50  Php 1,289.50', 'Php 1,310.50', 'Php 1, 409.50'] | Corr: Php 1, 409.50
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php 1, 409.50.
+
+[Numerical Ability | Word Problems] ID:500
+Q: How many  sandwiches are there?
+Choices: ['32', '41', '44', '45'] | Corr: 41
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 41.
+
+[Numerical Ability | Basic Operations] ID:501
+Q: A house and lot are sold for Php 14M. The house costs 1.5 times as much as  the lot. How much does the lot cost?
+Choices: ['Php 5.6M  Php 8.4M', 'Php 10.5 M', 'Php 21M', ''] | Corr: Php 5.6M  Php 8.4M
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php 5.6M  Php 8.4M.
+
+[Numerical Ability | Word Problems] ID:502
+Q: The sale price of a television set is Php 7,200. The discount rate is 40%. Find  its regular price.
+Choices: ['Php 4,320', 'Php 12,000', 'Php 6,800', 'Php 10,000'] | Corr: Php 12,000
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php 12,000.
+
+[Numerical Ability | Word Problems] ID:503
+Q: The lenghts of the sides of a triangle can be represented by three  consecutive integers. The perimeter of the triangle is 96cm. Find the length of the longest side of the triangle.
+Choices: ['28', '32', '33', '36'] | Corr: 33
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 33.
+
+[Numerical Ability | Basic Operations] ID:504
+Q: The length of a rectangle is 8 meters more than twice its width. The perimeter  is 112 meters. Find its area.
+Choices: ['a. 16m', '24m', '28 m2', '640 m2'] | Corr: 640 m2
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 640 m2.
+
+[Numerical Ability | Word Problems] ID:505
+Q: How old is Queenie now?
+Choices: ['8', '10', '16', '20'] | Corr: 10
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 10.
+
+[Numerical Ability | Word Problems] ID:506
+Q: For what value of x will x be the average of 2, 4x, 6, 8, 10?
+Choices: ['4', '12', '26', '39'] | Corr: 26
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 26.
+
+[Numerical Ability | Basic Operations] ID:507
+Q: How many integers between 197 and 303 are divisible by 4 or 10?
+Choices: ['25', '26', '31', '37'] | Corr: 26
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 26.
+
+[Numerical Ability | Word Problems] ID:508
+Q: A patient must take his medication every 7 hours starting at 7:00 AM, Sunday.  On what day will the patient first receive his medication at 8 AM?
+Choices: ['Sunday', 'Wednesday', 'Thursday', 'Tuesday'] | Corr: Tuesday
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Tuesday.
+
+[Numerical Ability | Word Problems] ID:509
+Q: Of the 300 grocery shoppers surveyed, 96 did not have a regular day of the week on which they shop. What percentage of the shoppers did not have a regular day of shopping?
+Choices: ['32%  48', '', '%', '64'] | Corr: 64
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 64.
+
+[Numerical Ability | Basic Operations] ID:510
+Q: A water container has 100mL of water in it and is 20% full. How many mL of  % water can this container hold if it is full?  96
+Choices: ['200 mL  %', '400 mL', '500 mL', '800 mL'] | Corr: 500 mL
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 500 mL.
+
+[Numerical Ability | Word Problems] ID:511
+Q: How many containers each occupies an area of 2 1/8 square meters can be  stored in a 952 square meter warehouse?
+Choices: ['358', '448', '530', '630'] | Corr: 448
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 448.
+
+[Numerical Ability | Word Problems] ID:512
+Q: A starting salary of a secretary at ABC Computer Specialists is Php15,000 a  month. Next year the starting salary will be raised to Php18,000. What is the rate  of increase in the starting salary?
+Choices: ['3%', '20%', '25%', '30%'] | Corr: 20%
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 20%.
+
+[Numerical Ability | Basic Operations] ID:513
+Q: The cost of a square meter commercial lot in a certain municipality five years ago  was Php12,500. There was a 420% increase in the price in the last five years.  What is the price per square meter of that lot today?
+Choices: ['Php 17,500', 'Php 52,500', 'Php 19,000', 'Php 65,000'] | Corr: Php 65,000
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php 65,000.
+
+[Numerical Ability | Word Problems] ID:514
+Q: Last month, a store manager decided to decrease the prices of all items by 10%.  This month, he increased the prices by 10%. What would be the price for a pair  of pants that had cost Php750 before prices were decreased last month?
+Choices: ['PHp 742.50', 'Php 750.00', 'Php 675.00', 'Php 825.00'] | Corr: Php 825.00
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php 825.00.
+
+[Numerical Ability | Word Problems] ID:515
+Q: When the original price of an item is increased by a certain rate, the increased  price is Php 3,100. When the original price is decreased by the same rate, the  decreased price is Php1,900. What is the original price of this item?
+Choices: ['Php1,200', 'Php200', 'Php2,500', 'Php2,800'] | Corr: Php2,500
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php2,500.
+
+[Numerical Ability | Basic Operations] ID:516
+Q: How much must one has to invest in corporate bonds paying 9.6% in order to  earn an income of Php12,000 per annum?
+Choices: ['Php11,520', 'Php 23,040', 'Php 125,000', 'Php 250,000'] | Corr: Php 125,000
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php 125,000.
+
+[Numerical Ability | Word Problems] ID:517
+Q: How much must be cut form the edge of a piece of glass 16 1/8 cm wide, in  order for it to fit into an opening 14 ¾ cm wide?
+Choices: ['2 3/8cm', '1 7/8cm', '1 3/8cm', '2 5/8 cm'] | Corr: 1 3/8cm
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 1 3/8cm.
+
+[Numerical Ability | Word Problems] ID:518
+Q: A race car traveled for 2 ½ hours with an average speed of 132 5/8 km per hour.  Find the total distance it covered.
+Choices: ['a. 264 5/16km', '331 9/16km', '330 5/16km', '135 1/8km'] | Corr: 331 9/16km
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 331 9/16km.
+
+[Numerical Ability | Basic Operations] ID:519
+Q: If the weight of a 241-kg freight car increases 3 1/8 times when fully loaded, what  will be its weight with a full load?
+Choices: ['750 3/8kg', '824 3/8kg', '720 5/8kg', '753 1/8kg'] | Corr: 753 1/8kg
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 753 1/8kg.
+
+[Numerical Ability | Word Problems] ID:520
+Q: How many liters will remain in 1 1000-liter storage tank if 8.2% of the liquid has  evaporated due to excessive heat?
+Choices: ['918', '991.8 999.18', '', '998'] | Corr: 998
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 998.
+
+[Numerical Ability | Word Problems] ID:521
+Q: Dante recently sold some stocks for which he originally bought for Php358. If it  has increased in value by 116%, how much did he receive for the stock?
+Choices: ['Php678.27', 'Php772', 'Php773.28', 'Php778'] | Corr: Php773.28
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php773.28.
+
+[Numerical Ability | Basic Operations] ID:522
+Q: Mr. Manny Vargas, a real estate broker sold a building for Php175M. How much  did he receive if his commission is 5.5% of the sale price of the property?
+Choices: ['Php9.5M', 'Php9.7M', 'Php9.625M', 'Php180.5M'] | Corr: Php9.625M
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php9.625M.
+
+[Numerical Ability | Word Problems] ID:523
+Q: If 560 out of 700 examinees passed in the recent Career Service exam for  SubProfessional level, what percent of the examinees passed?
+Choices: ['65%', '72%', '80%', '140%'] | Corr: 80%
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 80%.
+
+[Numerical Ability | Word Problems] ID:524
+Q: Mr. Cruz borrows Php750,000 from Asian Bank and is charged Php90,000  interest. What rate of interest did Asian Bank charge for the loan?
+Choices: ['8%', '9%', '10%', '12%'] | Corr: 12%
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 12%.
+
+[Numerical Ability | Basic Operations] ID:525
+Q: A store sells shirts for Php1,078 each or 3 for Php2,997. How much would one  save by buying 3 shirts at a time instead of 3 shirts, one at a time?
+Choices: ['Php237', 'Php921 Ph p 1,', '', '237'] | Corr: 237
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 237.
+
+[Numerical Ability | Word Problems] ID:526
+Q: A computer can be rented for Php1,745 a week or Php 347.50 a day. You need  Php1,921 the computer only for 6 days. At which rate (daily or weekly), would it be cheaper  to rent and by how much cheaper?
+Choices: ['weekly: Php340', 'daily: Php240', 'daily:Php340 weekly: Php240', ''] | Corr: weekly: Php340
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer weekly: Php340.
+
+[Numerical Ability | Word Problems] ID:527
+Q: A 1.25 kg of box of Brand A detergent sells for Php 87.50. A 1.5 kg box of Brand  B detergent sells for Php103.20. What is the difference in the price per kg.?
+Choices: ['Php 1.20', 'Php 1.50', 'Php 1.80', 'Php 2.00'] | Corr: Php 2.00
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php 2.00.
+
+[Numerical Ability | Basic Operations] ID:528
+Q: A 30-cm long plastic pipe costs Php249. At this rate, what is the price of the pipe  per meter?
+Choices: ['Php 830', 'Php 840', 'Php 747 Php 749', ''] | Corr: Php 830
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php 830.
+
+[Numerical Ability | Word Problems] ID:529
+Q: A homeowner can rent a chain saw from a rental agency at Php 2,700 a day.  The brand new of the same saw can be bought for Php18,900. For how many  days could the homeonwer rent the saw before renting would cost more than  buying?
+Choices: ['5', '6', '7', '8'] | Corr: 7
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 7.
+
+[Numerical Ability | Word Problems] ID:530
+Q: Paula uses ten 100-watt bulbs in her house. She uses these bulbs at an average  of 5 hours each day. How many KWH do these bulbs use each day?
+Choices: ['5', '10', '50', '5,000'] | Corr: 5
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 5.
+
+[Numerical Ability | Basic Operations] ID:531
+Q: An electric range uses 12,200 watts per hour and is run an average of 60 hours  a year. How many kilowatt-hour is this?
+Choices: ['73.2', '732', '7,320', '7.32'] | Corr: 732
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 732.
+
+[Numerical Ability | Word Problems] ID:532
+Q: A DVD movie, purchased for Php440 was marked up 25% on the selling price.  Later, as retail prices fell, this movie was marked down 20% on the current sale  price. Find its new sale price.
+Choices: ['Php 352', 'Php 440', 'Php 500', 'Php 550'] | Corr: Php 440
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php 440.
+
+[Numerical Ability | Word Problems] ID:533
+Q: VNS Inc. bought these office supplies last week: 1,320 pens @ Php 0.125; 1,480  packs paper clips @ Php 0.625; 1,240 boxes of tape @ Php 0.875; 1,720 boxes  of cards @ 0.80. A 5% sales tax is added. What was the company’s total bill?
+Choices: ['bought these office supplies last week: 1,320 pens @ Php 0.125; 1,480  packs paper clips @ Php 0.625; 1,240 boxes of tape @ Php 0.875; 1,720 boxes  of cards @ 0.80. A 5% sales tax is added. What was the company’s total bill?', 'Php 173.25', 'Php 3,551', 'Php 971.25'] | Corr: bought these office supplies last week: 1,320 pens @ Php 0.125; 1,480  packs paper clips @ Php 0.625; 1,240 boxes of tape @ Php 0.875; 1,720 boxes  of cards @ 0.80. A 5% sales tax is added. What was the company’s total bill?
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer Php 3,728.55.
+
+[Numerical Ability | Basic Operations] ID:534
+Q: The question “How many flowers are needed to border a rectangular garden?”,  involves
+Choices: ['weight', 'perimeter', 'volume', 'area'] | Corr: weight
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer weight.
+
+[Numerical Ability | Word Problems] ID:535
+Q: How many meters of fencing are needed to enclose an 84-meter by 48-meter  rectangular garden?
+Choices: ['132m', '244m', '264m', '4,032m2'] | Corr: 264m
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 264m.
+
+[Numerical Ability | Word Problems] ID:536
+Q: How many 1-cm square stickers are needed to cover a photo box 4 cm long,  3cm wide and 5cm high?
+Choices: ['47', '60', '88', '94'] | Corr: 94
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 94.
+
+[Numerical Ability | Basic Operations] ID:537
+Q: One side of a triangle is 3cm longer than the shortest side, and the other side is  4cm longer than the shortest side. How long is the shortest side if the perimeter  is 67 cm?
+Choices: ['20 cm', '23 cm', '24 cm', '27 cm'] | Corr: 27 cm
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 27 cm.
+
+[Numerical Ability | Word Problems] ID:538
+Q: The length of a rectangle is 2cm less than twice its width. What is its width in cm,  if its perimeter is 50cm?
+Choices: ['8', '9', '16', '25'] | Corr: 9
+Expl: Mathematical Solution: Solving step-by-step using fundamental operations yields the correct answer 9.
+
+[General Information | Philippine Constitution] ID:539
+Q: What is the introductory part of the 1987 Constitution called?
+Choices: ['Preamble', 'Bill of Rights', 'Article I', 'Declaration'] | Corr: Preamble
+Expl: The Preamble is the introductory statement of the 1987 Philippine Constitution that sets forth the origin, core ideals, and foundational objectives of the Filipino people.
+
+[General Information | Philippine Constitution] ID:540
+Q: Under Article II, what form of government does the Philippines have?
+Choices: ['Monarchic and federal', 'Republican and democratic', 'Parliamentary only', 'Unitary monarchy'] | Corr: Republican and democratic
+Expl: Article II, Section 1 of the 1987 Constitution states: 'The Philippines is a democratic and republican State. Sovereignty resides in the people and all government authority emanates from them.' Both republican and democratic are correct.
+
+[General Information | Philippine Constitution] ID:541
+Q: Which official issues a warrant of arrest or a search warrant under the Constitution?
+Choices: ['Senator', 'Judge', 'President', 'Congressman'] | Corr: Judge
+Expl: Article III, Section 2 of the Bill of Rights explicitly provides that no search warrant or warrant of arrest shall issue except upon probable cause determined personally by a judge.
+
+[General Information | Philippine Constitution] ID:542
+Q: How many senators compose the Philippine Senate under the Constitution?
+Choices: ['', '', '', ''] | Corr: 
+Expl: Article VI, Section 2 provides that the Senate of the Philippines shall be composed of twenty-four (24) Senators elected at large by qualified voters.
+
+[General Information | Philippine Constitution] ID:543
+Q: What is the minimum age for a Senator?
+Choices: ['', '', '', ''] | Corr: 
+Expl: Article VI, Section 3 provides that no person shall be a Senator unless he is a natural-born citizen, at least thirty-five (35) years of age on the day of the election, and a resident of the Philippines for at least 2 years.
+
+[General Information | Philippine Constitution] ID:544
+Q: Which type of bill must originate exclusively in the House of Representatives?
+Choices: ['Appropriation, revenue, tariff, and bills authorizing increase of public debt', 'Treaties', 'Judicial appointments', 'Amnesty proclamations'] | Corr: Appropriation, revenue, tariff, and bills authorizing increase of public debt
+Expl: Article VI, Section 24 mandates that all appropriation, revenue or tariff bills, bills authorizing increase of public debt, bills of local application, and private bills shall originate exclusively in the House of Representatives.
+
+[General Information | Philippine Constitution] ID:545
+Q: Members of the House of Representatives are elected primarily by ____.
+Choices: ['district and party-list systems', 'regional appointment', 'Senate nomination', 'Presidential appointment'] | Corr: district and party-list systems
+Expl: Article VI, Section 5 provides that the House of Representatives is composed of district representatives elected from legislative districts and party-list representatives.
+
+[General Information | Philippine Constitution] ID:546
+Q: Which person is qualified for election as President?
+Choices: ['A 35-year-old naturalized citizen', 'A 38-year-old natural-born citizen', 'A 42-year-old natural-born citizen, registered voter, literate, resident for at least 10 years', 'A 45-year-old foreign-born naturalized citizen'] | Corr: A 42-year-old natural-born citizen, registered voter, literate, resident for at least 10 years
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is A 42-year-old natural-born citizen, registered voter, literate, resident for at least 10 years.
+
+[General Information | Philippine Constitution] ID:547
+Q: If the President is unable to discharge the powers and duties of office, who constitutionally succeeds first?
+Choices: ['Senate President', 'Vice-President', 'House Speaker', 'Chief Justice'] | Corr: Vice-President
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is Vice-President.
+
+[General Information | Philippine Constitution] ID:548
+Q: A member of the Supreme Court must have been a member of the Philippine Bar for at least ____.
+Choices: ['5 years', '10 years', '15 years', '20 years'] | Corr: 15 years
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is 15 years.
+
+[General Information | Philippine Constitution] ID:549
+Q: How many members are on the Supreme Court?
+Choices: ['', '', '', ''] | Corr: 
+Expl: Article VIII, Section 4 provides that the Supreme Court is composed of a Chief Justice and fourteen (14) Associate Justices, for a total of 15 members.
+
+[General Information | Philippine Constitution] ID:550
+Q: Which is one of the three Constitutional Commissions?
+Choices: ['Commission on Human Rights', 'Civil Service Commission', 'National Economic Council', 'Commission on Natural Resources'] | Corr: Civil Service Commission
+Expl: Article IX-A, Section 1 establishes the three independent Constitutional Commissions: the Civil Service Commission (CSC), Commission on Elections (COMELEC), and Commission on Audit (COA).
+
+[General Information | Philippine Constitution] ID:551
+Q: Which body has the sole power to initiate all cases of impeachment?
+Choices: ['Senate', 'Supreme Court', 'House of Representatives', 'Ombudsman'] | Corr: House of Representatives
+Expl: Article XI, Section 3(1) gives the House of Representatives the exclusive power to initiate all cases of impeachment, while the Senate has the sole power to try and decide impeachment cases.
+
+[General Information | Philippine Constitution] ID:552
+Q: Which of the following is removable by impeachment?
+Choices: ['A sitting mayor', 'A Senator', 'A Member of the Supreme Court', 'A barangay captain'] | Corr: A Member of the Supreme Court
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is A Member of the Supreme Court.
+
+[General Information | Philippine Constitution] ID:553
+Q: Who may propose amendments to or revisions of the Constitution?
+Choices: ['Congress or a constitutional convention, in the modes provided by the Constitution', 'The Supreme Court alone', 'The President alone', 'The Ombudsman'] | Corr: Congress or a constitutional convention, in the modes provided by the Constitution
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is Congress or a constitutional convention, in the modes provided by the Constitution.
+
+[General Information | Philippine Constitution] ID:554
+Q: Under Article III, which protection guards against unreasonable searches and seizures?
+Choices: ['', '', '', ''] | Corr: 
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is .
+
+[General Information | Philippine Constitution] ID:555
+Q: The Constitution guarantees equal protection of the ____.
+Choices: ['government only', 'law', 'executive branch', 'courts only'] | Corr: law
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is law.
+
+[General Information | Philippine Constitution] ID:556
+Q: Citizenship by birth to Filipino parents is generally described as ____.
+Choices: ['natural-born citizenship', 'naturalization', 'residence', 'repatriation'] | Corr: natural-born citizenship
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is natural-born citizenship.
+
+[General Information | Philippine Constitution] ID:557
+Q: Suffrage may be exercised by citizens at least ____.
+Choices: ['16 years old', '18 years old', '21 years old', '25 years old'] | Corr: 18 years old
+Expl: Article V, Section 1: Suffrage may be exercised by all citizens of the Philippines not otherwise disqualified by law, who are at least eighteen years of age.
+
+[General Information | Philippine Constitution] ID:558
+Q: What is the term of office of a Philippine Senator?
+Choices: ['3 years', '4 years', '6 years', '9 years'] | Corr: 6 years
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is 6 years.
+
+[General Information | Philippine Constitution] ID:559
+Q: What is the term of office of a member of the House of Representatives?
+Choices: ['2 years', '3 years', '4 years', '6 years'] | Corr: 3 years
+Expl: Article VI, Section 5 provides that the House of Representatives is composed of district representatives elected from legislative districts and party-list representatives.
+
+[General Information | Philippine Constitution] ID:560
+Q: The President of the Philippines serves for ____.
+Choices: ['4 years', '5 years', '6 years', '7 years'] | Corr: 6 years
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is 6 years.
+
+[General Information | Philippine Constitution] ID:561
+Q: Judicial power is vested in the Supreme Court and in such lower courts as may be ____.
+Choices: ['created by the President', 'established by law', 'appointed by the Senate', 'recognized by the Cabinet'] | Corr: established by law
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is established by law.
+
+[General Information | Philippine Constitution] ID:562
+Q: Which Constitutional Commission administers elections?
+Choices: ['CSC', 'COMELEC', 'COA', 'CHR'] | Corr: COMELEC
+Expl: Article IX-A, Section 1 establishes the three independent Constitutional Commissions: the Civil Service Commission (CSC), Commission on Elections (COMELEC), and Commission on Audit (COA).
+
+[General Information | Philippine Constitution] ID:563
+Q: Which Constitutional Commission audits government funds?
+Choices: ['CSC', 'COMELEC', 'COA', 'Ombudsman'] | Corr: COA
+Expl: Article IX-A, Section 1 establishes the three independent Constitutional Commissions: the Civil Service Commission (CSC), Commission on Elections (COMELEC), and Commission on Audit (COA).
+
+[General Information | Philippine Constitution] ID:564
+Q: The principle that public office is a public trust means public officers must be ____.
+Choices: ['loyal to a political party', 'accountable to the people and serve with responsibility, integrity, loyalty, and efficiency', 'free from all public scrutiny', 'immune from administrative discipline'] | Corr: accountable to the people and serve with responsibility, integrity, loyalty, and efficiency
+Expl: Article XI, Section 1: 'Public office is a public trust. Public officers and employees must at all times be accountable to the people, serve them with utmost responsibility, integrity, loyalty, and efficiency, act with patriotism and justice, and lead modest lives.'
+
+[General Information | Philippine Constitution] ID:565
+Q: Which office investigates and prosecutes certain public officials for graft and corruption under its constitutional mandate and related laws?
+Choices: ['Ombudsman', 'COMELEC', 'NEDA', 'CSC'] | Corr: Ombudsman
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is Ombudsman.
+
+[General Information | Philippine Constitution] ID:566
+Q: An employee places loyalty to the Constitution above loyalty to a political personality. This reflects ____.
+Choices: ['Commitment to democracy', 'Simple living', 'Professionalism', 'Responsiveness'] | Corr: Commitment to democracy
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is Commitment to democracy.
+
+[General Information | Philippine Constitution] ID:567
+Q: The first article of the UDHR emphasizes that all human beings are born ____.
+Choices: ['with unequal rights', 'free and equal in dignity and rights', 'as citizens of one state', 'with political office'] | Corr: free and equal in dignity and rights
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is free and equal in dignity and rights.
+
+[General Information | Philippine Constitution] ID:568
+Q: Which Philippine body is an independent constitutional office mandated to investigate human-rights violations involving civil and political rights?
+Choices: ['COA', 'CHR', 'CSC', 'COMELEC'] | Corr: CHR
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is CHR.
+
+[General Information | Philippine Constitution] ID:569
+Q: Who was President of the Philippines in 2026?
+Choices: ['Rodrigo Duterte', 'Ferdinand R. Marcos Jr.', 'Benigno Aquino III', 'Joseph Estrada'] | Corr: Ferdinand R. Marcos Jr.
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is Ferdinand R. Marcos Jr..
+
+[General Information | Philippine Constitution] ID:570
+Q: Who was Vice President of the Philippines in 2026?
+Choices: ['Leni Robredo', 'Sara Z. Duterte', 'Jejomar Binay', 'Noli de Castro'] | Corr: Sara Z. Duterte
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is Sara Z. Duterte.
+
+[General Information | Philippine Constitution] ID:571
+Q: Who served as Speaker of the House of Representatives in August 2026?
+Choices: ['Ferdinand Martin Romualdez', 'Faustino “Bojie” G. Dy III', 'Alan Peter Cayetano', 'Martin Andanar'] | Corr: Faustino “Bojie” G. Dy III
+Expl: Article VI, Section 5 provides that the House of Representatives is composed of district representatives elected from legislative districts and party-list representatives.
+
+[General Information | Philippine Constitution] ID:572
+Q: Who served as Senate President in May 2026 after a leadership change?
+Choices: ['Francis Escudero', 'Vicente Sotto III', 'Alan Peter Cayetano', 'Panfilo Lacson'] | Corr: Alan Peter Cayetano
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is Alan Peter Cayetano.
+
+[General Information | Philippine Constitution] ID:573
+Q: Who was appointed Cabinet Secretary by President Marcos in July 2026?
+Choices: ['Benjamin Abalos Jr.', 'Rex Gatchalian', 'Frederick Go', 'Vince Dizon'] | Corr: Benjamin Abalos Jr.
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is Benjamin Abalos Jr..
+
+[General Information | Philippine Constitution] ID:574
+Q: What do you call the introductory part of the Constitution?
+Choices: ['Preface', 'Amendments', 'Preamble', 'Bill of Rights'] | Corr: Preface
+Expl: The Preamble is the introductory statement of the 1987 Philippine Constitution that sets forth the origin, core ideals, and foundational objectives of the Filipino people.
+
+[General Information | Philippine Constitution] ID:575
+Q: How many Senators are there in the Senate?
+Choices: ['twenty-five', 'twenty-four', 'twelve', 'thirty'] | Corr: twenty-five
+Expl: Article VI, Section 2 provides that the Senate of the Philippines shall be composed of twenty-four (24) Senators elected at large by qualified voters.
+
+[General Information | Philippine Constitution] ID:576
+Q: What is the minimum age requirements of a Senator?
+Choices: ['thirty', 'twenty-five', 'twenty', 'thirty-five'] | Corr: thirty
+Expl: Article VI, Section 3 provides that no person shall be a Senator unless he is a natural-born citizen, at least thirty-five (35) years of age on the day of the election, and a resident of the Philippines for at least 2 years.
+
+[General Information | Philippine Constitution] ID:577
+Q: Which of the following bills do not originate from the House of Representative?
+Choices: ['Appropriation bills', 'Revenue of tariff bills', 'Amnesty', 'Private bills'] | Corr: Appropriation bills
+Expl: Article VI, Section 24 mandates that all appropriation, revenue or tariff bills, bills authorizing increase of public debt, bills of local application, and private bills shall originate exclusively in the House of Representatives.
+
+[General Information | Philippine Constitution] ID:578
+Q: Which of the following shows the transfer of power should the President be incapable of discharging his duties?
+Choices: ['President -→ Vice-President -→ Senate President -→ House Speaker', 'President -→ Vice-President -→ Chief Justice -→ Senate President', 'President -→ Vice-President -→ Chief Justice -→ House Speaker', 'President -→ Vice-President -→ House Speaker -→ Senate President'] | Corr: President -→ Vice-President -→ Senate President -→ House Speaker
+Expl: Article VII, Sections 7 and 8 provide the constitutional line of presidential succession: President -> Vice-President -> Senate President -> Speaker of the House of Representatives.
+
+[General Information | Philippine Constitution] ID:579
+Q: A member of the Supreme Court
+Choices: ['must have been for fifteen years or more, a judge of a lower court.', 'must have been for ten years, a judge of the Court of Appeals', 'may not be a member of the Philippine Bar', 'may be a naturalized citizen'] | Corr: must have been for fifteen years or more, a judge of a lower court.
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is must have been for fifteen years or more, a judge of a lower court..
+
+[General Information | Philippine Constitution] ID:580
+Q: The Supreme Court is composed of
+Choices: ['a Chief Justice and fourteen Associate Justices', 'two Chief Justices and fourteen Associate Justices', 'a Chief Justic and twelve Associate Justices', 'a Chief Justice and an indefinite number of Associate Justices'] | Corr: a Chief Justice and fourteen Associate Justices
+Expl: Article VIII, Section 4 provides that the Supreme Court is composed of a Chief Justice and fourteen (14) Associate Justices, for a total of 15 members.
+
+[General Information | Philippine Constitution] ID:581
+Q: Which of the following is a Constitutional Commission?
+Choices: ['Commission of Human Rights', 'Philippine Commission on Good Government', 'Civil Service Commission', 'Commission on Natural Resources'] | Corr: Commission of Human Rights
+Expl: Article IX-A, Section 1 establishes the three independent Constitutional Commissions: the Civil Service Commission (CSC), Commission on Elections (COMELEC), and Commission on Audit (COA).
+
+[General Information | Philippine Constitution] ID:582
+Q: Which of the following is not removable from office by impeachment?
+Choices: ['Member of the Supreme Court', 'Member of the Constitutional Commissions', 'The Ombudsman', 'Senators'] | Corr: Member of the Supreme Court
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is Member of the Supreme Court.
+
+[General Information | Philippine Constitution] ID:583
+Q: Who may propose any amendment to, or revision of the Constitution?
+Choices: ['Congress or a Constitutional Convention', 'Congress and a Constitutional Convention', 'Judiciary and Congress', 'Judiciary and Constitutional Convention'] | Corr: Congress or a Constitutional Convention
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is Congress or a Constitutional Convention.
+
+[General Information | Philippine Constitution] ID:584
+Q: What tax is paid by individuals who derive compensation income?
+Choices: ['Value added tax', 'Excise tax', 'Income tax', 'Real estate tax'] | Corr: Value added tax
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is Value added tax.
+
+[General Information | Philippine Constitution] ID:585
+Q: Which of the following is classified as being a “Head of the Family” for income tax purposes?
+Choices: ['a married individual with dependents', 'an unmarried individual with dependents', 'a married individual without dependents', 'an unmarried individual without dependents'] | Corr: a married individual with dependents
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is a married individual with dependents.
+
+[General Information | Philippine Constitution] ID:586
+Q: What may be classified as alienable lands of the public domain?
+Choices: ['forest', 'mineral lands', 'national park', 'agricultural lands'] | Corr: forest
+Expl: Article XII, Section 3 classifies public lands into agricultural, forest/timber, mineral, and national parks. Only agricultural lands of the public domain may be alienated (privately owned).
+
+[General Information | Philippine Constitution] ID:587
+Q: What is the maximum equity for aliens in a corporation or association in the exploration development and utilization of natural resources?
+Choices: ['60%', '40%', '50%', '30%'] | Corr: 60%
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is 60%.
+
+[General Information | Philippine Constitution] ID:588
+Q: What is recognized by the State as the foundation of the nation?
+Choices: ['barangay', 'community', 'family', 'municipality\nInductive Reasoning'] | Corr: barangay
+Expl: Article XV, Section 1 declares: 'The State recognizes the Filipino family as the foundation of the nation. Accordingly, it shall strengthen its solidarity and actively promote its total development.'
+
+[General Information | Philippine Constitution] ID:589
+Q: According to the 1987 Philippine Constitution, sovereignty resides in the _____ and all government authority emanates from them.
+Choices: ['people', 'President', 'Congress', 'Armed Forces'] | Corr: people
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is people.
+
+[General Information | Philippine Constitution] ID:590
+Q: What is the term of office of the President of the Philippines under the 1987 Constitution?
+Choices: ['6 years without reelection', '4 years with one reelection', '6 years with one reelection', '5 years without reelection'] | Corr: 6 years without reelection
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is 6 years without reelection.
+
+[General Information | Philippine Constitution] ID:591
+Q: How many Senators compose the Senate of the Philippines according to the 1987 Constitution?
+Choices: ['24 Senators', '12 Senators', '30 Senators', '250 Senators'] | Corr: 24 Senators
+Expl: Article VI, Section 2 provides that the Senate of the Philippines shall be composed of twenty-four (24) Senators elected at large by qualified voters.
+
+[General Information | Philippine Constitution] ID:592
+Q: The Supreme Court of the Philippines is composed of a Chief Justice and how many Associate Justices?
+Choices: ['14 Associate Justices', '12 Associate Justices', '15 Associate Justices', '10 Associate Justices'] | Corr: 14 Associate Justices
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is 14 Associate Justices.
+
+[General Information | Philippine Constitution] ID:593
+Q: Which chamber of Congress has the exclusive power to initiate all cases of impeachment?
+Choices: ['House of Representatives', 'Senate', 'Supreme Court', 'Sandiganbayan'] | Corr: House of Representatives
+Expl: Article XI, Section 3(1) gives the House of Representatives the exclusive power to initiate all cases of impeachment, while the Senate has the sole power to try and decide impeachment cases.
+
+[General Information | Philippine Constitution] ID:594
+Q: Which chamber of Congress has the sole power to try and decide all cases of impeachment?
+Choices: ['Senate', 'House of Representatives', 'Supreme Court', 'Commission on Appointments'] | Corr: Senate
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is Senate.
+
+[General Information | Philippine Constitution] ID:595
+Q: What is the mandatory retirement age for members of the Supreme Court and judges of lower courts?
+Choices: ['70 years old', '65 years old', '60 years old', '75 years old'] | Corr: 70 years old
+Expl: This question is based on the 1987 Philippine Constitution and relevant statutory provisions. The correct answer is 70 years old.
+
+[General Information | Republic Act No. 6713] ID:596
+Q: Which RA 6713 norm requires officials to put public welfare above personal interest?
+Choices: ['Commitment to public interest', 'Simple living', 'Political neutrality', 'Nationalism only'] | Corr: Commitment to public interest
+Expl: Republic Act No. 6713 (Code of Conduct and Ethical Standards for Public Officials and Employees) governs ethical public service. The correct answer is Commitment to public interest.
+
+[General Information | Republic Act No. 6713] ID:597
+Q: SALN stands for ____.
+Choices: ['Statement of Assets, Liabilities and Net Worth', 'Summary of Administrative Laws and Notices', 'Statement of Agency Liens and Numbers', 'Schedule of Assets and Legal Notices'] | Corr: Statement of Assets, Liabilities and Net Worth
+Expl: Republic Act No. 6713 (Code of Conduct and Ethical Standards for Public Officials and Employees) governs ethical public service. The correct answer is Statement of Assets, Liabilities and Net Worth.
+
+[General Information | Republic Act No. 6713] ID:598
+Q: Which is NOT one of the eight norms under RA 6713?
+Choices: ['Commitment to public interest', 'Professionalism', 'Political neutrality', 'Personal enrichment'] | Corr: Personal enrichment
+Expl: Republic Act No. 6713 (Code of Conduct and Ethical Standards for Public Officials and Employees) governs ethical public service. The correct answer is Personal enrichment.
+
+[General Information | Republic Act No. 6713] ID:599
+Q: Under RA 6713, public officials and employees must respond to letters and requests from the public within how many working days?
+Choices: ['15 working days', '5 working days', '10 working days', '30 working days'] | Corr: 15 working days
+Expl: Section 5(a) of RA 6713 requires all public officials and employees to respond to letters, telegrams, or other communications from the public within fifteen (15) working days from receipt.
+
+[General Information | Republic Act No. 6713] ID:600
+Q: Under RA 6713, public officials and employees must file their annual SALN on or before:
+Choices: ['April 30 of every year', 'March 31 of every year', 'May 15 of every year', 'December 31 of every year'] | Corr: April 30 of every year
+Expl: Section 8 of RA 6713 mandates the annual submission of the SALN on or before April 30 of every year covering the preceding calendar year.
+
+[General Information | Republic Act No. 6713] ID:601
+Q: Under RA 6713, a public official must submit a SALN within how many days after assumption of office?
+Choices: ['30 days', '15 days', '60 days', '90 days'] | Corr: 30 days
+Expl: Republic Act No. 6713 (Code of Conduct and Ethical Standards for Public Officials and Employees) governs ethical public service. The correct answer is 30 days.
+
+[General Information | Republic Act No. 6713] ID:602
+Q: Statement: All public officials must file a SALN. Juan is a public official. Which conclusion must follow logically?
+Choices: ['Juan must file a SALN.', 'Juan is exempt from filing a SALN.', 'Only Juan must file a SALN.', 'Juan may delay filing his SALN.'] | Corr: Juan must file a SALN.
+Expl: Republic Act No. 6713 (Code of Conduct and Ethical Standards for Public Officials and Employees) governs ethical public service. The correct answer is Juan must file a SALN..
+
+[General Information | Environmental Management and Protection] ID:603
+Q: The Universal Declaration of Human Rights (UDHR) was adopted by the UN General Assembly in ____.
+Choices: ['1945', '1948', '1951', '1965'] | Corr: 1948
+Expl: Human Rights Day is commemorated worldwide every December 10, marking the date the United Nations General Assembly adopted the Universal Declaration of Human Rights (UDHR) in 1948.
+
+[General Information | Environmental Management and Protection] ID:604
+Q: Which law is known as the Philippine Clean Air Act?
+Choices: ['RA 8749', 'RA 9003', 'RA 9729', 'RA 10121'] | Corr: RA 8749
+Expl: Republic Act No. 8749 (Philippine Clean Air Act of 1999) sets the comprehensive national air pollution management policy.
+
+[General Information | Environmental Management and Protection] ID:605
+Q: Which law is the Ecological Solid Waste Management Act of 2000?
+Choices: ['RA 8749', 'RA 9003', 'RA 9729', 'RA 11038'] | Corr: RA 9003
+Expl: Republic Act No. 9003 (Ecological Solid Waste Management Act of 2000) mandates institutional waste minimization, recycling, and materials recovery facilities (MRFs) at the barangay level.
+
+[General Information | Environmental Management and Protection] ID:606
+Q: The main greenhouse gas responsible for much of human-caused warming is ____.
+Choices: ['carbon dioxide', 'oxygen', 'helium', 'neon'] | Corr: carbon dioxide
+Expl: Environmental and Human Rights protection coverage in Civil Service examinations. The correct answer is carbon dioxide.
+
+[General Information | Environmental Management and Protection] ID:607
+Q: Reducing electricity use from fossil-fuel generation generally helps reduce ____.
+Choices: ['greenhouse-gas emissions', 'soil fertility', 'rainfall', 'biodiversity immediately'] | Corr: greenhouse-gas emissions
+Expl: Environmental and Human Rights protection coverage in Civil Service examinations. The correct answer is greenhouse-gas emissions.
+
+[General Information | Environmental Management and Protection] ID:608
+Q: The Climate Change Commission is a national policy body focused on ____.
+Choices: ['climate policy coordination and resilience', 'tax collection', 'election administration', 'court decisions'] | Corr: climate policy coordination and resilience
+Expl: Republic Act No. 9729 (Climate Change Act of 2009) created the Climate Change Commission to coordinate, monitor, and evaluate government climate resilience and adaptation programs.
+
+[General Information | Environmental Management and Protection] ID:609
+Q: The Philippine context makes disaster risk reduction important because the country faces frequent ____.
+Choices: ['typhoons, floods, earthquakes, and other hazards', 'desertification only', 'snowstorms only', 'volcanic activity only'] | Corr: typhoons, floods, earthquakes, and other hazards
+Expl: Environmental and Human Rights protection coverage in Civil Service examinations. The correct answer is typhoons, floods, earthquakes, and other hazards.
+
+[General Information | Environmental Management and Protection] ID:610
+Q: Protecting biodiversity is important because ecosystems provide ____.
+Choices: ['services such as food, water regulation, and habitat', 'only tourism revenue', 'no human benefits', 'guaranteed immunity from disasters'] | Corr: services such as food, water regulation, and habitat
+Expl: Environmental and Human Rights protection coverage in Civil Service examinations. The correct answer is services such as food, water regulation, and habitat.
+
+[General Information | Environmental Management and Protection] ID:611
+Q: In Q2 2026, Philippine GDP grew year-on-year by ____.
+Choices: ['0.6%', '2.3%', '5.2%', '8.3%'] | Corr: 2.3%
+Expl: Environmental and Human Rights protection coverage in Civil Service examinations. The correct answer is 2.3%.
+
+[General Information | Environmental Management and Protection] ID:612
+Q: Which sector posted 12.7% year-on-year growth in Q2 2026 according to PSA?
+Choices: ['Education', 'Agriculture', 'Mining', 'Construction'] | Corr: Education
+Expl: According to the Philippine Statistics Authority (PSA) National Accounts release, the Education sector recorded a 12.7% year-on-year growth rate, leading service sub-sector expansion.
+
+[General Information | Environmental Management and Protection] ID:613
+Q: Government final consumption expenditure grew by how much year-on-year in Q2 2026?
+Choices: ['2.3%', '5.5%', '8.3%', '12.2%'] | Corr: 8.3%
+Expl: Environmental and Human Rights protection coverage in Civil Service examinations. The correct answer is 8.3%.
+
+[General Information | Environmental Management and Protection] ID:614
+Q: What was Philippine headline inflation in August 2026?
+Choices: ['4.1%', '5.2%', '6.1%', '6.8%'] | Corr: 6.1%
+Expl: Environmental and Human Rights protection coverage in Civil Service examinations. The correct answer is 6.1%.
+
+[General Information | Environmental Management and Protection] ID:615
+Q: What was the January-August 2026 average headline inflation rate?
+Choices: ['3.7%', '5.2%', '6.1%', '8.3%'] | Corr: 5.2%
+Expl: Environmental and Human Rights protection coverage in Civil Service examinations. The correct answer is 5.2%.
+
+[General Information | Environmental Management and Protection] ID:616
+Q: In 2026, the Philippine government reaffirmed its commitment to the 2016 Arbitral Award on the West Philippine Sea. The award is grounded in ____.
+Choices: ['UNCLOS', 'ASEAN Charter alone', 'Kyoto Protocol', 'Paris Agreement'] | Corr: UNCLOS
+Expl: General Information (Peace & International Law): July 12, 2026 marks the 10th anniversary of the landmark July 12, 2016 South China Sea Arbitral Award issued under the UN Convention on the Law of the Sea (UNCLOS).
+
+[General Information | Environmental Management and Protection] ID:617
+Q: The 2026 commemoration mentioned the ____ anniversary of the 2016 Arbitral Award.
+Choices: ['5th', '8th', '10th', '15th'] | Corr: 10th
+Expl: General Information (Peace & International Law): July 12, 2026 marks the 10th anniversary of the landmark July 12, 2016 South China Sea Arbitral Award issued under the UN Convention on the Law of the Sea (UNCLOS).
+
+[General Information | Environmental Management and Protection] ID:618
+Q: The Universal Declaration of Human Rights (UDHR) was adopted by the UN General Assembly on:
+Choices: ['December 10, 1948', 'June 12, 1898', 'July 4, 1946', 'October 24, 1945'] | Corr: December 10, 1948
+Expl: Human Rights Day is commemorated worldwide every December 10, marking the date the United Nations General Assembly adopted the Universal Declaration of Human Rights (UDHR) in 1948.
+
+[Verbal Ability | Word Meaning] ID:619
+Q: The power of the State to take private property for public use upon payment of just compensation is called ____.
+Choices: ['police power', 'taxation', 'eminent domain', 'judicial review'] | Corr: eminent domain
+Expl: Verbal Ability: The correct answer 'eminent domain' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:620
+Q: A foreigner may become a Filipino citizen through a legal process known as ____.
+Choices: ['naturalization', 'extradition', 'repatriation only', 'plebiscite'] | Corr: naturalization
+Expl: Verbal Ability: The correct answer 'naturalization' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:621
+Q: The right to vote is known as ____.
+Choices: ['naturalization', 'suffrage', 'amnesty', 'referendum'] | Corr: suffrage
+Expl: Verbal Ability: The correct answer 'suffrage' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:622
+Q: Legislative power is vested in ____.
+Choices: ['the President', 'Congress', 'the Supreme Court', 'the Cabinet'] | Corr: Congress
+Expl: Verbal Ability: The correct answer 'Congress' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:623
+Q: What is the national language of the Philippines?
+Choices: ['Tagalog', 'Pilipino', 'Filipino', 'English'] | Corr: Filipino
+Expl: Verbal Ability: The correct answer 'Filipino' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:624
+Q: A tax imposed on compensation income is generally called ____.
+Choices: ['VAT', 'income tax', 'estate tax', 'excise tax'] | Corr: income tax
+Expl: Verbal Ability: The correct answer 'income tax' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:625
+Q: For individuals, the usual annual income tax return deadline is ____.
+Choices: ['March 15', 'April 15', 'June 30', 'December 31'] | Corr: April 15
+Expl: Verbal Ability: The correct answer 'April 15' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:626
+Q: Taxes are best described as ____.
+Choices: ['voluntary donations', 'enforced contributions for public purposes', 'private fees', 'penalties only'] | Corr: enforced contributions for public purposes
+Expl: Verbal Ability: The correct answer 'enforced contributions for public purposes' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:627
+Q: What tax is imposed on transfers of property from a decedent at death?
+Choices: ['Donor tax', 'Estate tax', 'Value-added tax', 'Excise tax'] | Corr: Estate tax
+Expl: Verbal Ability: The correct answer 'Estate tax' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:628
+Q: No person shall be deprived of life, liberty, or property without ____.
+Choices: ['majority vote', 'due process of law', 'administrative convenience', 'public opinion'] | Corr: due process of law
+Expl: Verbal Ability: The correct answer 'due process of law' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:629
+Q: Freedom of speech, expression, and of the press is protected under ____.
+Choices: ['Article II', 'Article III', 'Article VI', 'Article XI'] | Corr: Article III
+Expl: Verbal Ability: The correct answer 'Article III' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:630
+Q: The privilege of the writ of habeas corpus may be suspended only in cases of ____.
+Choices: ['economic recession', 'invasion or rebellion, when public safety requires it', 'ordinary crime', 'tax disputes'] | Corr: invasion or rebellion, when public safety requires it
+Expl: Verbal Ability: The correct answer 'invasion or rebellion, when public safety requires it' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:631
+Q: Judicial review refers to the courts' power to ____.
+Choices: ['draft laws', 'review the constitutionality of governmental acts', 'collect taxes', 'appoint senators'] | Corr: review the constitutionality of governmental acts
+Expl: Verbal Ability: The correct answer 'review the constitutionality of governmental acts' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:632
+Q: The right of the people to information on matters of public concern is found in ____.
+Choices: ['Article III,', 'Article VI,', 'Article VIII,', 'Article XI,'] | Corr: Article III,
+Expl: Verbal Ability: The correct answer 'Article III,' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:633
+Q: A government employee treats clients politely and without discrimination. Which norm is most directly demonstrated?
+Choices: ['Professionalism', 'Simple living', 'Political neutrality', 'Nationalism and patriotism'] | Corr: Professionalism
+Expl: Verbal Ability: The correct answer 'Professionalism' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:634
+Q: An employee avoids favoritism and makes decisions based on facts and law. Which norm applies?
+Choices: ['Justness and sincerity', 'Simple living', 'Commitment to democracy', 'Political neutrality'] | Corr: Justness and sincerity
+Expl: Verbal Ability: The correct answer 'Justness and sincerity' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:635
+Q: A public employee refuses to campaign during office hours. This most directly supports ____.
+Choices: ['Political neutrality', 'Simple living', 'Nationalism', 'Public interest'] | Corr: Political neutrality
+Expl: Verbal Ability: The correct answer 'Political neutrality' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:636
+Q: A frontline clerk explains a delay and gives the citizen a clear next step. Which norm is illustrated?
+Choices: ['Responsiveness to the public', 'Simple living', 'Nationalism', 'Political neutrality'] | Corr: Responsiveness to the public
+Expl: Verbal Ability: The correct answer 'Responsiveness to the public' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:637
+Q: Promoting Philippine-made products where appropriate reflects ____.
+Choices: ['Nationalism and patriotism', 'Political neutrality', 'Justness', 'Simple living'] | Corr: Nationalism and patriotism
+Expl: Verbal Ability: The correct answer 'Nationalism and patriotism' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:638
+Q: Living modestly and avoiding extravagant display of wealth reflects ____.
+Choices: ['Simple living', 'Political neutrality', 'Responsiveness', 'Justness'] | Corr: Simple living
+Expl: Verbal Ability: The correct answer 'Simple living' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:639
+Q: A supplier offers a public employee an expensive gift while a procurement decision is pending. The most ethical response is to ____.
+Choices: ['accept quietly', 'decline and report when appropriate', 'accept and disclose later', 'ask for a more useful gift'] | Corr: decline and report when appropriate
+Expl: Verbal Ability: The correct answer 'decline and report when appropriate' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:640
+Q: A public official learns confidential information about a planned government transaction and uses it for personal profit. This is ____.
+Choices: ['proper entrepreneurship', 'misuse of privileged information', 'political neutrality', 'simple living'] | Corr: misuse of privileged information
+Expl: Verbal Ability: The correct answer 'misuse of privileged information' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:641
+Q: A public employee owns a financial interest in a private company directly affected by an agency contract. The employee should ____.
+Choices: ['hide the interest', 'participate fully', 'avoid the conflict and comply with disclosure rules', 'ask a colleague to conceal it'] | Corr: avoid the conflict and comply with disclosure rules
+Expl: Verbal Ability: The correct answer 'avoid the conflict and comply with disclosure rules' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:642
+Q: A citizen submits a legitimate request that the agency is authorized to answer. The employee should ____.
+Choices: ['ignore it until convenient', 'act promptly within the applicable rules', 'demand a personal favor', 'refer it indefinitely'] | Corr: act promptly within the applicable rules
+Expl: Verbal Ability: The correct answer 'act promptly within the applicable rules' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:643
+Q: A public servant avoids using government property for a private family business. This demonstrates ____.
+Choices: ['integrity in public service', 'political neutrality only', 'amnesty', 'judicial review'] | Corr: integrity in public service
+Expl: Verbal Ability: The correct answer 'integrity in public service' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:644
+Q: The Gawad Dangal ng Bayan recognizes public servants for ____.
+Choices: ['exemplary ethical conduct and integrity', 'largest personal wealth', 'political influence', 'commercial success'] | Corr: exemplary ethical conduct and integrity
+Expl: Verbal Ability: The correct answer 'exemplary ethical conduct and integrity' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:645
+Q: A government employee is pressured by a friend to prioritize the friend's permit. The best response is to ____.
+Choices: ['prioritize the friend', 'apply the same lawful process to all applicants', 'ask for payment', 'delay all other applications'] | Corr: apply the same lawful process to all applicants
+Expl: Verbal Ability: The correct answer 'apply the same lawful process to all applicants' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:646
+Q: A supervisor tells staff to remove an unfavorable record before a public inspection. The ethical employee should ____.
+Choices: ['destroy it', 'follow the instruction automatically', 'preserve accurate records and report improper pressure through lawful channels', 'edit it secretly'] | Corr: preserve accurate records and report improper pressure through lawful channels
+Expl: Verbal Ability: The correct answer 'preserve accurate records and report improper pressure through lawful channels' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:647
+Q: A public employee posts political campaign material using an official government social-media account. This may violate ____.
+Choices: ['political neutrality and proper use of government resources', 'simple living only', 'judicial independence', 'suffrage'] | Corr: political neutrality and proper use of government resources
+Expl: Verbal Ability: The correct answer 'political neutrality and proper use of government resources' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:648
+Q: The central question in an ethical public-service dilemma should be: ____.
+Choices: ['What benefits me?', 'What is fastest regardless of law?', 'What best serves the public interest while obeying law and ethics?', 'What avoids criticism?'] | Corr: What best serves the public interest while obeying law and ethics?
+Expl: Verbal Ability: The correct answer 'What best serves the public interest while obeying law and ethics?' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:649
+Q: When resolving a community conflict, the most sustainable approach generally emphasizes ____.
+Choices: ['dialogue, inclusion, and lawful nonviolent processes', 'retaliation', 'exclusion of affected groups', 'rumor-based decisions'] | Corr: dialogue, inclusion, and lawful nonviolent processes
+Expl: Verbal Ability: The correct answer 'dialogue, inclusion, and lawful nonviolent processes' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:650
+Q: A peace agreement is more durable when affected communities have ____.
+Choices: ['no role', 'meaningful participation', 'only symbolic attendance', 'no access to information'] | Corr: meaningful participation
+Expl: Verbal Ability: The correct answer 'meaningful participation' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:651
+Q: A civilian facing abuse by an armed actor seeks help. The first principle should be ____.
+Choices: ['respect for human dignity and protection from abuse', 'political loyalty', 'retaliation', 'public shaming'] | Corr: respect for human dignity and protection from abuse
+Expl: Verbal Ability: The correct answer 'respect for human dignity and protection from abuse' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:652
+Q: Freedom from torture is best classified as a ____.
+Choices: ['fundamental human right', 'tax privilege', 'political campaign promise', 'commercial right only'] | Corr: fundamental human right
+Expl: Verbal Ability: The correct answer 'fundamental human right' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:653
+Q: Equal protection means government should ____.
+Choices: ['treat similarly situated persons under the law without unjust discrimination', 'give benefits only to officials', 'ignore differences in all circumstances', 'deny legal remedies'] | Corr: treat similarly situated persons under the law without unjust discrimination
+Expl: Verbal Ability: The correct answer 'treat similarly situated persons under the law without unjust discrimination' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:654
+Q: A lawful peaceful assembly is primarily connected to the right to ____.
+Choices: ['freedom of peaceful assembly and expression', 'own government property', 'avoid taxes', 'hold public office automatically'] | Corr: freedom of peaceful assembly and expression
+Expl: Verbal Ability: The correct answer 'freedom of peaceful assembly and expression' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:655
+Q: A peacebuilding program that includes women, youth, indigenous peoples, and affected communities demonstrates ____.
+Choices: ['inclusive governance', 'political patronage', 'secrecy', 'exclusion'] | Corr: inclusive governance
+Expl: Verbal Ability: The correct answer 'inclusive governance' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:656
+Q: The CHR may investigate human-rights violations on its own or ____.
+Choices: ['only after a court orders it', 'upon complaint by a party', 'only if Congress approves each case', 'only during elections'] | Corr: upon complaint by a party
+Expl: Verbal Ability: The correct answer 'upon complaint by a party' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:657
+Q: A citizen whose rights were allegedly violated asks an agency to keep records accurate and accessible. This supports ____.
+Choices: ['accountability and transparency', 'secrecy', 'retaliation', 'partisanship'] | Corr: accountability and transparency
+Expl: Verbal Ability: The correct answer 'accountability and transparency' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:658
+Q: In conflict-sensitive communication, an official should avoid language that ____.
+Choices: ['dehumanizes groups and inflames hostility', 'acknowledges uncertainty', 'encourages dialogue', 'uses verified information'] | Corr: dehumanizes groups and inflames hostility
+Expl: Verbal Ability: The correct answer 'dehumanizes groups and inflames hostility' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:659
+Q: The rule of law requires disputes to be addressed primarily through ____.
+Choices: ['lawful institutions and due process', 'private retaliation', 'mob action', 'threats'] | Corr: lawful institutions and due process
+Expl: Verbal Ability: The correct answer 'lawful institutions and due process' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:660
+Q: A government program designed to assist displaced families should prioritize ____.
+Choices: ['safety, dignity, basic rights, and fair access to services', 'political affiliation', 'media popularity', 'punishment for all displaced people'] | Corr: safety, dignity, basic rights, and fair access to services
+Expl: Verbal Ability: The correct answer 'safety, dignity, basic rights, and fair access to services' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:661
+Q: Which law institutionalizes the Philippine climate-change framework?
+Choices: ['RA 9729', 'RA 9003', 'RA 8749', 'RA 7586'] | Corr: RA 9729
+Expl: Verbal Ability: The correct answer 'RA 9729' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:662
+Q: Waste segregation at source is strongly associated with ____.
+Choices: ['RA 9003', 'RA 8749', 'RA 9729', 'RA 11032'] | Corr: RA 9003
+Expl: Verbal Ability: The correct answer 'RA 9003' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:663
+Q: A protected watershed is important because it helps ____.
+Choices: ['regulate water, reduce erosion, and support ecosystems', 'increase illegal dumping', 'remove all storms', 'replace all forests with concrete'] | Corr: regulate water, reduce erosion, and support ecosystems
+Expl: Verbal Ability: The correct answer 'regulate water, reduce erosion, and support ecosystems' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:664
+Q: An environmental impact assessment is intended to ____.
+Choices: ['identify likely environmental effects of proposed projects', 'guarantee zero environmental effects', 'replace all permits automatically', 'increase waste generation'] | Corr: identify likely environmental effects of proposed projects
+Expl: Verbal Ability: The correct answer 'identify likely environmental effects of proposed projects' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:665
+Q: Climate adaptation differs from mitigation because adaptation primarily seeks to ____.
+Choices: ['reduce vulnerability to climate impacts', 'eliminate all greenhouse gases immediately', 'ban all construction', 'measure population only'] | Corr: reduce vulnerability to climate impacts
+Expl: Verbal Ability: The correct answer 'reduce vulnerability to climate impacts' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:666
+Q: Mangroves are valuable to coastal communities because they can help ____.
+Choices: ['reduce coastal erosion and provide habitat', 'increase saltwater intrusion', 'remove all typhoons', 'replace all coral reefs'] | Corr: reduce coastal erosion and provide habitat
+Expl: Verbal Ability: The correct answer 'reduce coastal erosion and provide habitat' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:667
+Q: A barangay that establishes a materials recovery facility is acting consistently with ____.
+Choices: ['ecological solid waste management', 'judicial review', 'impeachment', 'taxation'] | Corr: ecological solid waste management
+Expl: Verbal Ability: The correct answer 'ecological solid waste management' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:668
+Q: A city requiring buildings to be designed for flood risk is an example of ____.
+Choices: ['climate and disaster-risk adaptation', 'tax evasion', 'political neutrality', 'censorship'] | Corr: climate and disaster-risk adaptation
+Expl: Verbal Ability: The correct answer 'climate and disaster-risk adaptation' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:669
+Q: How many elective positions were listed by COMELEC for the May 12, 2025 National, Local and BARMM Elections?
+Choices: ['12,000', '15,500', '18,320', '20,240'] | Corr: 18,320
+Expl: Verbal Ability: The correct answer '18,320' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:670
+Q: What was the Philippines' unemployment rate in June 2026?
+Choices: ['3.7%', '4.9%', '6.1%', '12.1%'] | Corr: 4.9%
+Expl: Verbal Ability: The correct answer '4.9%' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:671
+Q: What was the employment rate in June 2026?
+Choices: ['91.2%', '93.7%', '95.1%', '96.3%'] | Corr: 95.1%
+Expl: Verbal Ability: The correct answer '95.1%' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:672
+Q: According to PSA, poverty incidence among families in 2025 was ____.
+Choices: ['4.0%', '6.4%', '9.7%', '12.8%'] | Corr: 6.4%
+Expl: Verbal Ability: The correct answer '6.4%' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:673
+Q: How many Filipinos were estimated to be poor in 2025, according to PSA?
+Choices: ['about 5.8 million', 'about 8.4 million', 'about 11.08 million', 'about 18.3 million'] | Corr: about 11.08 million
+Expl: Verbal Ability: The correct answer 'about 11.08 million' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:674
+Q: Which body was created by Executive Order No. 94 in 2025 to investigate alleged corruption in flood- control and related infrastructure projects?
+Choices: ['Independent Commission for Infrastructure', 'National Flood Council', 'National Economic and Development Board', 'Public Works Arbitration Board'] | Corr: Independent Commission for Infrastructure
+Expl: Verbal Ability: The correct answer 'Independent Commission for Infrastructure' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:675
+Q: What period of government flood-control and related projects was covered by the ICI investigation mandate?
+Choices: ['the last 2 years', 'the last 5 years', 'the last 10 years', 'since 1987'] | Corr: the last 10 years
+Expl: Verbal Ability: The correct answer 'the last 10 years' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:676
+Q: Executive Order No. 105 in 2025 concerned the modification of import duties on ____.
+Choices: ['steel', 'rice', 'cement', 'fuel'] | Corr: rice
+Expl: Verbal Ability: The correct answer 'rice' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:677
+Q: Beginning January 1, 2026, EO 105 linked rice MFN tariff adjustments to ____.
+Choices: ['international rice prices', 'local election results', 'GDP only', 'exchange-rate forecasts only'] | Corr: international rice prices
+Expl: Verbal Ability: The correct answer 'international rice prices' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:678
+Q: RA 12066 is commonly known as the ____.
+Choices: ['CREATE MORE Act', 'Universal Health Care Act', 'New Government Procurement Act', 'PPP Code'] | Corr: CREATE MORE Act
+Expl: Verbal Ability: The correct answer 'CREATE MORE Act' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:679
+Q: In 2025, the IRR of RA 12009 was published. RA 12009 is the ____.
+Choices: ['New Government Procurement Act', 'PPP Code', 'Data Privacy Act', 'Rice Tariff Act'] | Corr: New Government Procurement Act
+Expl: Verbal Ability: The correct answer 'New Government Procurement Act' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:680
+Q: Under the New Government Procurement Act, procurement reforms emphasize ____.
+Choices: ['transparency, competitiveness, efficiency, accountability, and public monitoring', 'secrecy and restricted disclosure', 'political patronage', 'cash-only procurement'] | Corr: transparency, competitiveness, efficiency, accountability, and public monitoring
+Expl: Verbal Ability: The correct answer 'transparency, competitiveness, efficiency, accountability, and public monitoring' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:681
+Q: RA 11966 is known as the ____.
+Choices: ['Public-Private Partnership Code of the Philippines', 'Government Procurement Reform Act', 'Climate Change Act', 'Online Consumer Protection Act'] | Corr: Public-Private Partnership Code of the Philippines
+Expl: Verbal Ability: The correct answer 'Public-Private Partnership Code of the Philippines' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:682
+Q: The PPP Code provides a unified legal framework for PPP projects at the ____.
+Choices: ['national level only', 'local level only', 'national and local levels', 'private sector only'] | Corr: national and local levels
+Expl: Verbal Ability: The correct answer 'national and local levels' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:683
+Q: Which government agency is responsible for official national statistics such as inflation, GDP, labor, and poverty estimates?
+Choices: ['PSA', 'BSP', 'COA', 'CSC'] | Corr: PSA
+Expl: Verbal Ability: The correct answer 'PSA' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:684
+Q: Which agency is the central monetary authority of the Philippines?
+Choices: ['BSP', 'PSA', 'DBM', 'DOF'] | Corr: BSP
+Expl: Verbal Ability: The correct answer 'BSP' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:685
+Q: Which agency is primarily responsible for collecting national internal revenue taxes?
+Choices: ['BIR', 'COA', 'CSC', 'DOST'] | Corr: BIR
+Expl: Verbal Ability: The correct answer 'BIR' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:686
+Q: Who was serving as Executive Secretary in August 2026?
+Choices: ['Ralph G. Recto', 'Frederick Go', 'Arsenio Balisacan', 'Jonvic Remulla'] | Corr: Ralph G. Recto
+Expl: Verbal Ability: The correct answer 'Ralph G. Recto' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:687
+Q: Who was the Department of Finance Secretary in early 2026?
+Choices: ['Frederick Go', 'Ralph Recto', 'Amenah Pangandaman', 'Arsenio Balisacan'] | Corr: Frederick Go
+Expl: Verbal Ability: The correct answer 'Frederick Go' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:688
+Q: Who was Secretary of the Department of Public Works and Highways in 2026?
+Choices: ['Vince Dizon', 'Jonvic Remulla', 'Rex Gatchalian', 'Kiko Laurel Jr.'] | Corr: Vince Dizon
+Expl: Verbal Ability: The correct answer 'Vince Dizon' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:689
+Q: Who was Secretary of the Department of Education in 2026?
+Choices: ['Sonny Angara', 'Arsenio Balisacan', 'Frederick Go', 'Rex Gatchalian'] | Corr: Sonny Angara
+Expl: Verbal Ability: The correct answer 'Sonny Angara' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:690
+Q: Who was Secretary of the Department of Agriculture in 2026?
+Choices: ['Francisco Tiu Laurel Jr.', 'Jonvic Remulla', 'Vince Dizon', 'Rex Gatchalian'] | Corr: Francisco Tiu Laurel Jr.
+Expl: Verbal Ability: The correct answer 'Francisco Tiu Laurel Jr.' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:691
+Q: Who was Secretary of the Department of the Interior and Local Government in the August 2026 Cabinet briefing?
+Choices: ['Jonvic Remulla', 'Benjamin Abalos Jr.', 'Rex Gatchalian', 'Vince Dizon'] | Corr: Jonvic Remulla
+Expl: Verbal Ability: The correct answer 'Jonvic Remulla' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:692
+Q: Who was Secretary of the Department of Social Welfare and Development in the August 2026 Cabinet briefing?
+Choices: ['Rex Gatchalian', 'Jonvic Remulla', 'Benjamin Abalos Jr.', 'Sonny Angara'] | Corr: Rex Gatchalian
+Expl: Verbal Ability: The correct answer 'Rex Gatchalian' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:693
+Q: The national budget proposal received by Congress begins as the ____.
+Choices: ['National Expenditure Program', 'General Appropriations Act', 'SALN', 'Local Development Plan\nANSWER KEY\nAnswers correspond to the 129 practice questions.'] | Corr: National Expenditure Program
+Expl: Verbal Ability: The correct answer 'National Expenditure Program' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:694
+Q: Choose the word closest in meaning to “meticulous.”
+Choices: ['Careless', 'Thorough', 'Impatient', 'Ordinary'] | Corr: Thorough
+Expl: Vocabulary: 'Meticulous' means showing great attention to detail; very careful and thorough.
+
+[Verbal Ability | Word Meaning] ID:695
+Q: Choose the word opposite in meaning to “scarce.”
+Choices: ['Rare', 'Limited', 'Abundant', 'Insufficient'] | Corr: Abundant
+Expl: Vocabulary: 'Scarce' means insufficient for the demand; rare or limited in supply.
+
+[Verbal Ability | Sentence Completion] ID:696
+Q: The committee postponed the meeting because several members were ___.
+Choices: ['absent', 'present', 'punctual', 'prepared'] | Corr: absent
+Expl: Verbal Ability: The correct answer 'absent' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:697
+Q: The new procedure is intended to ___ delays in processing applications.
+Choices: ['aggravate', 'reduce', 'conceal', 'predict'] | Corr: reduce
+Expl: Verbal Ability: The correct answer 'reduce' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:698
+Q: What form of government does the Philippines adopt?
+Choices: ['Republican', 'Democratic', 'neither a nor b', 'both a and b'] | Corr: Republican
+Expl: Verbal Ability: The correct answer 'Republican' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:699
+Q: What is the power of the State to take private property for public use upon payment of a just compensation?
+Choices: ['right of confiscation', 'right of limiting resources', 'right of sequestration', 'right of eminent domain'] | Corr: right of confiscation
+Expl: Verbal Ability: The correct answer 'right of confiscation' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:700
+Q: The right to vote is also known as .
+Choices: ['suffrage', 'naturalization', 'democracy', 'plebiscite'] | Corr: suffrage
+Expl: Verbal Ability: The correct answer 'suffrage' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:701
+Q: The Members of the Lower House are
+Choices: ['elected by region and by party list', 'elected by region and appointed by the President', 'elected by district and party list', 'elected by district and appointed by the Senators'] | Corr: elected by region and by party list
+Expl: Verbal Ability: The correct answer 'elected by region and by party list' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:702
+Q: The legislative power of the government shall be vested in the
+Choices: ['President', 'Congress', 'Supreme Court', 'all of the above'] | Corr: President
+Expl: Verbal Ability: The correct answer 'President' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:703
+Q: Which of the following may disqualify a person from running for Presidency?
+Choices: ['He is sixty years old on the day of the election.', 'He lived abroad five years preceding the election.', 'He has Filipino parents but was born in the United States.', 'He is a registered voter.'] | Corr: He is sixty years old on the day of the election.
+Expl: Verbal Ability: The correct answer 'He is sixty years old on the day of the election.' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:704
+Q: The national language of the Philippines is
+Choices: ['Pilipino', 'English and Filipino', 'Tagalog', 'Filipino'] | Corr: Pilipino
+Expl: Verbal Ability: The correct answer 'Pilipino' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:705
+Q: Which of the following statements is true about taxes?
+Choices: ['It is a voluntary payment', 'It is payable both in cash and in kind', 'It is an enforced contribution', 'It is based on one’s desire to pay.'] | Corr: It is a voluntary payment
+Expl: Verbal Ability: The correct answer 'It is a voluntary payment' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:706
+Q: What tax is imposed on one’s right to transmit property at death, and is measured by the value of the property?
+Choices: ['Excise tax', 'Withholding tax', 'Donor’s tax', 'Estate tax'] | Corr: Excise tax
+Expl: Verbal Ability: The correct answer 'Excise tax' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:707
+Q: What Act implements the mandate for the “State to make essential goods, health and other social services available to all the people at affordable cost?”
+Choices: ['Land Reform Program', 'Generics Act', 'Resettlement Act', 'Freedom Act'] | Corr: Land Reform Program
+Expl: Verbal Ability: The correct answer 'Land Reform Program' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:708
+Q: Which of the following is true about elective local officials?
+Choices: ['The term of office is three years', 'Barangay officials’ term of office is indefinite', 'An official may be reelected indefinitely', 'An official may not serve for less than three terms'] | Corr: The term of office is three years
+Expl: Verbal Ability: The correct answer 'The term of office is three years' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:709
+Q: A government worker who maintains a modest and frugal lifestyle commensurate with lawful earnings demonstrates:
+Choices: ['Simple living', 'Political neutrality', 'Nationalism and patriotism', 'Professionalism'] | Corr: Simple living
+Expl: Verbal Ability: The correct answer 'Simple living' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:710
+Q: Republic Act No. 9003 is officially titled the:
+Choices: ['Ecological Solid Waste Management Act of 2000', 'Philippine Clean Air Act', 'Philippine Clean Water Act', 'Climate Change Act'] | Corr: Ecological Solid Waste Management Act of 2000
+Expl: Verbal Ability: The correct answer 'Ecological Solid Waste Management Act of 2000' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:711
+Q: Republic Act No. 8749 is commonly known as the:
+Choices: ['Philippine Clean Air Act of 1999', 'Toxic Substances Act', 'Clean Water Act', 'Renewable Energy Act'] | Corr: Philippine Clean Air Act of 1999
+Expl: Verbal Ability: The correct answer 'Philippine Clean Air Act of 1999' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:712
+Q: The arbiter was commended for maintaining an IMPARTIAL disposition. The word IMPARTIAL means:
+Choices: ['Unbiased and fair', 'Strict and punitive', 'Indifferent and cold', 'Hesitant'] | Corr: Unbiased and fair
+Expl: Verbal Ability: The correct answer 'Unbiased and fair' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:713
+Q: Choose the word OPPOSITE in meaning to CANDID:
+Choices: ['Deceitful', 'Frank', 'Honest', 'Direct'] | Corr: Deceitful
+Expl: Verbal Ability: The correct answer 'Deceitful' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:714
+Q: The report was edited to remove all SUPERFLUOUS information. The word SUPERFLUOUS means:
+Choices: ['Unnecessary and excessive', 'Essential', 'Confidential', 'Highly technical'] | Corr: Unnecessary and excessive
+Expl: Verbal Ability: The correct answer 'Unnecessary and excessive' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:715
+Q: Choose the grammatically correct sentence:
+Choices: ['Neither the supervisor nor the clerks were informed about the schedule.', 'Neither the supervisor nor the clerks was informed about the schedule.', 'Neither the supervisor or the clerks were informed about the schedule.', 'Neither the supervisor nor the clerks is informed about the schedule.'] | Corr: Neither the supervisor nor the clerks were informed about the schedule.
+Expl: Verbal Ability: The correct answer 'Neither the supervisor nor the clerks were informed about the schedule.' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:716
+Q: Between you and _____, the new civil service compensation plan is more equitable.
+Choices: ['me', 'I', 'myself', 'mine'] | Corr: me
+Expl: Verbal Ability: The correct answer 'me' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:717
+Q: One of the applicants _____ successfully passed the qualifying examination.
+Choices: ['has', 'have', 'are', 'were'] | Corr: has
+Expl: Verbal Ability: The correct answer 'has' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:718
+Q: A father is currently 3 times as old as his son. In 12 years, he will be twice as old as his son. How old is the son now?
+Choices: ['12 years old', '10 years old', '15 years old', '8 years old'] | Corr: 12 years old
+Expl: Verbal Ability: The correct answer '12 years old' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:719
+Q: Find the next number in the sequence: 4, 9, 19, 39, 79, ____
+Choices: ['159', '149', '169', '139'] | Corr: 159
+Expl: Verbal Ability: The correct answer '159' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:720
+Q: Find the next number in the sequence: 2, 5, 10, 17, 26, ____
+Choices: ['37', '35', '36', '38'] | Corr: 37
+Expl: Verbal Ability: The correct answer '37' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:721
+Q: Under standard Civil Service alphabetical filing rules, which of the following names should be filed FIRST?
+Choices: ['De Castro, Antonio', 'De la Cruz, Juan', 'Dela Cruz, Arthur', 'Delos Santos, Ben'] | Corr: De Castro, Antonio
+Expl: Verbal Ability: The correct answer 'De Castro, Antonio' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Sentence Completion] ID:722
+Q: Which of the following government terms is spelled CORRECTLY?
+Choices: ['Bureaucracy', 'Beauracracy', 'Burocracy', 'Bureaucrasy'] | Corr: Bureaucracy
+Expl: Verbal Ability: The correct answer 'Bureaucracy' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+
+[Verbal Ability | Word Meaning] ID:723
+Q: Which of the following words is spelled CORRECTLY?
+Choices: ['Liaison', 'Liason', 'Liaizon', 'Liasone'] | Corr: Liaison
+Expl: Verbal Ability: The correct answer 'Liaison' conforms to standard English grammar, correct usage, and contextual vocabulary rules.
+

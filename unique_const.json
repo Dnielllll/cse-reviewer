@@ -1,0 +1,1727 @@
+[
+  {
+    "id": 350,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Senator : Senate || Mayor :",
+    "choices": [
+      "Province",
+      "Barangay",
+      "Court",
+      "City"
+    ],
+    "correct": "City",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: City."
+  },
+  {
+    "id": 354,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Constitution : Rights || Budget :",
+    "choices": [
+      "Elections",
+      "Citizens",
+      "Resources",
+      "Courts"
+    ],
+    "correct": "Resources",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: Resources."
+  },
+  {
+    "id": 414,
+    "level_id": 5,
+    "subject": "Numerical Ability",
+    "topic": "Word Problems",
+    "question": "Which pair has the same relationship as **public trust : accountability**?",
+    "choices": [
+      "tax revenue : programs",
+      "public office : service",
+      "tariff : protection",
+      "budget : priorities"
+    ],
+    "correct": "public office : service",
+    "explanation": "Word Analogy: Identify the relationship between the first pair of words, then select the choice that expresses the same relationship. The correct answer is: public office : service."
+  },
+  {
+    "id": 441,
+    "level_id": 6,
+    "subject": "Clerical Ability",
+    "topic": "Alphabetical Filing",
+    "question": "Arrange alphabetically. A. Office of Civil Defense B. Office of the Ombudsman C. Office of the President D. Office of the Solicitor General",
+    "choices": [
+      "ACBD",
+      "BACD",
+      "ABCD",
+      "DCBA"
+    ],
+    "correct": "ABCD",
+    "explanation": "Alphabetical Filing: Names are arranged alphabetically letter by letter, comparing surnames first, then given names. Disregard spaces, hyphens, and punctuation when comparing. The correct answer is: ABCD."
+  },
+  {
+    "id": 442,
+    "level_id": 6,
+    "subject": "Clerical Ability",
+    "topic": "Alphabetical Filing",
+    "question": "What is the introductory part of the 1987 Constitution called?",
+    "choices": [
+      "Preamble",
+      "Bill of Rights",
+      "Article I",
+      "Declaration"
+    ],
+    "correct": "Preamble",
+    "explanation": "Philippine Constitution (1987): Preamble. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 443,
+    "level_id": 6,
+    "subject": "Clerical Ability",
+    "topic": "Alphabetical Filing",
+    "question": "Under Article II, what form of government does the Philippines have?",
+    "choices": [
+      "Monarchic and federal",
+      "Republican and democratic",
+      "Parliamentary only",
+      "Unitary monarchy"
+    ],
+    "correct": "Republican and democratic",
+    "explanation": "Philippine Constitution (1987): Republican and democratic. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 445,
+    "level_id": 6,
+    "subject": "Clerical Ability",
+    "topic": "Alphabetical Filing",
+    "question": "Which official issues a warrant of arrest or a search warrant under the Constitution?",
+    "choices": [
+      "Senator",
+      "Judge",
+      "President",
+      "Congressman"
+    ],
+    "correct": "Judge",
+    "explanation": "Philippine Constitution (1987): Judge. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 448,
+    "level_id": 6,
+    "subject": "Clerical Ability",
+    "topic": "Alphabetical Filing",
+    "question": "How many senators compose the Philippine Senate under the Constitution?",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution (1987): . The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 449,
+    "level_id": 6,
+    "subject": "Clerical Ability",
+    "topic": "Alphabetical Filing",
+    "question": "What is the minimum age for a Senator?",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "General Information: . This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 450,
+    "level_id": 6,
+    "subject": "Clerical Ability",
+    "topic": "Alphabetical Filing",
+    "question": "Which type of bill must originate exclusively in the House of Representatives?",
+    "choices": [
+      "Appropriation, revenue, tariff, and bills authorizing increase of public debt",
+      "Treaties",
+      "Judicial appointments",
+      "Amnesty proclamations"
+    ],
+    "correct": "Appropriation, revenue, tariff, and bills authorizing increase of public debt",
+    "explanation": "General Information: Appropriation, revenue, tariff, and bills authorizing increase of public debt. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 451,
+    "level_id": 6,
+    "subject": "Clerical Ability",
+    "topic": "Alphabetical Filing",
+    "question": "Members of the House of Representatives are elected primarily by ____.",
+    "choices": [
+      "district and party-list systems",
+      "regional appointment",
+      "Senate nomination",
+      "Presidential appointment"
+    ],
+    "correct": "district and party-list systems",
+    "explanation": "General Information: district and party-list systems. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 453,
+    "level_id": 6,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "Which person is qualified for election as President?",
+    "choices": [
+      "A 35-year-old naturalized citizen",
+      "A 38-year-old natural-born citizen",
+      "A 42-year-old natural-born citizen, registered voter, literate, resident for at least 10 years",
+      "A 45-year-old foreign-born naturalized citizen"
+    ],
+    "correct": "A 42-year-old natural-born citizen, registered voter, literate, resident for at least 10 years",
+    "explanation": "General Information: A 42-year-old natural-born citizen, registered voter, literate, resident for at least 10 years. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 454,
+    "level_id": 5,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "If the President is unable to discharge the powers and duties of office, who constitutionally succeeds first?",
+    "choices": [
+      "Senate President",
+      "Vice-President",
+      "House Speaker",
+      "Chief Justice"
+    ],
+    "correct": "Vice-President",
+    "explanation": "Philippine Constitution (1987): Vice-President. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 455,
+    "level_id": 6,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "A member of the Supreme Court must have been a member of the Philippine Bar for at least ____.",
+    "choices": [
+      "5 years",
+      "10 years",
+      "15 years",
+      "20 years"
+    ],
+    "correct": "15 years",
+    "explanation": "Philippine Constitution (1987): 15 years. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 456,
+    "level_id": 5,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "How many members are on the Supreme Court?",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "General Information: . This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 457,
+    "level_id": 6,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "Which is one of the three Constitutional Commissions?",
+    "choices": [
+      "Commission on Human Rights",
+      "Civil Service Commission",
+      "National Economic Council",
+      "Commission on Natural Resources"
+    ],
+    "correct": "Civil Service Commission",
+    "explanation": "Philippine Constitution (1987): Civil Service Commission. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 458,
+    "level_id": 5,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "Which body has the sole power to initiate all cases of impeachment?",
+    "choices": [
+      "Senate",
+      "Supreme Court",
+      "House of Representatives",
+      "Ombudsman"
+    ],
+    "correct": "House of Representatives",
+    "explanation": "General Information: House of Representatives. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 459,
+    "level_id": 6,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "Which of the following is removable by impeachment?",
+    "choices": [
+      "A sitting mayor",
+      "A Senator",
+      "A Member of the Supreme Court",
+      "A barangay captain"
+    ],
+    "correct": "A Member of the Supreme Court",
+    "explanation": "General Information: A Member of the Supreme Court. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 461,
+    "level_id": 6,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "Who may propose amendments to or revisions of the Constitution?",
+    "choices": [
+      "Congress or a constitutional convention, in the modes provided by the Constitution",
+      "The Supreme Court alone",
+      "The President alone",
+      "The Ombudsman"
+    ],
+    "correct": "Congress or a constitutional convention, in the modes provided by the Constitution",
+    "explanation": "Philippine Constitution (1987): Congress or a constitutional convention, in the modes provided by the Constitution. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 466,
+    "level_id": 5,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "Under Article III, which protection guards against unreasonable searches and seizures?",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution (1987): . The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 468,
+    "level_id": 5,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "The Constitution guarantees equal protection of the ____.",
+    "choices": [
+      "government only",
+      "law",
+      "executive branch",
+      "courts only"
+    ],
+    "correct": "law",
+    "explanation": "Philippine Constitution (1987): law. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 471,
+    "level_id": 6,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "Citizenship by birth to Filipino parents is generally described as ____.",
+    "choices": [
+      "natural-born citizenship",
+      "naturalization",
+      "residence",
+      "repatriation"
+    ],
+    "correct": "natural-born citizenship",
+    "explanation": "General Information: natural-born citizenship. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 472,
+    "level_id": 5,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "Suffrage may be exercised by citizens at least ____.",
+    "choices": [
+      "16 years old",
+      "18 years old",
+      "21 years old",
+      "25 years old"
+    ],
+    "correct": "18 years old",
+    "explanation": "General Information: 18 years old. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 473,
+    "level_id": 6,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "What is the term of office of a Philippine Senator?",
+    "choices": [
+      "3 years",
+      "4 years",
+      "6 years",
+      "9 years"
+    ],
+    "correct": "6 years",
+    "explanation": "Philippine Constitution (1987): 6 years. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 474,
+    "level_id": 5,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "What is the term of office of a member of the House of Representatives?",
+    "choices": [
+      "2 years",
+      "3 years",
+      "4 years",
+      "6 years"
+    ],
+    "correct": "3 years",
+    "explanation": "General Information: 3 years. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 475,
+    "level_id": 6,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "The President of the Philippines serves for ____.",
+    "choices": [
+      "4 years",
+      "5 years",
+      "6 years",
+      "7 years"
+    ],
+    "correct": "6 years",
+    "explanation": "Philippine Constitution (1987): 6 years. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 476,
+    "level_id": 5,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "Judicial power is vested in the Supreme Court and in such lower courts as may be ____.",
+    "choices": [
+      "created by the President",
+      "established by law",
+      "appointed by the Senate",
+      "recognized by the Cabinet"
+    ],
+    "correct": "established by law",
+    "explanation": "General Information: established by law. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 478,
+    "level_id": 5,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "Which Constitutional Commission administers elections?",
+    "choices": [
+      "CSC",
+      "COMELEC",
+      "COA",
+      "CHR"
+    ],
+    "correct": "COMELEC",
+    "explanation": "Philippine Constitution (1987): COMELEC. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 479,
+    "level_id": 6,
+    "subject": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "question": "Which Constitutional Commission audits government funds?",
+    "choices": [
+      "CSC",
+      "COMELEC",
+      "COA",
+      "Ombudsman"
+    ],
+    "correct": "COA",
+    "explanation": "Philippine Constitution (1987): COA. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 480,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "The principle that public office is a public trust means public officers must be ____.",
+    "choices": [
+      "loyal to a political party",
+      "accountable to the people and serve with responsibility, integrity, loyalty, and efficiency",
+      "free from all public scrutiny",
+      "immune from administrative discipline"
+    ],
+    "correct": "accountable to the people and serve with responsibility, integrity, loyalty, and efficiency",
+    "explanation": "General Information: accountable to the people and serve with responsibility, integrity, loyalty, and efficiency. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 481,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "Which office investigates and prosecutes certain public officials for graft and corruption under its constitutional mandate and related laws?",
+    "choices": [
+      "Ombudsman",
+      "COMELEC",
+      "NEDA",
+      "CSC"
+    ],
+    "correct": "Ombudsman",
+    "explanation": "Philippine Constitution (1987): Ombudsman. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 483,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "Which RA 6713 norm requires officials to put public welfare above personal interest?",
+    "choices": [
+      "Commitment to public interest",
+      "Simple living",
+      "Political neutrality",
+      "Nationalism only"
+    ],
+    "correct": "Commitment to public interest",
+    "explanation": "RA 6713 (Code of Conduct and Ethical Standards): Commitment to public interest. RA 6713 governs the conduct and ethical standards of public officials and employees, including SALN filing, gift prohibitions, and norms of conduct."
+  },
+  {
+    "id": 489,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "An employee places loyalty to the Constitution above loyalty to a political personality. This reflects ____.",
+    "choices": [
+      "Commitment to democracy",
+      "Simple living",
+      "Professionalism",
+      "Responsiveness"
+    ],
+    "correct": "Commitment to democracy",
+    "explanation": "Philippine Constitution (1987): Commitment to democracy. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 494,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "SALN stands for ____.",
+    "choices": [
+      "Statement of Assets, Liabilities and Net Worth",
+      "Summary of Administrative Laws and Notices",
+      "Statement of Agency Liens and Numbers",
+      "Schedule of Assets and Legal Notices"
+    ],
+    "correct": "Statement of Assets, Liabilities and Net Worth",
+    "explanation": "RA 6713 (Code of Conduct and Ethical Standards): Statement of Assets, Liabilities and Net Worth. RA 6713 governs the conduct and ethical standards of public officials and employees, including SALN filing, gift prohibitions, and norms of conduct."
+  },
+  {
+    "id": 497,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "Which is NOT one of the eight norms under RA 6713?",
+    "choices": [
+      "Commitment to public interest",
+      "Professionalism",
+      "Political neutrality",
+      "Personal enrichment"
+    ],
+    "correct": "Personal enrichment",
+    "explanation": "RA 6713 (Code of Conduct and Ethical Standards): Personal enrichment. RA 6713 governs the conduct and ethical standards of public officials and employees, including SALN filing, gift prohibitions, and norms of conduct."
+  },
+  {
+    "id": 504,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "The first article of the UDHR emphasizes that all human beings are born ____.",
+    "choices": [
+      "with unequal rights",
+      "free and equal in dignity and rights",
+      "as citizens of one state",
+      "with political office"
+    ],
+    "correct": "free and equal in dignity and rights",
+    "explanation": "Philippine Constitution (1987): free and equal in dignity and rights. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 505,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "Which Philippine body is an independent constitutional office mandated to investigate human-rights violations involving civil and political rights?",
+    "choices": [
+      "COA",
+      "CHR",
+      "CSC",
+      "COMELEC"
+    ],
+    "correct": "CHR",
+    "explanation": "Philippine Constitution (1987): CHR. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 533,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "Who was President of the Philippines in 2026?",
+    "choices": [
+      "Rodrigo Duterte",
+      "Ferdinand R. Marcos Jr.",
+      "Benigno Aquino III",
+      "Joseph Estrada"
+    ],
+    "correct": "Ferdinand R. Marcos Jr.",
+    "explanation": "Philippine Constitution (1987): Ferdinand R. Marcos Jr.. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 534,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "Who was Vice President of the Philippines in 2026?",
+    "choices": [
+      "Leni Robredo",
+      "Sara Z. Duterte",
+      "Jejomar Binay",
+      "Noli de Castro"
+    ],
+    "correct": "Sara Z. Duterte",
+    "explanation": "Philippine Constitution (1987): Sara Z. Duterte. The 1987 Philippine Constitution defines the fundamental law, rights of citizens, structure of government, and powers of state institutions."
+  },
+  {
+    "id": 535,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Word Analogy",
+    "question": "Who served as Speaker of the House of Representatives in August 2026?",
+    "choices": [
+      "Ferdinand Martin Romualdez",
+      "Faustino “Bojie” G. Dy III",
+      "Alan Peter Cayetano",
+      "Martin Andanar"
+    ],
+    "correct": "Faustino “Bojie” G. Dy III",
+    "explanation": "General Information: Faustino “Bojie” G. Dy III. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 536,
+    "level_id": 5,
+    "subject": "Verbal Ability",
+    "topic": "Sentence Completion",
+    "question": "Who served as Senate President in May 2026 after a leadership change?",
+    "choices": [
+      "Francis Escudero",
+      "Vicente Sotto III",
+      "Alan Peter Cayetano",
+      "Panfilo Lacson"
+    ],
+    "correct": "Alan Peter Cayetano",
+    "explanation": "General Information: Alan Peter Cayetano. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 562,
+    "level_id": 5,
+    "subject": "Verbal Ability",
+    "topic": "Sentence Completion",
+    "question": "Who was appointed Cabinet Secretary by President Marcos in July 2026?",
+    "choices": [
+      "Benjamin Abalos Jr.",
+      "Rex Gatchalian",
+      "Frederick Go",
+      "Vince Dizon"
+    ],
+    "correct": "Benjamin Abalos Jr.",
+    "explanation": "General Information: Benjamin Abalos Jr.. This covers Philippine Constitution, laws (RA 6713, RA 9003), human rights, environment, and Philippine history relevant to civil service examinations."
+  },
+  {
+    "id": 579,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "What do you call the introductory part of the Constitution?",
+    "choices": [
+      "Preface",
+      "Amendments",
+      "Preamble",
+      "Bill of Rights"
+    ],
+    "correct": "Preface",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 581,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "What form of government does the Philippines adopt?",
+    "choices": [
+      "Republican",
+      "Democratic",
+      "neither a nor b",
+      "both a and b"
+    ],
+    "correct": "Republican",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 583,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "What is the power of the State to take private property for public use upon payment of a just compensation?",
+    "choices": [
+      "right of confiscation",
+      "right of limiting resources",
+      "right of sequestration",
+      "right of eminent domain"
+    ],
+    "correct": "right of confiscation",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 585,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "The right to vote is also known as .",
+    "choices": [
+      "suffrage",
+      "naturalization",
+      "democracy",
+      "plebiscite"
+    ],
+    "correct": "suffrage",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 587,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "How many Senators are there in the Senate?",
+    "choices": [
+      "twenty-five",
+      "twenty-four",
+      "twelve",
+      "thirty"
+    ],
+    "correct": "twenty-five",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 589,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "What is the minimum age requirements of a Senator?",
+    "choices": [
+      "thirty",
+      "twenty-five",
+      "twenty",
+      "thirty-five"
+    ],
+    "correct": "thirty",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 591,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "Which of the following bills do not originate from the House of Representative?",
+    "choices": [
+      "Appropriation bills",
+      "Revenue of tariff bills",
+      "Amnesty",
+      "Private bills"
+    ],
+    "correct": "Appropriation bills",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 593,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "The Members of the Lower House are",
+    "choices": [
+      "elected by region and by party list",
+      "elected by region and appointed by the President",
+      "elected by district and party list",
+      "elected by district and appointed by the Senators"
+    ],
+    "correct": "elected by region and by party list",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 595,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "The legislative power of the government shall be vested in the",
+    "choices": [
+      "President",
+      "Congress",
+      "Supreme Court",
+      "all of the above"
+    ],
+    "correct": "President",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 597,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "Which of the following may disqualify a person from running for Presidency?",
+    "choices": [
+      "He is sixty years old on the day of the election.",
+      "He lived abroad five years preceding the election.",
+      "He has Filipino parents but was born in the United States.",
+      "He is a registered voter."
+    ],
+    "correct": "He is sixty years old on the day of the election.",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 599,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "Which of the following shows the transfer of power should the President be incapable of discharging his duties?",
+    "choices": [
+      "President -→ Vice-President -→ Senate President -→ House Speaker",
+      "President -→ Vice-President -→ Chief Justice -→ Senate President",
+      "President -→ Vice-President -→ Chief Justice -→ House Speaker",
+      "President -→ Vice-President -→ House Speaker -→ Senate President"
+    ],
+    "correct": "President -→ Vice-President -→ Senate President -→ House Speaker",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 601,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "A member of the Supreme Court",
+    "choices": [
+      "must have been for fifteen years or more, a judge of a lower court.",
+      "must have been for ten years, a judge of the Court of Appeals",
+      "may not be a member of the Philippine Bar",
+      "may be a naturalized citizen"
+    ],
+    "correct": "must have been for fifteen years or more, a judge of a lower court.",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 603,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "The Supreme Court is composed of",
+    "choices": [
+      "a Chief Justice and fourteen Associate Justices",
+      "two Chief Justices and fourteen Associate Justices",
+      "a Chief Justic and twelve Associate Justices",
+      "a Chief Justice and an indefinite number of Associate Justices"
+    ],
+    "correct": "a Chief Justice and fourteen Associate Justices",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 605,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "Which of the following is a Constitutional Commission?",
+    "choices": [
+      "Commission of Human Rights",
+      "Philippine Commission on Good Government",
+      "Civil Service Commission",
+      "Commission on Natural Resources"
+    ],
+    "correct": "Commission of Human Rights",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 607,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "Which of the following is not removable from office by impeachment?",
+    "choices": [
+      "Member of the Supreme Court",
+      "Member of the Constitutional Commissions",
+      "The Ombudsman",
+      "Senators"
+    ],
+    "correct": "Member of the Supreme Court",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 609,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "The national language of the Philippines is",
+    "choices": [
+      "Pilipino",
+      "English and Filipino",
+      "Tagalog",
+      "Filipino"
+    ],
+    "correct": "Pilipino",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 611,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "Who may propose any amendment to, or revision of the Constitution?",
+    "choices": [
+      "Congress or a Constitutional Convention",
+      "Congress and a Constitutional Convention",
+      "Judiciary and Congress",
+      "Judiciary and Constitutional Convention"
+    ],
+    "correct": "Congress or a Constitutional Convention",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 613,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "What tax is paid by individuals who derive compensation income?",
+    "choices": [
+      "Value added tax",
+      "Excise tax",
+      "Income tax",
+      "Real estate tax"
+    ],
+    "correct": "Value added tax",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 615,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "Which of the following statements is true about taxes?",
+    "choices": [
+      "It is a voluntary payment",
+      "It is payable both in cash and in kind",
+      "It is an enforced contribution",
+      "It is based on one’s desire to pay."
+    ],
+    "correct": "It is a voluntary payment",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 617,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "What tax is imposed on one’s right to transmit property at death, and is measured by the value of the property?",
+    "choices": [
+      "Excise tax",
+      "Withholding tax",
+      "Donor’s tax",
+      "Estate tax"
+    ],
+    "correct": "Excise tax",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 619,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "Which of the following is classified as being a “Head of the Family” for income tax purposes?",
+    "choices": [
+      "a married individual with dependents",
+      "an unmarried individual with dependents",
+      "a married individual without dependents",
+      "an unmarried individual without dependents"
+    ],
+    "correct": "a married individual with dependents",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 621,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "What Act implements the mandate for the “State to make essential goods, health and other social services available to all the people at affordable cost?”",
+    "choices": [
+      "Land Reform Program",
+      "Generics Act",
+      "Resettlement Act",
+      "Freedom Act"
+    ],
+    "correct": "Land Reform Program",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 623,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "Which of the following is true about elective local officials?",
+    "choices": [
+      "The term of office is three years",
+      "Barangay officials’ term of office is indefinite",
+      "An official may be reelected indefinitely",
+      "An official may not serve for less than three terms"
+    ],
+    "correct": "The term of office is three years",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 625,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "What may be classified as alienable lands of the public domain?",
+    "choices": [
+      "forest",
+      "mineral lands",
+      "national park",
+      "agricultural lands"
+    ],
+    "correct": "forest",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 627,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "What is the maximum equity for aliens in a corporation or association in the exploration development and utilization of natural resources?",
+    "choices": [
+      "60%",
+      "40%",
+      "50%",
+      "30%"
+    ],
+    "correct": "60%",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 629,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "What is recognized by the State as the foundation of the nation?",
+    "choices": [
+      "barangay",
+      "community",
+      "family",
+      "municipality\nInductive Reasoning"
+    ],
+    "correct": "barangay",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 631,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "3 6 9 12 15",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 633,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "10 17 26 37",
+    "choices": [
+      "",
+      "",
+      "",
+      "Discover the principle involved in each of the following series. Choose the\nletterthatcorresponds to the best answer."
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 635,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "37 50 65 82",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 637,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "3 9 5 25 8 64 12 144",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 639,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "AB EF IJ MN",
+    "choices": [
+      "OP",
+      "PQ",
+      "QR",
+      "RS"
+    ],
+    "correct": "OP",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 641,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "ZY WV TS QP",
+    "choices": [
+      "NM",
+      "ML",
+      "LK",
+      "KJ"
+    ],
+    "correct": "NM",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 643,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "DC HG LK PO",
+    "choices": [
+      "OP",
+      "RQ",
+      "SR",
+      "TS"
+    ],
+    "correct": "OP",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 645,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "1 2 5 6 11 12 19 20",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 647,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "4 9 5 11 6 13 7 15",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 649,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "6 12 36 72 216",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 651,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "A C C F F F",
+    "choices": [
+      "J",
+      "G",
+      "K",
+      "V"
+    ],
+    "correct": "J",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 653,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "1 2 6 12 36",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 655,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "H H L L P P T T",
+    "choices": [
+      "V",
+      "X",
+      "Y",
+      "Z"
+    ],
+    "correct": "V",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 657,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "6 12 7 11 8 10",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 659,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "A B C D E F",
+    "choices": [
+      "J",
+      "I",
+      "H",
+      "G"
+    ],
+    "correct": "J",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 661,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "N O P Q R S",
+    "choices": [
+      "W",
+      "V",
+      "U",
+      "T"
+    ],
+    "correct": "W",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 663,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "3 8 48 55 440",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 665,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "29 58 29 145 29",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 667,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "MZ KX IV GT",
+    "choices": [
+      "ER",
+      "FS",
+      "DQ",
+      "CP"
+    ],
+    "correct": "ER",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 669,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "LO KP JQ IR HS",
+    "choices": [
+      "GT",
+      "FU",
+      "EV",
+      "DW"
+    ],
+    "correct": "GT",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 671,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "AZ BY CX DW EV",
+    "choices": [
+      "GT",
+      "FU",
+      "HS",
+      "IR"
+    ],
+    "correct": "GT",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 673,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "396 384 370 354 336",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 675,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "15 17 18 21 22",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 677,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "314 321 322 330 332",
+    "choices": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correct": "",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 679,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "F21 H19 K16 O12 T7",
+    "choices": [
+      "A26",
+      "Z1",
+      "X3",
+      "B25"
+    ],
+    "correct": "A26",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 681,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "I18 K16 M14 O12",
+    "choices": [
+      "P10",
+      "Q11",
+      "Q10",
+      "P11"
+    ],
+    "correct": "P10",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 683,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "BO DQ FS HU JW",
+    "choices": [
+      "KX",
+      "IV",
+      "LY",
+      "MZ"
+    ],
+    "correct": "KX",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 685,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "E4 G6 I8 K10 M12",
+    "choices": [
+      "O14",
+      "Q16",
+      "N14",
+      "L16"
+    ],
+    "correct": "O14",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 687,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "DQ4 GT7 CP3 HU8 BO2",
+    "choices": [
+      "IV9",
+      "KX11",
+      "JW10",
+      "MZ13"
+    ],
+    "correct": "IV9",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 689,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "AN1 CP3 ER5 GT7 IV9 KX11",
+    "choices": [
+      "LY12",
+      "MZ13",
+      "JW10",
+      "HU8"
+    ],
+    "correct": "LY12",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 691,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "A26 C24 EF21",
+    "choices": [
+      "P12",
+      "H14",
+      "J17",
+      "L19"
+    ],
+    "correct": "P12",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 693,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "J10 L12 N14",
+    "choices": [
+      "O15",
+      "P16",
+      "G14",
+      "U34"
+    ],
+    "correct": "O15",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 695,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "J1017 L1215 N1413",
+    "choices": [
+      "R125",
+      "P1611",
+      "T416",
+      "Q678"
+    ],
+    "correct": "R125",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 697,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "1516 1819 2122",
+    "choices": [
+      "1716",
+      "1115",
+      "2324",
+      "2425"
+    ],
+    "correct": "1716",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 699,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "1121 2242 3483",
+    "choices": [
+      "4964",
+      "6766",
+      "4844",
+      "4994"
+    ],
+    "correct": "4964",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 701,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "aa33bb cc77dd ee1111ff",
+    "choices": [
+      "gg1516hh",
+      "gg1515hh",
+      "gg1717hh",
+      "gg1816hh"
+    ],
+    "correct": "gg1516hh",
+    "explanation": "Philippine Constitution review item from 2026 Reviewer."
+  },
+  {
+    "id": 703,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "According to the 1987 Philippine Constitution, sovereignty resides in the _____ and all government authority emanates from them.",
+    "choices": [
+      "people",
+      "President",
+      "Congress",
+      "Armed Forces"
+    ],
+    "correct": "people",
+    "explanation": "Article II, Section 1 of the 1987 Constitution explicitly states that sovereignty resides in the people."
+  },
+  {
+    "id": 705,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "What is the term of office of the President of the Philippines under the 1987 Constitution?",
+    "choices": [
+      "6 years without reelection",
+      "4 years with one reelection",
+      "6 years with one reelection",
+      "5 years without reelection"
+    ],
+    "correct": "6 years without reelection",
+    "explanation": "Article VII, Section 4: The President shall be elected by direct vote for a term of six years and shall not be eligible for any reelection."
+  },
+  {
+    "id": 707,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "How many Senators compose the Senate of the Philippines according to the 1987 Constitution?",
+    "choices": [
+      "24 Senators",
+      "12 Senators",
+      "30 Senators",
+      "250 Senators"
+    ],
+    "correct": "24 Senators",
+    "explanation": "Article VI, Section 2: The Senate shall be composed of twenty-four Senators elected at large."
+  },
+  {
+    "id": 709,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "The Supreme Court of the Philippines is composed of a Chief Justice and how many Associate Justices?",
+    "choices": [
+      "14 Associate Justices",
+      "12 Associate Justices",
+      "15 Associate Justices",
+      "10 Associate Justices"
+    ],
+    "correct": "14 Associate Justices",
+    "explanation": "Article VIII, Section 4: The Supreme Court is composed of a Chief Justice and fourteen Associate Justices (total of 15 members)."
+  },
+  {
+    "id": 711,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "Which chamber of Congress has the exclusive power to initiate all cases of impeachment?",
+    "choices": [
+      "House of Representatives",
+      "Senate",
+      "Supreme Court",
+      "Sandiganbayan"
+    ],
+    "correct": "House of Representatives",
+    "explanation": "Article XI, Section 3: The House of Representatives shall have the exclusive power to initiate all cases of impeachment."
+  },
+  {
+    "id": 713,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "Which chamber of Congress has the sole power to try and decide all cases of impeachment?",
+    "choices": [
+      "Senate",
+      "House of Representatives",
+      "Supreme Court",
+      "Commission on Appointments"
+    ],
+    "correct": "Senate",
+    "explanation": "Article XI, Section 3(6): The Senate shall have the sole power to try and decide all cases of impeachment."
+  },
+  {
+    "id": 715,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Philippine Constitution",
+    "question": "What is the mandatory retirement age for members of the Supreme Court and judges of lower courts?",
+    "choices": [
+      "70 years old",
+      "65 years old",
+      "60 years old",
+      "75 years old"
+    ],
+    "correct": "70 years old",
+    "explanation": "Article VIII, Section 11 specifies the mandatory retirement age for Supreme Court justices and lower court judges is 70 years."
+  },
+  {
+    "id": 717,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Republic Act No. 6713",
+    "question": "Under RA 6713, public officials and employees must respond to letters and requests from the public within how many working days?",
+    "choices": [
+      "15 working days",
+      "5 working days",
+      "10 working days",
+      "30 working days"
+    ],
+    "correct": "15 working days",
+    "explanation": "Section 5(a) of RA 6713 requires public officials and employees to respond within fifteen (15) working days from receipt."
+  },
+  {
+    "id": 719,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Republic Act No. 6713",
+    "question": "Under RA 6713, public officials and employees must file their annual SALN on or before:",
+    "choices": [
+      "April 30 of every year",
+      "March 31 of every year",
+      "May 15 of every year",
+      "December 31 of every year"
+    ],
+    "correct": "April 30 of every year",
+    "explanation": "Section 8 of RA 6713 mandates filing the Statement of Assets, Liabilities, and Net Worth on or before April 30 of every year."
+  },
+  {
+    "id": 721,
+    "level_id": 5,
+    "subject": "General Information",
+    "topic": "Republic Act No. 6713",
+    "question": "Under RA 6713, a public official must submit a SALN within how many days after assumption of office?",
+    "choices": [
+      "30 days",
+      "15 days",
+      "60 days",
+      "90 days"
+    ],
+    "correct": "30 days",
+    "explanation": "Section 8(A) of RA 6713 mandates submission of the SALN within thirty (30) days after assumption of office."
+  },
+  {
+    "id": 760,
+    "level_id": 5,
+    "subject": "Analytical Ability",
+    "topic": "Symbolic Logic",
+    "question": "Statement: All public officials must file a SALN. Juan is a public official. Which conclusion must follow logically?",
+    "choices": [
+      "Juan must file a SALN.",
+      "Juan is exempt from filing a SALN.",
+      "Only Juan must file a SALN.",
+      "Juan may delay filing his SALN."
+    ],
+    "correct": "Juan must file a SALN.",
+    "explanation": "By deductive syllogism (Modus Ponens), if all public officials must file a SALN, and Juan is a public official, Juan must file a SALN."
+  }
+]
