@@ -4,6 +4,22 @@ import { reviewerApi } from '../services/api'
 import LoadingSpinner from '../components/LoadingSpinner'
 import { Clock, BookOpen, ChevronRight, ChevronLeft, Sparkles } from '../components/ui/Icons'
 
+// Subject icon/color mapping
+const SUBJECT_META = {
+  'Verbal': { emoji: '📖', color: '#7C3AED', bg: '#F5F3FF', border: '#DDD6FE', light: '#EDE9FE' },
+  'Numerical': { emoji: '🔢', color: '#2563EB', bg: '#EFF6FF', border: '#BFDBFE', light: '#DBEAFE' },
+  'Analytical': { emoji: '🧠', color: '#059669', bg: '#ECFDF5', border: '#A7F3D0', light: '#D1FAE5' },
+  'Clerical': { emoji: '📋', color: '#D97706', bg: '#FFFBEB', border: '#FDE68A', light: '#FEF3C7' },
+  'General': { emoji: '🏛️', color: '#DC2626', bg: '#FFF5F5', border: '#FECACA', light: '#FEE2E2' },
+}
+
+function getSubjectMeta(name) {
+  for (const key of Object.keys(SUBJECT_META)) {
+    if (name?.includes(key)) return SUBJECT_META[key]
+  }
+  return { emoji: '📚', color: '#2563EB', bg: '#EFF6FF', border: '#BFDBFE', light: '#DBEAFE' }
+}
+
 export default function SubjectSelection() {
   const { reviewerId, levelId } = useParams()
   const navigate = useNavigate()
@@ -119,12 +135,18 @@ export default function SubjectSelection() {
           </div>
 
           <div className="subjects-cards-grid">
-            {subjects.map((s) => (
-              <div key={s.id} className="subject-item-card">
-                <div className="subject-card-head">
-                  <div>
+            {subjects.map((s) => {
+              const meta = getSubjectMeta(s.name)
+              return (
+              <div key={s.id} className="subject-item-card" style={{ '--subj-color': meta.color, '--subj-bg': meta.bg, '--subj-border': meta.border, '--subj-light': meta.light }}>
+                {/* Big emoji icon header */}
+                <div className="subject-icon-header">
+                  <div className="subject-emoji-wrap">
+                    <span className="subject-emoji">{meta.emoji}</span>
+                  </div>
+                  <div className="subject-header-text">
                     <h3 className="subject-heading">{s.name}</h3>
-                    <span className="subject-meta-items">High-Yield CSC Questions</span>
+                    <span className="subject-meta-items">CSC High-Yield Topics</span>
                   </div>
                 </div>
 
@@ -182,23 +204,23 @@ export default function SubjectSelection() {
                 <div className="subject-card-bottom">
                   <div className="card-action-buttons">
                     <button
-                      className="btn btn-outline-primary action-mode-btn"
+                      className="btn subj-practice-btn action-mode-btn"
                       onClick={() => handlePracticeSubject(s.id)}
                       title="Practice without timer; see answer and explanation right after each choice"
                     >
-                      <span>Practice (No Timer + Rationale)</span>
+                      <span>📝 Practice (No Timer)</span>
                     </button>
                     <button
-                      className="btn btn-secondary action-mode-btn"
+                      className="btn subj-exam-btn action-mode-btn"
                       onClick={() => handleSelectSubject(s.id)}
                       title="30-minute timed exam with score breakdown at the end"
                     >
-                      <span>Timed Exam (30m)</span>
+                      <span>⏱️ Timed Exam (30m)</span>
                     </button>
                   </div>
                 </div>
               </div>
-            ))}
+            )})}
           </div>
         </>
       )}
@@ -344,45 +366,71 @@ export default function SubjectSelection() {
         }
         .subject-item-card {
           background: #ffffff;
-          border: 1px solid var(--color-border);
-          border-radius: var(--radius-lg);
-          padding: 28px;
-          box-shadow: var(--shadow-sm);
-          transition: all var(--transition);
+          border: 1px solid var(--subj-border, var(--color-border));
+          border-radius: 20px;
+          padding: 26px;
+          box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+          transition: all 0.22s ease;
           display: flex;
           flex-direction: column;
         }
         .subject-item-card:hover {
-          transform: translateY(-3px);
-          box-shadow: var(--shadow-md);
-          border-color: var(--color-secondary);
+          transform: translateY(-4px);
+          box-shadow: 0 12px 28px rgba(37, 99, 235, 0.1);
+          border-color: var(--subj-color, var(--color-secondary));
         }
-        .subject-card-head {
+        .subject-icon-header {
           display: flex;
           align-items: center;
           gap: 14px;
           margin-bottom: 14px;
         }
-        .subject-avatar {
-          width: 44px;
-          height: 44px;
-          border-radius: var(--radius-md);
-          background: #EFF6FF;
-          color: var(--color-secondary);
+        .subject-emoji-wrap {
+          width: 52px;
+          height: 52px;
+          border-radius: 14px;
+          background: var(--subj-bg, #EFF6FF);
+          border: 1.5px solid var(--subj-border, #BFDBFE);
           display: flex;
           align-items: center;
           justify-content: center;
           flex-shrink: 0;
         }
+        .subject-emoji {
+          font-size: 1.6rem;
+          line-height: 1;
+        }
+        .subject-header-text {
+          min-width: 0;
+        }
         .subject-heading {
-          font-size: 1.25rem;
-          font-weight: 700;
+          font-size: 1.2rem;
+          font-weight: 800;
           color: var(--color-primary);
+          margin: 0 0 2px;
         }
         .subject-meta-items {
           font-size: 0.75rem;
-          color: var(--color-secondary);
-          font-weight: 600;
+          color: var(--subj-color, var(--color-secondary));
+          font-weight: 700;
+        }
+        .subj-practice-btn {
+          background: var(--subj-bg, #EFF6FF);
+          border: 1.5px solid var(--subj-border, #BFDBFE);
+          color: var(--subj-color, var(--color-secondary));
+          border-radius: 10px;
+        }
+        .subj-practice-btn:hover {
+          background: var(--subj-light, #DBEAFE);
+        }
+        .subj-exam-btn {
+          background: var(--color-primary);
+          border: 1.5px solid var(--color-primary);
+          color: #ffffff;
+          border-radius: 10px;
+        }
+        .subj-exam-btn:hover {
+          opacity: 0.92;
         }
         .subject-summary {
           font-size: 0.875rem;

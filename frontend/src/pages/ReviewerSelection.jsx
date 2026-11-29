@@ -97,14 +97,28 @@ export default function ReviewerSelection() {
 
         {!loading && !error && (
           <div className="reviewers-cards-grid">
-            {reviewers.map((rev, idx) => (
+            {reviewers.map((rev, idx) => {
+              const covers = [
+                { gradient: 'linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%)', emoji: '📘', tag: 'Master Edition' },
+                { gradient: 'linear-gradient(135deg, #0F766E 0%, #14B8A6 100%)', emoji: '📗', tag: 'Comprehensive' },
+                { gradient: 'linear-gradient(135deg, #7C2D12 0%, #EA580C 100%)', emoji: '📙', tag: 'Expanded 2026–2027' },
+              ]
+              const cover = covers[idx % covers.length]
+              return (
               <div key={rev.id} className="reviewer-edition-card">
+                <div className="card-cover-banner" style={{ background: cover.gradient }}>
+                  <span className="cover-emoji">{cover.emoji}</span>
+                  <div className="cover-badges">
+                    <span className="cover-year-pill">{rev.year} Reviewer</span>
+                    <span className="cover-tag-pill">{cover.tag}</span>
+                  </div>
+                </div>
+                <div className="card-body-inner">
                 <div className="card-header-row">
                   <div className="card-icon-wrapper">
                     {getCardIcon(idx)}
                   </div>
                   <div className="badges-group">
-                    <span className="edition-year-pill">{rev.year} Reviewer</span>
                     <span className="edition-status-dot">● Active Edition</span>
                   </div>
                 </div>
@@ -139,8 +153,9 @@ export default function ReviewerSelection() {
                 >
                   <span>Select Reviewer →</span>
                 </button>
+                </div>
               </div>
-            ))}
+            )})}
           </div>
         )}
       </div>
@@ -218,11 +233,52 @@ export default function ReviewerSelection() {
           background: #ffffff;
           border: 1px solid #E2E8F0;
           border-radius: 20px;
-          padding: 30px;
-          box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+          overflow: hidden;
+          box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
           transition: all 0.25s ease;
           display: flex;
           flex-direction: column;
+        }
+
+        .card-cover-banner {
+          padding: 20px 24px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          color: #ffffff;
+        }
+        .cover-emoji {
+          font-size: 2.1rem;
+          line-height: 1;
+          filter: drop-shadow(0 2px 6px rgba(0,0,0,0.2));
+        }
+        .cover-badges {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-end;
+          gap: 4px;
+        }
+        .cover-year-pill {
+          background: rgba(255,255,255,0.22);
+          backdrop-filter: blur(6px);
+          color: #ffffff;
+          font-size: 0.72rem;
+          font-weight: 800;
+          padding: 3px 10px;
+          border-radius: 9999px;
+          text-transform: uppercase;
+          letter-spacing: 0.04em;
+        }
+        .cover-tag-pill {
+          font-size: 0.72rem;
+          color: rgba(255,255,255,0.88);
+          font-weight: 600;
+        }
+        .card-body-inner {
+          padding: 24px 28px 28px;
+          display: flex;
+          flex-direction: column;
+          flex: 1;
         }
 
         .reviewer-edition-card:hover {

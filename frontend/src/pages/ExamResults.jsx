@@ -1,9 +1,59 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useParams, useNavigate, Link } from 'react-router-dom'
 import { examApi } from '../services/api'
 import LoadingSpinner from '../components/LoadingSpinner'
 import ScoreCircle from '../components/ScoreCircle'
 import { Award, RotateCcw, BookOpen, History, CheckCircle2, XCircle, AlertCircle, Sparkles } from '../components/ui/Icons'
+
+function ConfettiCanvas() {
+  const canvasRef = useRef(null)
+  useEffect(() => {
+    const canvas = canvasRef.current
+    if (!canvas) return
+    const ctx = canvas.getContext('2d')
+    canvas.width = window.innerWidth
+    canvas.height = window.innerHeight
+    const colors = ['#2563EB', '#16A34A', '#F59E0B', '#EC4899', '#8B5CF6', '#06B6D4']
+    const pieces = Array.from({ length: 90 }, () => ({
+      x: Math.random() * canvas.width,
+      y: Math.random() * -canvas.height,
+      w: Math.random() * 10 + 5,
+      h: Math.random() * 6 + 4,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 3,
+      vy: Math.random() * 3.5 + 2,
+      rot: Math.random() * 360,
+      vrot: (Math.random() - 0.5) * 8,
+    }))
+    let animId
+    let frame = 0
+    const draw = () => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height)
+      frame++
+      pieces.forEach((p) => {
+        p.x += p.vx
+        p.y += p.vy
+        p.rot += p.vrot
+        ctx.save()
+        ctx.translate(p.x, p.y)
+        ctx.rotate((p.rot * Math.PI) / 180)
+        ctx.fillStyle = p.color
+        ctx.globalAlpha = Math.max(0, 1 - frame / 220)
+        ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h)
+        ctx.restore()
+      })
+      if (frame < 220) animId = requestAnimationFrame(draw)
+    }
+    animId = requestAnimationFrame(draw)
+    return () => cancelAnimationFrame(animId)
+  }, [])
+  return (
+    <canvas
+      ref={canvasRef}
+      style={{ position: 'fixed', inset: 0, pointerEvents: 'none', zIndex: 9999 }}
+    />
+  )
+}
 
 export default function ExamResults() {
   const { attemptId } = useParams()
@@ -74,6 +124,7 @@ export default function ExamResults() {
 
   return (
     <div className="results-page container">
+      {isPassed && <ConfettiCanvas />}
       <div className="results-card">
         {/* Top Badges */}
         <div className="results-top-bar">

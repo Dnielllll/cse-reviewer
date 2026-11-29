@@ -1,3 +1,4 @@
+import { useState, useEffect, useRef } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import AnimatedOwlMascot from '../components/AnimatedOwlMascot'
 import ExamCountdownWidget from '../components/ExamCountdownWidget'
@@ -20,6 +21,61 @@ const PlusDecor = ({ size = 16, color = '#93C5FD', style = {} }) => (
     <path d="M12 4V20M4 12H20" stroke={color} strokeWidth="3" strokeLinecap="round" opacity="0.4"/>
   </svg>
 )
+
+// Animated counter hook
+function useCountUp(target, duration = 1800, start = false) {
+  const [count, setCount] = useState(0)
+  useEffect(() => {
+    if (!start) return
+    let startTime = null
+    const step = (timestamp) => {
+      if (!startTime) startTime = timestamp
+      const progress = Math.min((timestamp - startTime) / duration, 1)
+      const eased = 1 - Math.pow(1 - progress, 3)
+      setCount(Math.floor(eased * target))
+      if (progress < 1) requestAnimationFrame(step)
+    }
+    requestAnimationFrame(step)
+  }, [target, duration, start])
+  return count
+}
+
+function StatsCounter() {
+  const ref = useRef(null)
+  const [visible, setVisible] = useState(false)
+  useEffect(() => {
+    const obs = new IntersectionObserver(([e]) => { if (e.isIntersecting) setVisible(true) }, { threshold: 0.3 })
+    if (ref.current) obs.observe(ref.current)
+    return () => obs.disconnect()
+  }, [])
+  const q = useCountUp(912, 1600, visible)
+  const r = useCountUp(3, 900, visible)
+  const s = useCountUp(10, 1200, visible)
+  const p = useCountUp(100, 1400, visible)
+  return (
+    <div ref={ref} className="hero-stats-bar">
+      <div className="hero-stat-item">
+        <span className="hero-stat-num">{q.toLocaleString()}</span>
+        <span className="hero-stat-label">Verified Questions</span>
+      </div>
+      <div className="hero-stat-divider" />
+      <div className="hero-stat-item">
+        <span className="hero-stat-num">{r}</span>
+        <span className="hero-stat-label">Reviewer Editions</span>
+      </div>
+      <div className="hero-stat-divider" />
+      <div className="hero-stat-item">
+        <span className="hero-stat-num">{s}</span>
+        <span className="hero-stat-label">Subject Areas</span>
+      </div>
+      <div className="hero-stat-divider" />
+      <div className="hero-stat-item">
+        <span className="hero-stat-num">{p}%</span>
+        <span className="hero-stat-label">Free Forever</span>
+      </div>
+    </div>
+  )
+}
 
 export default function LandingPage() {
   const navigate = useNavigate()
@@ -85,6 +141,9 @@ export default function LandingPage() {
               <AnimatedOwlMascot className="hero-animated-mascot" />
             </div>
           </div>
+
+          {/* Animated Stats Counter Bar */}
+          <StatsCounter />
 
           {/* Bottom Card Container: "Choose How You Want to Study" */}
           <div className="study-card-container">
@@ -723,6 +782,48 @@ export default function LandingPage() {
           .hide-desktop { display: none !important; }
         }
 
+        /* ===== HERO STATS BAR ===== */
+        .hero-stats-bar {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 0;
+          background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 50%, #3B82F6 100%);
+          border-radius: 20px;
+          padding: 24px 32px;
+          margin-bottom: 24px;
+          box-shadow: 0 8px 32px rgba(37, 99, 235, 0.3);
+        }
+        .hero-stat-item {
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 4px;
+        }
+        .hero-stat-num {
+          font-size: 2rem;
+          font-weight: 900;
+          color: #ffffff;
+          line-height: 1;
+          letter-spacing: -0.03em;
+        }
+        .hero-stat-label {
+          font-size: 0.75rem;
+          font-weight: 600;
+          color: rgba(255,255,255,0.75);
+          text-transform: uppercase;
+          letter-spacing: 0.05em;
+          text-align: center;
+        }
+        .hero-stat-divider {
+          width: 1px;
+          height: 40px;
+          background: rgba(255,255,255,0.2);
+          margin: 0 16px;
+          flex-shrink: 0;
+        }
+
         @media (max-width: 1200px) {
           .hero-owl-panel {
             flex: 0 0 420px;
@@ -746,6 +847,15 @@ export default function LandingPage() {
 
         @media (max-width: 768px) {
           .hide-mobile { display: none !important; }
+
+          .hero-stats-bar {
+            padding: 16px 12px;
+            gap: 0;
+            border-radius: 14px;
+          }
+          .hero-stat-num { font-size: 1.35rem; }
+          .hero-stat-label { font-size: 0.65rem; }
+          .hero-stat-divider { margin: 0 8px; height: 32px; }
 
           .hero-section {
             padding: 24px 0 20px;
