@@ -667,8 +667,18 @@ export default function ExamInterface() {
         .dialog-action-buttons {
           display: flex;
           justify-content: flex-end;
+          flex-wrap: wrap;
           gap: 12px;
           margin-top: 8px;
+        }
+        @media (max-width: 680px) {
+          .dialog-action-buttons {
+            flex-direction: column-reverse;
+          }
+          .dialog-action-buttons .btn {
+            width: 100%;
+            justify-content: center;
+          }
         }
         @media (max-width: 860px) {
           .runner-layout { grid-template-columns: 1fr; }
