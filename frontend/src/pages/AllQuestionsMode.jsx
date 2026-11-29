@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react'
 import { useSearchParams, useNavigate, Link } from 'react-router-dom'
 import { cseStore } from '../services/store'
 import { recordStudyActivity } from '../services/streak'
+import { getMistakeIds, recordMistake, resolveMistake } from '../services/mistakes'
+import CheatSheetModal from '../components/CheatSheetModal'
 import QuestionPrompt from '../components/QuestionPrompt'
 import { 
   CheckCircle2, XCircle, Lightbulb, ChevronRight, ChevronLeft, 
@@ -40,6 +42,9 @@ export default function AllQuestionsMode() {
   const [filterBookmarkedOnly, setFilterBookmarkedOnly] = useState(() => searchParams.get('bookmarks') === 'true')
   const [showAllNavigator, setShowAllNavigator] = useState(false)
   const [searchQuery, setSearchQuery] = useState('')
+  const [mistakeIds, setMistakeIds] = useState(() => getMistakeIds())
+  const [filterMistakesOnly, setFilterMistakesOnly] = useState(false)
+  const [cheatSheetOpen, setCheatSheetOpen] = useState(false)
 
   useEffect(() => {
     if (searchParams.get('bookmarks') === 'true') {
@@ -56,6 +61,7 @@ export default function AllQuestionsMode() {
 
   const totalQuestions = questions.filter((q) => {
     if (filterBookmarkedOnly && !bookmarkedIds.includes(q.id)) return false
+    if (filterMistakesOnly && !mistakeIds.includes(q.id)) return false
     if (searchQuery.trim()) {
       const kw = searchQuery.trim().toLowerCase()
       const inQ = q.question_text?.toLowerCase().includes(kw)
@@ -115,6 +121,9 @@ export default function AllQuestionsMode() {
     const correctChoice = question.choices.find((c) => c.is_correct === 1)
     if (correctChoice && choiceId === correctChoice.id) {
       setScore((s) => s + 1)
+      setMistakeIds(resolveMistake(question.id))
+    } else if (question?.id) {
+      setMistakeIds(recordMistake(question.id))
     }
   }
 
@@ -318,12 +327,35 @@ export default function AllQuestionsMode() {
             className={`aqm-tool-btn ${filterBookmarkedOnly ? 'active' : ''}`}
             onClick={() => {
               setFilterBookmarkedOnly(!filterBookmarkedOnly)
+              setFilterMistakesOnly(false)
               setCurrent(0)
             }}
             title="Filter Bookmarked Questions Only"
           >
             <Bookmark width="14" height="14" fill={filterBookmarkedOnly ? "currentColor" : "none"} />
             <span>Bookmarks ({bookmarkedIds.length})</span>
+          </button>
+
+          <button 
+            type="button" 
+            className={`aqm-tool-btn ${filterMistakesOnly ? 'active' : ''}`}
+            onClick={() => {
+              setFilterMistakesOnly(!filterMistakesOnly)
+              setFilterBookmarkedOnly(false)
+              setCurrent(0)
+            }}
+            title="Review Questions You Answered Wrongly"
+          >
+            <span>🔁 Mistakes ({mistakeIds.length})</span>
+          </button>
+
+          <button 
+            type="button" 
+            className="aqm-tool-btn"
+            onClick={() => setCheatSheetOpen(true)}
+            title="Open CSE Quick-Reference Cheat Sheet"
+          >
+            <span>📚 Cheat Sheet</span>
           </button>
 
           <div className="aqm-mode-badge">
@@ -576,6 +608,7 @@ export default function AllQuestionsMode() {
         </div>
       </div>
 
+      <CheatSheetModal open={cheatSheetOpen} onClose={() => setCheatSheetOpen(false)} />
       <style>{allStyles}</style>
     </div>
   )

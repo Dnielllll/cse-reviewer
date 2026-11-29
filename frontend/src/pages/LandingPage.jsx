@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import AnimatedOwlMascot from '../components/AnimatedOwlMascot'
 import ExamCountdownWidget from '../components/ExamCountdownWidget'
+import CheatSheetModal from '../components/CheatSheetModal'
 
 // Floating decoration SVGs matching the reference design
 const SparkleDecor = ({ size = 20, color = '#93C5FD', style = {} }) => (
@@ -79,6 +80,7 @@ function StatsCounter() {
 
 export default function LandingPage() {
   const navigate = useNavigate()
+  const [cheatSheetOpen, setCheatSheetOpen] = useState(false)
 
   return (
     <div className="landing-page">
@@ -133,6 +135,13 @@ export default function LandingPage() {
                 <Link to="/practice" className="btn hero-btn-outline btn-lg">
                   <span>Practice Mode</span>
                 </Link>
+                <button
+                  type="button"
+                  className="btn hero-btn-outline btn-lg"
+                  onClick={() => setCheatSheetOpen(true)}
+                >
+                  <span>📚 Cheat Sheet</span>
+                </button>
               </div>
             </div>
 
@@ -358,6 +367,7 @@ export default function LandingPage() {
         </div>
       </section>
 
+      <CheatSheetModal open={cheatSheetOpen} onClose={() => setCheatSheetOpen(false)} />
       <style>{`
         /* ===== PAGE BACKGROUND ===== */
         .landing-page {
