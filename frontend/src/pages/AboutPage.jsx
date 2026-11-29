@@ -300,6 +300,35 @@ export default function AboutPage() {
             </div>
           ))}
         </div>
+
+        {/* Contact / Support Card */}
+        <div
+          style={{
+            marginTop: '36px',
+            background: '#EFF6FF',
+            border: '1px solid #BFDBFE',
+            borderRadius: '18px',
+            padding: '28px 24px',
+            textAlign: 'center',
+            maxWidth: '720px',
+            marginLeft: 'auto',
+            marginRight: 'auto',
+          }}
+        >
+          <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#0B1F4D', margin: '0 0 8px' }}>
+            Still have a question?
+          </h3>
+          <p style={{ fontSize: '0.92rem', color: '#475569', margin: '0 0 16px', lineHeight: 1.55 }}>
+            Email me for support, feedback, or privacy requests.
+          </p>
+          <a
+            href="mailto:danieljimenezjr30@gmail.com"
+            className="btn btn-primary"
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', textDecoration: 'none' }}
+          >
+            <span>✉️ danieljimenezjr30@gmail.com</span>
+          </a>
+        </div>
       </section>
 
       <style>{`
