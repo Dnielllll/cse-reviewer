@@ -265,7 +265,7 @@ export default function SubjectSelection() {
         }
         .exam-mode-banners-grid {
           display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
           gap: 24px;
           margin-bottom: 40px;
         }
@@ -361,7 +361,7 @@ export default function SubjectSelection() {
         }
         .subjects-cards-grid {
           display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
           gap: 24px;
         }
         .subject-item-card {
