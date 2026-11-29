@@ -616,7 +616,8 @@ const allStyles = `
   .aqm-header-tools {
     display: flex;
     align-items: center;
-    gap: 10px;
+    flex-wrap: wrap;
+    gap: 8px;
   }
   .aqm-back-link {
     display: inline-flex;

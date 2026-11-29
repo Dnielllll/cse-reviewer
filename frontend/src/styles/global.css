@@ -523,3 +523,9 @@ button:focus:not(:focus-visible) {
 .subject-item-card {
   animation: fadeSlideUp 0.25s ease-out;
 }
+
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
