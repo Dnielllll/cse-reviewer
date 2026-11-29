@@ -8,6 +8,7 @@ export default function ExamCountdownWidget() {
     minutes: 0,
     seconds: 0
   })
+  const [isExamDay, setIsExamDay] = useState(false)
 
   useEffect(() => {
     // Official target: Civil Service Examination Pen and Paper Test
@@ -18,12 +19,15 @@ export default function ExamCountdownWidget() {
       const difference = targetDate - now
 
       if (difference > 0) {
+        setIsExamDay(false)
         setTimeLeft({
           days: Math.floor(difference / (1000 * 60 * 60 * 24)),
           hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
           minutes: Math.floor((difference / 1000 / 60) % 60),
           seconds: Math.floor((difference / 1000) % 60)
         })
+      } else {
+        setIsExamDay(true)
       }
     }
 
@@ -44,27 +48,44 @@ export default function ExamCountdownWidget() {
         </div>
       </div>
 
-      <div className="countdown-timer-grid">
-        <div className="time-block days-block">
-          <span className="time-digit">{timeLeft.days}</span>
-          <span className="time-label">Days</span>
+      {isExamDay ? (
+        <div
+          style={{
+            background: 'rgba(255, 255, 255, 0.16)',
+            border: '1px solid rgba(255, 255, 255, 0.3)',
+            borderRadius: '14px',
+            padding: '12px 20px',
+            fontWeight: 800,
+            fontSize: '1.05rem',
+            letterSpacing: '-0.01em',
+            textAlign: 'center',
+          }}
+        >
+          🎓 It&apos;s Exam Day! Good Luck, Future Civil Servant! ✨
         </div>
-        <span className="time-colon">:</span>
-        <div className="time-block hours-block">
-          <span className="time-digit">{String(timeLeft.hours).padStart(2, '0')}</span>
-          <span className="time-label">Hours</span>
+      ) : (
+        <div className="countdown-timer-grid">
+          <div className="time-block days-block">
+            <span className="time-digit">{timeLeft.days}</span>
+            <span className="time-label">Days</span>
+          </div>
+          <span className="time-colon">:</span>
+          <div className="time-block hours-block">
+            <span className="time-digit">{String(timeLeft.hours).padStart(2, '0')}</span>
+            <span className="time-label">Hours</span>
+          </div>
+          <span className="time-colon">:</span>
+          <div className="time-block mins-block">
+            <span className="time-digit">{String(timeLeft.minutes).padStart(2, '0')}</span>
+            <span className="time-label">Mins</span>
+          </div>
+          <span className="time-colon">:</span>
+          <div className="time-block secs-block">
+            <span className="time-digit secs-digit">{String(timeLeft.seconds).padStart(2, '0')}</span>
+            <span className="time-label">Secs</span>
+          </div>
         </div>
-        <span className="time-colon">:</span>
-        <div className="time-block mins-block">
-          <span className="time-digit">{String(timeLeft.minutes).padStart(2, '0')}</span>
-          <span className="time-label">Mins</span>
-        </div>
-        <span className="time-colon">:</span>
-        <div className="time-block secs-block">
-          <span className="time-digit secs-digit">{String(timeLeft.seconds).padStart(2, '0')}</span>
-          <span className="time-label">Secs</span>
-        </div>
-      </div>
+      )}
 
       <style>{`
         .exam-countdown-card {
