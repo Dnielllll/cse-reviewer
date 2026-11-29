@@ -108,7 +108,7 @@ export default function Navbar() {
       </header>
 
       {/* Mobile Fixed Bottom Navigation Bar */}
-      <nav className="mobile-bottom-bar hide-desktop" aria-label="Mobile Navigation">
+      <nav className="mobile-bottom-bar hide-desktop" aria-label="Mobile Navigation" style={{ outline: 'none' }}>
         <Link to="/" className={`bottom-nav-item ${isHome ? 'active' : ''}`}>
           <div className="bottom-nav-icon">
             <HomeNavIcon active={isHome} />
@@ -324,10 +324,12 @@ export default function Navbar() {
             right: 0;
             height: 60px;
             background: #ffffff;
-            border-top: 1px solid #E2E8F0;
+            border-top: 1.5px solid #E2E8F0;
             box-shadow: 0 -4px 18px rgba(11, 31, 77, 0.07);
             z-index: 1000;
             padding-bottom: max(2px, env(safe-area-inset-bottom, 0px));
+            outline: none;
+            -webkit-tap-highlight-color: transparent;
           }
 
           .bottom-nav-item {
@@ -342,6 +344,8 @@ export default function Navbar() {
             padding: 6px 0;
             transition: all 0.15s ease;
             position: relative;
+            outline: none;
+            -webkit-tap-highlight-color: transparent;
           }
 
           .bottom-nav-icon {
