@@ -1,4 +1,5 @@
 import { Link, useLocation } from 'react-router-dom'
+import { getStreak } from '../services/streak'
 
 const NAV_LINKS = [
   { label: 'Home', path: '/' },
@@ -58,6 +59,7 @@ const AboutNavIcon = ({ active }) => (
 
 export default function Navbar() {
   const location = useLocation()
+  const streak = getStreak()
 
   // Active checks for bottom navigation
   const isHome = location.pathname === '/'
@@ -75,7 +77,7 @@ export default function Navbar() {
             </div>
           </Link>
 
-          {/* Desktop Navigation Links */}
+          {/* Desktop Navigation Links + Streak */}
           <div className="nav-items hide-mobile">
             {NAV_LINKS.map((link) => {
               const isActive = location.pathname === link.path
@@ -89,6 +91,16 @@ export default function Navbar() {
                 </Link>
               )
             })}
+            <div className={`nav-streak-pill ${streak.studiedToday ? 'active' : ''}`} title={`Best: ${streak.longestStreak} day(s)`}>
+              <span className="nav-streak-fire">{streak.currentStreak > 0 ? '🔥' : '⚡'}</span>
+              <span>{streak.currentStreak > 0 ? `${streak.currentStreak}d Streak` : '0d Streak'}</span>
+            </div>
+          </div>
+
+          {/* Mobile Top Right Streak */}
+          <div className={`nav-streak-pill mobile-streak-pill hide-desktop ${streak.studiedToday ? 'active' : ''}`} title={`Best: ${streak.longestStreak} day(s)`}>
+            <span className="nav-streak-fire">{streak.currentStreak > 0 ? '🔥' : '⚡'}</span>
+            <span>{streak.currentStreak > 0 ? `${streak.currentStreak}d` : '0d'}</span>
           </div>
         </div>
       </header>
@@ -190,6 +202,34 @@ export default function Navbar() {
           background: #EFF6FF;
           color: var(--color-secondary);
           font-weight: 700;
+        }
+        .nav-streak-pill {
+          display: inline-flex;
+          align-items: center;
+          gap: 5px;
+          background: #FFFBEB;
+          border: 1px solid #FDE68A;
+          color: #92400E;
+          padding: 5px 12px;
+          border-radius: var(--radius-full);
+          font-size: 0.8rem;
+          font-weight: 700;
+          margin-left: 8px;
+          white-space: nowrap;
+        }
+        .nav-streak-pill.active {
+          background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);
+          border-color: #F59E0B;
+          color: #78350F;
+        }
+        .nav-streak-fire {
+          font-size: 0.9rem;
+          line-height: 1;
+        }
+        .mobile-streak-pill {
+          margin-left: 0;
+          padding: 4px 10px;
+          font-size: 0.78rem;
         }
         .nav-actions {
           display: flex;

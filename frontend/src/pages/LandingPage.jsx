@@ -2,7 +2,6 @@ import { useState, useEffect, useRef } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import AnimatedOwlMascot from '../components/AnimatedOwlMascot'
 import ExamCountdownWidget from '../components/ExamCountdownWidget'
-import { getStreak } from '../services/streak'
 
 // Floating decoration SVGs matching the reference design
 const SparkleDecor = ({ size = 20, color = '#93C5FD', style = {} }) => (
@@ -80,7 +79,6 @@ function StatsCounter() {
 
 export default function LandingPage() {
   const navigate = useNavigate()
-  const streak = getStreak()
 
   return (
     <div className="landing-page">
@@ -96,21 +94,8 @@ export default function LandingPage() {
         <PlusDecor size={16} color="#93C5FD" style={{ position: 'absolute', top: '22%', right: '28%' }} />
 
         <div className="container hero-container">
-          {/* Official CSE Countdown Timer Widget + Study Streak */}
-          <div className="hero-top-widgets">
-            <ExamCountdownWidget />
-            <div className={`streak-pill ${streak.studiedToday ? 'active' : ''}`} title={`Longest streak: ${streak.longestStreak} day(s)`}>
-              <span className="streak-fire">{streak.currentStreak > 0 ? '🔥' : '⚡'}</span>
-              <span className="streak-text">
-                {streak.currentStreak > 0
-                  ? `${streak.currentStreak}-Day Study Streak`
-                  : 'Start Your Study Streak Today!'}
-              </span>
-              {streak.longestStreak > 1 && (
-                <span className="streak-best">Best: {streak.longestStreak}d</span>
-              )}
-            </div>
-          </div>
+          {/* Official CSE Countdown Timer Widget */}
+          <ExamCountdownWidget />
 
           <div className="hero-top-row">
             {/* Left: Content */}
