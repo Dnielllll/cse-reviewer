@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useSearchParams, useNavigate, Link } from 'react-router-dom'
 import { cseStore } from '../services/store'
+import { recordStudyActivity } from '../services/streak'
 import QuestionPrompt from '../components/QuestionPrompt'
 import { 
   CheckCircle2, XCircle, Lightbulb, ChevronRight, ChevronLeft, 
@@ -98,6 +99,7 @@ export default function AllQuestionsMode() {
 
   function handleSelectChoice(choiceId) {
     if (revealed[current]) return
+    recordStudyActivity()
     setAnswers((prev) => ({ ...prev, [current]: choiceId }))
     setRevealed((prev) => ({ ...prev, [current]: true }))
 

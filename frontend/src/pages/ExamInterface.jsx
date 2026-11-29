@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { examApi } from '../services/api'
+import { recordStudyActivity } from '../services/streak'
 import LoadingSpinner from '../components/LoadingSpinner'
 import Modal from '../components/Modal'
 import QuestionPrompt from '../components/QuestionPrompt'
@@ -25,6 +26,7 @@ export default function ExamInterface() {
   const handleSubmitExam = useCallback(async (isAuto = false) => {
     if (submitting) return
     setSubmitting(true)
+    recordStudyActivity()
     clearInterval(timerRef.current)
 
     try {
