@@ -38,6 +38,7 @@ export default function AllQuestionsMode() {
   })
   const [copyFeedback, setCopyFeedback] = useState(false)
   const [filterBookmarkedOnly, setFilterBookmarkedOnly] = useState(() => searchParams.get('bookmarks') === 'true')
+  const [showAllNavigator, setShowAllNavigator] = useState(false)
 
   useEffect(() => {
     if (searchParams.get('bookmarks') === 'true') {
@@ -501,7 +502,7 @@ export default function AllQuestionsMode() {
       <div className="aqm-palette-card">
         <div className="aqm-palette-title">Question Navigator</div>
         <div className="aqm-palette">
-          {totalQuestions.slice(0, 100).map((q, idx) => {
+          {(showAllNavigator ? totalQuestions : totalQuestions.slice(0, 100)).map((q, idx) => {
             const isCur = idx === current
             const isAns = !!revealed[idx]
             const isCor = answers[idx] && q.choices.find((c) => c.is_correct === 1)?.id === answers[idx]
@@ -522,7 +523,23 @@ export default function AllQuestionsMode() {
             )
           })}
           {totalQ > 100 && (
-            <span className="aqm-pal-more">+{totalQ - 100} more</span>
+            <button
+              type="button"
+              className="aqm-pal-more"
+              onClick={() => setShowAllNavigator((v) => !v)}
+              style={{
+                background: '#EFF6FF',
+                border: '1px solid #BFDBFE',
+                color: '#2563EB',
+                borderRadius: '8px',
+                padding: '4px 10px',
+                fontSize: '0.78rem',
+                fontWeight: 700,
+                cursor: 'pointer',
+              }}
+            >
+              {showAllNavigator ? 'Show less' : `+${totalQ - 100} more (Show all)`}
+            </button>
           )}
         </div>
       </div>
