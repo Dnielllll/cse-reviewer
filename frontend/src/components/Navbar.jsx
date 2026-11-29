@@ -109,28 +109,28 @@ export default function Navbar() {
 
       {/* Mobile Fixed Bottom Navigation Bar */}
       <nav className="mobile-bottom-bar hide-desktop" aria-label="Mobile Navigation" style={{ outline: 'none' }}>
-        <Link to="/" className={`bottom-nav-item ${isHome ? 'active' : ''}`}>
+        <Link to="/" className={`bottom-nav-item ${isHome ? 'active' : ''}`} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
           <div className="bottom-nav-icon">
             <HomeNavIcon active={isHome} />
           </div>
           <span className="bottom-nav-label">Home</span>
         </Link>
 
-        <Link to="/reviewers" className={`bottom-nav-item ${isReviewers ? 'active' : ''}`}>
+        <Link to="/reviewers" className={`bottom-nav-item ${isReviewers ? 'active' : ''}`} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
           <div className="bottom-nav-icon">
             <ReviewersNavIcon active={isReviewers} />
           </div>
           <span className="bottom-nav-label">Reviewers</span>
         </Link>
 
-        <Link to="/history" className={`bottom-nav-item ${isHistory ? 'active' : ''}`}>
+        <Link to="/history" className={`bottom-nav-item ${isHistory ? 'active' : ''}`} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
           <div className="bottom-nav-icon">
             <HistoryNavIcon active={isHistory} />
           </div>
           <span className="bottom-nav-label">Past Exams</span>
         </Link>
 
-        <Link to="/about" className={`bottom-nav-item ${isAbout ? 'active' : ''}`}>
+        <Link to="/about" className={`bottom-nav-item ${isAbout ? 'active' : ''}`} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
           <div className="bottom-nav-icon">
             <AboutNavIcon active={isAbout} />
           </div>
