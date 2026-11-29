@@ -51,6 +51,18 @@ const FAQS = [
     a: 'Yes. All exam attempts, weakest-subject analytics, bookmarks, and scratchpad notes are safely saved in your browser’s local storage. Your data stays on your device and is never uploaded to any remote server.'
   },
   {
+    q: 'What is the eye icon next to each answer choice?',
+    a: 'That is the Choice Elimination tool. Clicking the eye icon crosses out (strikethroughs) an option you want to rule out while thinking, and clicking it again restores the choice.'
+  },
+  {
+    q: 'How do Bookmarks, Scratchpad, and Study Streaks work?',
+    a: 'You can bookmark difficult questions to review them later in Bookmarks mode, jot down formulas or notes in the auto-saved Study Scratchpad, and build a daily Study Streak (shown in the top navigation bar) whenever you practice or submit an exam.'
+  },
+  {
+    q: 'How does the Weakest Subject Performance Breakdown work?',
+    a: 'In Past Exams, the system automatically calculates your average accuracy per subject across all recorded attempts and highlights which subject to focus on next.'
+  },
+  {
     q: 'Is this website affiliated with the Civil Service Commission (CSC)?',
     a: 'No. Civil Service Reviewer Hub is an independent educational reviewer created for self-study and practice. It is not affiliated with, sponsored by, or endorsed by the Civil Service Commission of the Philippines.'
   }
