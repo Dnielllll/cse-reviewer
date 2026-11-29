@@ -92,8 +92,8 @@ export default function AnimatedOwlMascot({ className = '', style = {} }) {
             <img
               src="/assets/owl/head parts.png"
               alt="Civil Service Owl Mascot"
-              className={`owl-layer owl-face ${showSmileFace ? 'owl-face-hidden' : ''}`}
-              style={{ zIndex: 3 }}
+              className="owl-layer owl-face"
+              style={{ zIndex: 2 }}
               draggable={false}
             />
             <img
@@ -189,7 +189,7 @@ export default function AnimatedOwlMascot({ className = '', style = {} }) {
         }
         .owl-face {
           opacity: 1;
-          transition: opacity 0.08s ease;
+          will-change: opacity;
         }
         .owl-face-hidden {
           opacity: 0;
