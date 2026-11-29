@@ -214,7 +214,7 @@ export default function Navbar() {
           border-radius: var(--radius-full);
           font-size: 0.8rem;
           font-weight: 700;
-          margin-left: 8px;
+          margin-left: 20px;
           white-space: nowrap;
         }
         .nav-streak-pill.active {
