@@ -3758,119 +3758,119 @@
     {
       "id": 386,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: No one (A) were (B) happy about (C) the Mindanao crisis. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: No one (A) were (B) happy about (C) the Mindanao crisis. (D)",
       "explanation": "Subject-Verb Agreement: 'No one' is a singular indefinite pronoun, so it requires the singular past-tense verb 'was' instead of the plural verb 'were'.",
       "difficulty": "medium"
     },
     {
       "id": 387,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: The Cabinet (A) regularly (B) meet (C) once a week. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: The Cabinet (A) regularly (B) meet (C) once a week. (D)",
       "explanation": "Collective Noun Agreement: When acting as a single official body ('once a week'), the collective noun 'The Cabinet' takes the singular verb 'meets' rather than 'meet'.",
       "difficulty": "medium"
     },
     {
       "id": 388,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: Both the Senators (A) and the Congressmen (B) legislates (C) national laws. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Both the Senators (A) and the Congressmen (B) legislates (C) national laws. (D)",
       "explanation": "Compound Subject Rule: Subjects joined by 'both... and' are always plural and require the plural base verb 'legislate' without the '-s' ending.",
       "difficulty": "medium"
     },
     {
       "id": 389,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: The Philippine government (A) have (B) three branches of power: executive, legislative, and (C) judicial. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: The Philippine government (A) have (B) three branches of power: executive, legislative, and (C) judicial. (D)",
       "explanation": "Subject-Verb Agreement: 'The Philippine government' is a singular noun phrase, so it must take the singular verb 'has' instead of 'have'.",
       "difficulty": "medium"
     },
     {
       "id": 390,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: Some historians (A) contests (B) the exact origin (C) of the Filipino flag. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Some historians (A) contests (B) the exact origin (C) of the Filipino flag. (D)",
       "explanation": "Subject-Verb Agreement: 'Some historians' is plural, so it must use the plural verb 'contest' rather than the singular verb 'contests'.",
       "difficulty": "medium"
     },
     {
       "id": 391,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: Either Prof. Agoncillo or (A) Dr. Zaide (B) affirm (C) the history of our flag. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Either Prof. Agoncillo or (A) Dr. Zaide (B) affirm (C) the history of our flag. (D)",
       "explanation": "Either/Or Proximity Rule: When singular subjects are joined by 'either... or', the verb must agree with the nearer subject ('Dr. Zaide'), requiring the singular verb 'affirms'.",
       "difficulty": "medium"
     },
     {
       "id": 392,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: The breaking news (A) are written (B) immediately to meet (C) the morning deadline. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: The breaking news (A) are written (B) immediately to meet (C) the morning deadline. (D)",
       "explanation": "Non-Count Noun Rule: 'News' ends in '-s' but is grammatically singular (uncountable). It requires the singular verb 'is written', not 'are written'.",
       "difficulty": "medium"
     },
     {
       "id": 393,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: Attempts (A) is made (B) to locate and restore (C) the original historical flag. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Attempts (A) is made (B) to locate and restore (C) the original historical flag. (D)",
       "explanation": "Subject-Verb Agreement: The plural subject 'Attempts' requires the plural auxiliary verb 'are made' instead of 'is made'.",
       "difficulty": "medium"
     },
     {
       "id": 394,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: If everybody (A) know how to read, (B) then books will never (C) cease to be useful. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: If everybody (A) know how to read, (B) then books will never (C) cease to be useful. (D)",
       "explanation": "Indefinite Pronoun Rule: 'Everybody' is always grammatically singular and requires the singular verb 'knows' ('If everybody knows how to read...').",
       "difficulty": "medium"
     },
     {
       "id": 395,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: Great literary works (A) enriches (B) the vocabulary (C) of their readers. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Great literary works (A) enriches (B) the vocabulary (C) of their readers. (D)",
       "explanation": "Subject-Verb Agreement: The plural subject 'Great literary works' requires the plural verb 'enrich' instead of 'enriches'.",
       "difficulty": "medium"
     },
     {
       "id": 396,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: One hundred fifty pesos (A) are (B) the average selling price (C) of one textbook. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: One hundred fifty pesos (A) are (B) the average selling price (C) of one textbook. (D)",
       "explanation": "Measurement & Money Rule: A fixed sum of money considered as a single total unit ('One hundred fifty pesos') takes the singular verb 'is', not 'are'.",
       "difficulty": "medium"
     },
     {
       "id": 397,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: One of the machines (A) in the printing press (B) weren't functioning (C) properly yesterday. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: One of the machines (A) in the printing press (B) weren't functioning (C) properly yesterday. (D)",
       "explanation": "Prepositional Phrase Rule: The core subject is singular 'One' (not 'machines'). Thus it requires the singular verb 'wasn't functioning'.",
       "difficulty": "medium"
     },
     {
       "id": 398,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: A number of books (A) is regularly donated (B) to public schools (C) every semester. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: A number of books (A) is regularly donated (B) to public schools (C) every semester. (D)",
       "explanation": "'A number of' vs 'The number of': The expression 'A number of' means 'several/many' and takes a plural verb ('are regularly donated'), whereas 'The number of' takes a singular verb.",
       "difficulty": "medium"
     },
     {
       "id": 399,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: The number of readers (A) continually (B) rise (C) each year. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: The number of readers (A) continually (B) rise (C) each year. (D)",
       "explanation": "'The number of' Rule: Unlike 'a number of', 'The number of + plural noun' refers to a single numerical total and takes the singular verb 'rises'.",
       "difficulty": "medium"
     },
     {
       "id": 400,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: Pol Medina (A) has drew (B) the famous comics (C) for many decades. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Pol Medina (A) has drew (B) the famous comics (C) for many decades. (D)",
       "explanation": "Verb Participle Rule: After the auxiliary 'has' (present perfect tense), you must use the past participle 'drawn' ('has drawn'), not the simple past 'drew'.",
       "difficulty": "medium"
     },
     {
       "id": 401,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: Neither the supervisor (A) nor her assistants (B) thinks (C) the memo is ready. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Neither the supervisor (A) nor her assistants (B) thinks (C) the memo is ready. (D)",
       "explanation": "Neither/Nor Proximity Rule: The verb agrees with the closer subject 'her assistants' (plural), so it should be 'think' rather than 'thinks'.",
       "difficulty": "medium"
     },
     {
       "id": 402,
       "topic_id": 73,
-      "question_text": "Identify the error in the sentence: Each computer (A) come with (B) a standard warranty (C) and user manual. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Each computer (A) come with (B) a standard warranty (C) and user manual. (D)",
       "explanation": "Distributive Determiner Rule: 'Each' is always singular, so 'Each computer' requires the singular verb 'comes with'.",
       "difficulty": "medium"
     },
@@ -5879,119 +5879,119 @@
     {
       "id": 689,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: No one (A) were (B) happy about (C) the Mindanao crisis. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: No one (A) were (B) happy about (C) the Mindanao crisis. (D)",
       "explanation": "Subject-Verb Agreement: 'No one' is a singular indefinite pronoun, so it requires the singular past-tense verb 'was' instead of the plural verb 'were'.",
       "difficulty": "medium"
     },
     {
       "id": 690,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: The Cabinet (A) regularly (B) meet (C) once a week. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: The Cabinet (A) regularly (B) meet (C) once a week. (D)",
       "explanation": "Collective Noun Agreement: When acting as a single official body ('once a week'), the collective noun 'The Cabinet' takes the singular verb 'meets' rather than 'meet'.",
       "difficulty": "medium"
     },
     {
       "id": 691,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: Both the Senators (A) and the Congressmen (B) legislates (C) national laws. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Both the Senators (A) and the Congressmen (B) legislates (C) national laws. (D)",
       "explanation": "Compound Subject Rule: Subjects joined by 'both... and' are always plural and require the plural base verb 'legislate' without the '-s' ending.",
       "difficulty": "medium"
     },
     {
       "id": 692,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: The Philippine government (A) have (B) three branches of power: executive, legislative, and (C) judicial. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: The Philippine government (A) have (B) three branches of power: executive, legislative, and (C) judicial. (D)",
       "explanation": "Subject-Verb Agreement: 'The Philippine government' is a singular noun phrase, so it must take the singular verb 'has' instead of 'have'.",
       "difficulty": "medium"
     },
     {
       "id": 693,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: Some historians (A) contests (B) the exact origin (C) of the Filipino flag. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Some historians (A) contests (B) the exact origin (C) of the Filipino flag. (D)",
       "explanation": "Subject-Verb Agreement: 'Some historians' is plural, so it must use the plural verb 'contest' rather than the singular verb 'contests'.",
       "difficulty": "medium"
     },
     {
       "id": 694,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: Either Prof. Agoncillo or (A) Dr. Zaide (B) affirm (C) the history of our flag. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Either Prof. Agoncillo or (A) Dr. Zaide (B) affirm (C) the history of our flag. (D)",
       "explanation": "Either/Or Proximity Rule: When singular subjects are joined by 'either... or', the verb must agree with the nearer subject ('Dr. Zaide'), requiring the singular verb 'affirms'.",
       "difficulty": "medium"
     },
     {
       "id": 695,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: The breaking news (A) are written (B) immediately to meet (C) the morning deadline. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: The breaking news (A) are written (B) immediately to meet (C) the morning deadline. (D)",
       "explanation": "Non-Count Noun Rule: 'News' ends in '-s' but is grammatically singular (uncountable). It requires the singular verb 'is written', not 'are written'.",
       "difficulty": "medium"
     },
     {
       "id": 696,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: Attempts (A) is made (B) to locate and restore (C) the original historical flag. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Attempts (A) is made (B) to locate and restore (C) the original historical flag. (D)",
       "explanation": "Subject-Verb Agreement: The plural subject 'Attempts' requires the plural auxiliary verb 'are made' instead of 'is made'.",
       "difficulty": "medium"
     },
     {
       "id": 697,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: If everybody (A) know how to read, (B) then books will never (C) cease to be useful. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: If everybody (A) know how to read, (B) then books will never (C) cease to be useful. (D)",
       "explanation": "Indefinite Pronoun Rule: 'Everybody' is always grammatically singular and requires the singular verb 'knows' ('If everybody knows how to read...').",
       "difficulty": "medium"
     },
     {
       "id": 698,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: Great literary works (A) enriches (B) the vocabulary (C) of their readers. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Great literary works (A) enriches (B) the vocabulary (C) of their readers. (D)",
       "explanation": "Subject-Verb Agreement: The plural subject 'Great literary works' requires the plural verb 'enrich' instead of 'enriches'.",
       "difficulty": "medium"
     },
     {
       "id": 699,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: One hundred fifty pesos (A) are (B) the average selling price (C) of one textbook. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: One hundred fifty pesos (A) are (B) the average selling price (C) of one textbook. (D)",
       "explanation": "Measurement & Money Rule: A fixed sum of money considered as a single total unit ('One hundred fifty pesos') takes the singular verb 'is', not 'are'.",
       "difficulty": "medium"
     },
     {
       "id": 700,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: One of the machines (A) in the printing press (B) weren't functioning (C) properly yesterday. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: One of the machines (A) in the printing press (B) weren't functioning (C) properly yesterday. (D)",
       "explanation": "Prepositional Phrase Rule: The core subject is singular 'One' (not 'machines'). Thus it requires the singular verb 'wasn't functioning'.",
       "difficulty": "medium"
     },
     {
       "id": 701,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: A number of books (A) is regularly donated (B) to public schools (C) every semester. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: A number of books (A) is regularly donated (B) to public schools (C) every semester. (D)",
       "explanation": "'A number of' vs 'The number of': The expression 'A number of' means 'several/many' and takes a plural verb ('are regularly donated'), whereas 'The number of' takes a singular verb.",
       "difficulty": "medium"
     },
     {
       "id": 702,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: The number of readers (A) continually (B) rise (C) each year. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: The number of readers (A) continually (B) rise (C) each year. (D)",
       "explanation": "'The number of' Rule: Unlike 'a number of', 'The number of + plural noun' refers to a single numerical total and takes the singular verb 'rises'.",
       "difficulty": "medium"
     },
     {
       "id": 703,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: Pol Medina (A) has drew (B) the famous comics (C) for many decades. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Pol Medina (A) has drew (B) the famous comics (C) for many decades. (D)",
       "explanation": "Verb Participle Rule: After the auxiliary 'has' (present perfect tense), you must use the past participle 'drawn' ('has drawn'), not the simple past 'drew'.",
       "difficulty": "medium"
     },
     {
       "id": 704,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: Neither the supervisor (A) nor her assistants (B) thinks (C) the memo is ready. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Neither the supervisor (A) nor her assistants (B) thinks (C) the memo is ready. (D)",
       "explanation": "Neither/Nor Proximity Rule: The verb agrees with the closer subject 'her assistants' (plural), so it should be 'think' rather than 'thinks'.",
       "difficulty": "medium"
     },
     {
       "id": 705,
       "topic_id": 92,
-      "question_text": "Identify the error in the sentence: Each computer (A) come with (B) a standard warranty (C) and user manual. (D) No error (E)",
+      "question_text": "Identify the error in the sentence: Each computer (A) come with (B) a standard warranty (C) and user manual. (D)",
       "explanation": "Distributive Determiner Rule: 'Each' is always singular, so 'Each computer' requires the singular verb 'comes with'.",
       "difficulty": "medium"
     },
@@ -16711,12 +16711,6 @@
       "is_correct": 0
     },
     {
-      "id": 1545,
-      "question_id": 386,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 1546,
       "question_id": 387,
       "choice_text": "The Cabinet",
@@ -16738,12 +16732,6 @@
       "id": 1549,
       "question_id": 387,
       "choice_text": "once a week",
-      "is_correct": 0
-    },
-    {
-      "id": 1550,
-      "question_id": 387,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -16771,12 +16759,6 @@
       "is_correct": 0
     },
     {
-      "id": 1555,
-      "question_id": 388,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 1556,
       "question_id": 389,
       "choice_text": "The Philippine government",
@@ -16798,12 +16780,6 @@
       "id": 1559,
       "question_id": 389,
       "choice_text": "three branches of power",
-      "is_correct": 0
-    },
-    {
-      "id": 1560,
-      "question_id": 389,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -16831,12 +16807,6 @@
       "is_correct": 0
     },
     {
-      "id": 1565,
-      "question_id": 390,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 1566,
       "question_id": 391,
       "choice_text": "Either Prof. Agoncillo or",
@@ -16858,12 +16828,6 @@
       "id": 1569,
       "question_id": 391,
       "choice_text": "the history of our flag",
-      "is_correct": 0
-    },
-    {
-      "id": 1570,
-      "question_id": 391,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -16891,12 +16855,6 @@
       "is_correct": 0
     },
     {
-      "id": 1575,
-      "question_id": 392,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 1576,
       "question_id": 393,
       "choice_text": "Attempts",
@@ -16918,12 +16876,6 @@
       "id": 1579,
       "question_id": 393,
       "choice_text": "the original historical flag",
-      "is_correct": 0
-    },
-    {
-      "id": 1580,
-      "question_id": 393,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -16951,12 +16903,6 @@
       "is_correct": 0
     },
     {
-      "id": 1585,
-      "question_id": 394,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 1586,
       "question_id": 395,
       "choice_text": "Great literary works",
@@ -16978,12 +16924,6 @@
       "id": 1589,
       "question_id": 395,
       "choice_text": "of their readers",
-      "is_correct": 0
-    },
-    {
-      "id": 1590,
-      "question_id": 395,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -17011,12 +16951,6 @@
       "is_correct": 0
     },
     {
-      "id": 1595,
-      "question_id": 396,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 1596,
       "question_id": 397,
       "choice_text": "One of the machines",
@@ -17038,12 +16972,6 @@
       "id": 1599,
       "question_id": 397,
       "choice_text": "properly yesterday",
-      "is_correct": 0
-    },
-    {
-      "id": 1600,
-      "question_id": 397,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -17071,12 +16999,6 @@
       "is_correct": 0
     },
     {
-      "id": 1605,
-      "question_id": 398,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 1606,
       "question_id": 399,
       "choice_text": "The number of readers",
@@ -17098,12 +17020,6 @@
       "id": 1609,
       "question_id": 399,
       "choice_text": "each year",
-      "is_correct": 0
-    },
-    {
-      "id": 1610,
-      "question_id": 399,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -17131,12 +17047,6 @@
       "is_correct": 0
     },
     {
-      "id": 1615,
-      "question_id": 400,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 1616,
       "question_id": 401,
       "choice_text": "Neither the supervisor",
@@ -17161,12 +17071,6 @@
       "is_correct": 0
     },
     {
-      "id": 1620,
-      "question_id": 401,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 1621,
       "question_id": 402,
       "choice_text": "Each computer",
@@ -17188,12 +17092,6 @@
       "id": 1624,
       "question_id": 402,
       "choice_text": "and user manual",
-      "is_correct": 0
-    },
-    {
-      "id": 1625,
-      "question_id": 402,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -17461,12 +17359,6 @@
       "is_correct": 1
     },
     {
-      "id": 1670,
-      "question_id": 413,
-      "choice_text": "E",
-      "is_correct": 0
-    },
-    {
       "id": 1671,
       "question_id": 414,
       "choice_text": "A",
@@ -17488,12 +17380,6 @@
       "id": 1674,
       "question_id": 414,
       "choice_text": "D",
-      "is_correct": 0
-    },
-    {
-      "id": 1675,
-      "question_id": 414,
-      "choice_text": "E",
       "is_correct": 0
     },
     {
@@ -17521,12 +17407,6 @@
       "is_correct": 0
     },
     {
-      "id": 1680,
-      "question_id": 415,
-      "choice_text": "C-B-D-A-E-F",
-      "is_correct": 0
-    },
-    {
       "id": 1681,
       "question_id": 416,
       "choice_text": "A",
@@ -17551,12 +17431,6 @@
       "is_correct": 1
     },
     {
-      "id": 1685,
-      "question_id": 416,
-      "choice_text": "E",
-      "is_correct": 0
-    },
-    {
       "id": 1686,
       "question_id": 417,
       "choice_text": "A",
@@ -17578,12 +17452,6 @@
       "id": 1689,
       "question_id": 417,
       "choice_text": "D",
-      "is_correct": 0
-    },
-    {
-      "id": 1690,
-      "question_id": 417,
-      "choice_text": "E",
       "is_correct": 0
     },
     {
@@ -17611,12 +17479,6 @@
       "is_correct": 0
     },
     {
-      "id": 1695,
-      "question_id": 418,
-      "choice_text": "E",
-      "is_correct": 0
-    },
-    {
       "id": 1696,
       "question_id": 419,
       "choice_text": "A",
@@ -17638,12 +17500,6 @@
       "id": 1699,
       "question_id": 419,
       "choice_text": "D",
-      "is_correct": 0
-    },
-    {
-      "id": 1700,
-      "question_id": 419,
-      "choice_text": "E",
       "is_correct": 0
     },
     {
@@ -17671,12 +17527,6 @@
       "is_correct": 0
     },
     {
-      "id": 1705,
-      "question_id": 420,
-      "choice_text": "E",
-      "is_correct": 0
-    },
-    {
       "id": 1706,
       "question_id": 421,
       "choice_text": "A",
@@ -17698,12 +17548,6 @@
       "id": 1709,
       "question_id": 421,
       "choice_text": "D",
-      "is_correct": 0
-    },
-    {
-      "id": 1710,
-      "question_id": 421,
-      "choice_text": "E",
       "is_correct": 0
     },
     {
@@ -17729,12 +17573,6 @@
       "question_id": 422,
       "choice_text": "Taxes and Economic Progress",
       "is_correct": 1
-    },
-    {
-      "id": 1715,
-      "question_id": 422,
-      "choice_text": "Lend a Hand for Progress",
-      "is_correct": 0
     },
     {
       "id": 1716,
@@ -24145,12 +23983,6 @@
       "is_correct": 0
     },
     {
-      "id": 2784,
-      "question_id": 689,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 2785,
       "question_id": 690,
       "choice_text": "The Cabinet",
@@ -24172,12 +24004,6 @@
       "id": 2788,
       "question_id": 690,
       "choice_text": "once a week",
-      "is_correct": 0
-    },
-    {
-      "id": 2789,
-      "question_id": 690,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -24205,12 +24031,6 @@
       "is_correct": 0
     },
     {
-      "id": 2794,
-      "question_id": 691,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 2795,
       "question_id": 692,
       "choice_text": "The Philippine government",
@@ -24232,12 +24052,6 @@
       "id": 2798,
       "question_id": 692,
       "choice_text": "three branches of power",
-      "is_correct": 0
-    },
-    {
-      "id": 2799,
-      "question_id": 692,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -24265,12 +24079,6 @@
       "is_correct": 0
     },
     {
-      "id": 2804,
-      "question_id": 693,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 2805,
       "question_id": 694,
       "choice_text": "Either Prof. Agoncillo or",
@@ -24292,12 +24100,6 @@
       "id": 2808,
       "question_id": 694,
       "choice_text": "the history of our flag",
-      "is_correct": 0
-    },
-    {
-      "id": 2809,
-      "question_id": 694,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -24325,12 +24127,6 @@
       "is_correct": 0
     },
     {
-      "id": 2814,
-      "question_id": 695,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 2815,
       "question_id": 696,
       "choice_text": "Attempts",
@@ -24352,12 +24148,6 @@
       "id": 2818,
       "question_id": 696,
       "choice_text": "the original historical flag",
-      "is_correct": 0
-    },
-    {
-      "id": 2819,
-      "question_id": 696,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -24385,12 +24175,6 @@
       "is_correct": 0
     },
     {
-      "id": 2824,
-      "question_id": 697,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 2825,
       "question_id": 698,
       "choice_text": "Great literary works",
@@ -24412,12 +24196,6 @@
       "id": 2828,
       "question_id": 698,
       "choice_text": "of their readers",
-      "is_correct": 0
-    },
-    {
-      "id": 2829,
-      "question_id": 698,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -24445,12 +24223,6 @@
       "is_correct": 0
     },
     {
-      "id": 2834,
-      "question_id": 699,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 2835,
       "question_id": 700,
       "choice_text": "One of the machines",
@@ -24472,12 +24244,6 @@
       "id": 2838,
       "question_id": 700,
       "choice_text": "properly yesterday",
-      "is_correct": 0
-    },
-    {
-      "id": 2839,
-      "question_id": 700,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -24505,12 +24271,6 @@
       "is_correct": 0
     },
     {
-      "id": 2844,
-      "question_id": 701,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 2845,
       "question_id": 702,
       "choice_text": "The number of readers",
@@ -24532,12 +24292,6 @@
       "id": 2848,
       "question_id": 702,
       "choice_text": "each year",
-      "is_correct": 0
-    },
-    {
-      "id": 2849,
-      "question_id": 702,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -24565,12 +24319,6 @@
       "is_correct": 0
     },
     {
-      "id": 2854,
-      "question_id": 703,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 2855,
       "question_id": 704,
       "choice_text": "Neither the supervisor",
@@ -24595,12 +24343,6 @@
       "is_correct": 0
     },
     {
-      "id": 2859,
-      "question_id": 704,
-      "choice_text": "No error",
-      "is_correct": 0
-    },
-    {
       "id": 2860,
       "question_id": 705,
       "choice_text": "Each computer",
@@ -24622,12 +24364,6 @@
       "id": 2863,
       "question_id": 705,
       "choice_text": "and user manual",
-      "is_correct": 0
-    },
-    {
-      "id": 2864,
-      "question_id": 705,
-      "choice_text": "No error",
       "is_correct": 0
     },
     {
@@ -24895,12 +24631,6 @@
       "is_correct": 1
     },
     {
-      "id": 2909,
-      "question_id": 716,
-      "choice_text": "E",
-      "is_correct": 0
-    },
-    {
       "id": 2910,
       "question_id": 717,
       "choice_text": "A",
@@ -24922,12 +24652,6 @@
       "id": 2913,
       "question_id": 717,
       "choice_text": "D",
-      "is_correct": 0
-    },
-    {
-      "id": 2914,
-      "question_id": 717,
-      "choice_text": "E",
       "is_correct": 0
     },
     {
@@ -24955,12 +24679,6 @@
       "is_correct": 0
     },
     {
-      "id": 2919,
-      "question_id": 718,
-      "choice_text": "C-B-D-A-E-F",
-      "is_correct": 0
-    },
-    {
       "id": 2920,
       "question_id": 719,
       "choice_text": "A",
@@ -24985,12 +24703,6 @@
       "is_correct": 1
     },
     {
-      "id": 2924,
-      "question_id": 719,
-      "choice_text": "E",
-      "is_correct": 0
-    },
-    {
       "id": 2925,
       "question_id": 720,
       "choice_text": "A",
@@ -25012,12 +24724,6 @@
       "id": 2928,
       "question_id": 720,
       "choice_text": "D",
-      "is_correct": 0
-    },
-    {
-      "id": 2929,
-      "question_id": 720,
-      "choice_text": "E",
       "is_correct": 0
     },
     {
@@ -25045,12 +24751,6 @@
       "is_correct": 0
     },
     {
-      "id": 2934,
-      "question_id": 721,
-      "choice_text": "E",
-      "is_correct": 0
-    },
-    {
       "id": 2935,
       "question_id": 722,
       "choice_text": "A",
@@ -25072,12 +24772,6 @@
       "id": 2938,
       "question_id": 722,
       "choice_text": "D",
-      "is_correct": 0
-    },
-    {
-      "id": 2939,
-      "question_id": 722,
-      "choice_text": "E",
       "is_correct": 0
     },
     {
@@ -25105,12 +24799,6 @@
       "is_correct": 0
     },
     {
-      "id": 2944,
-      "question_id": 723,
-      "choice_text": "E",
-      "is_correct": 0
-    },
-    {
       "id": 2945,
       "question_id": 724,
       "choice_text": "A",
@@ -25132,12 +24820,6 @@
       "id": 2948,
       "question_id": 724,
       "choice_text": "D",
-      "is_correct": 0
-    },
-    {
-      "id": 2949,
-      "question_id": 724,
-      "choice_text": "E",
       "is_correct": 0
     },
     {
@@ -25163,12 +24845,6 @@
       "question_id": 725,
       "choice_text": "Taxes and Economic Progress",
       "is_correct": 1
-    },
-    {
-      "id": 2954,
-      "question_id": 725,
-      "choice_text": "Lend a Hand for Progress",
-      "is_correct": 0
     },
     {
       "id": 2955,

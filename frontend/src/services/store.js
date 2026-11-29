@@ -54,7 +54,7 @@ function setStored(key, val) {
 export const cseStore = {
   // ================= DATA INITIALIZATION =================
   init() {
-    const isLatest = localStorage.getItem(STORAGE_KEYS.VERSION) === '5.0'
+    const isLatest = localStorage.getItem(STORAGE_KEYS.VERSION) === '5.1'
     if (!isLatest || !localStorage.getItem(STORAGE_KEYS.EDITIONS)) {
       setStored(STORAGE_KEYS.EDITIONS, initialData.editions)
       setStored(STORAGE_KEYS.LEVELS, initialData.levels)
@@ -64,7 +64,7 @@ export const cseStore = {
       setStored(STORAGE_KEYS.QUESTIONS, initialData.questions)
       setStored(STORAGE_KEYS.CHOICES, initialData.choices)
       localStorage.removeItem(STORAGE_KEYS.ATTEMPTS)
-      localStorage.setItem(STORAGE_KEYS.VERSION, '5.0')
+      localStorage.setItem(STORAGE_KEYS.VERSION, '5.1')
     }
   },
 
