@@ -146,7 +146,7 @@ export default function LevelSelection() {
         }
         .levels-grid {
           display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
           gap: 28px;
           max-width: 960px;
           margin: 0 auto;
