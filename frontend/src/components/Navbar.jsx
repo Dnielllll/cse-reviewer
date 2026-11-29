@@ -148,8 +148,9 @@ export default function Navbar() {
         .nav-content {
           display: flex;
           align-items: center;
-          justify-content: space-between;
+          justify-content: flex-start;
           height: 64px;
+          gap: 0;
         }
         .brand-logo {
           display: flex;
@@ -182,6 +183,8 @@ export default function Navbar() {
           display: flex;
           align-items: center;
           gap: 4px;
+          flex: 1;
+          justify-content: flex-end;
         }
         .nav-btn {
           display: flex;
@@ -214,7 +217,7 @@ export default function Navbar() {
           border-radius: var(--radius-full);
           font-size: 0.8rem;
           font-weight: 700;
-          margin-left: 20px;
+          margin-left: 16px;
           white-space: nowrap;
         }
         .nav-streak-pill.active {
