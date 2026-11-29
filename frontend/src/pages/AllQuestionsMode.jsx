@@ -39,6 +39,7 @@ export default function AllQuestionsMode() {
   const [copyFeedback, setCopyFeedback] = useState(false)
   const [filterBookmarkedOnly, setFilterBookmarkedOnly] = useState(() => searchParams.get('bookmarks') === 'true')
   const [showAllNavigator, setShowAllNavigator] = useState(false)
+  const [searchQuery, setSearchQuery] = useState('')
 
   useEffect(() => {
     if (searchParams.get('bookmarks') === 'true') {
@@ -53,9 +54,16 @@ export default function AllQuestionsMode() {
     setLoading(false)
   }, [levelId])
 
-  const totalQuestions = filterBookmarkedOnly
-    ? questions.filter((q) => bookmarkedIds.includes(q.id))
-    : questions
+  const totalQuestions = questions.filter((q) => {
+    if (filterBookmarkedOnly && !bookmarkedIds.includes(q.id)) return false
+    if (searchQuery.trim()) {
+      const kw = searchQuery.trim().toLowerCase()
+      const inQ = q.question_text?.toLowerCase().includes(kw)
+      const inExp = q.explanation?.toLowerCase().includes(kw)
+      if (!inQ && !inExp) return false
+    }
+    return true
+  })
 
   const totalQ = totalQuestions.length
   const question = totalQuestions[current] || totalQuestions[0]
@@ -327,6 +335,30 @@ export default function AllQuestionsMode() {
         <button className="btn btn-secondary aqm-finish-btn" onClick={handleFinish}>
           Finish &amp; Score
         </button>
+      </div>
+
+      {/* Search Bar */}
+      <div style={{ marginBottom: '16px' }}>
+        <input
+          type="text"
+          value={searchQuery}
+          onChange={(e) => {
+            setSearchQuery(e.target.value)
+            setCurrent(0)
+          }}
+          placeholder="Search questions by keyword or topic (e.g., RA 6713, percentage, synonym)..."
+          style={{
+            width: '100%',
+            padding: '10px 14px',
+            borderRadius: '12px',
+            border: '1px solid #E2E8F0',
+            background: '#FFFFFF',
+            fontSize: '0.875rem',
+            color: '#0F172A',
+            outline: 'none',
+            boxShadow: '0 1px 4px rgba(15, 23, 42, 0.04)',
+          }}
+        />
       </div>
 
       {/* Progress */}
