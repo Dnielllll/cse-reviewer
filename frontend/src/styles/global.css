@@ -529,3 +529,66 @@ body {
   overflow-x: hidden;
   max-width: 100%;
 }
+
+/* ===== MICRO-ANIMATIONS (Answer Feedback, Shimmer, Tactile Press, Bookmark Pop) ===== */
+@keyframes answerPop {
+  0%   { transform: scale(1); }
+  45%  { transform: scale(1.018); }
+  100% { transform: scale(1); }
+}
+
+@keyframes answerShake {
+  0%, 100% { transform: translateX(0); }
+  20%      { transform: translateX(-5px); }
+  40%      { transform: translateX(5px); }
+  60%      { transform: translateX(-3px); }
+  80%      { transform: translateX(3px); }
+}
+
+@keyframes bookmarkPop {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.14); }
+  100% { transform: scale(1); }
+}
+
+@keyframes progressShimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes timerUrgencyPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.35); }
+  50%      { box-shadow: 0 0 0 6px rgba(220, 38, 38, 0); }
+}
+
+.pm-choice.correct,
+.aqm-choice.correct {
+  animation: answerPop 0.32s ease-out;
+}
+
+.pm-choice.wrong,
+.aqm-choice.wrong {
+  animation: answerShake 0.36s ease-in-out;
+}
+
+.pm-bookmark-btn.bookmarked,
+.aqm-bookmark-btn.bookmarked {
+  animation: bookmarkPop 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.pm-progress-fill,
+.aqm-progress-fill {
+  background-size: 200% 100%;
+  animation: progressShimmer 2.8s linear infinite;
+}
+
+.timer-urgent,
+.timer-warning {
+  animation: timerUrgencyPulse 1.6s ease-in-out infinite;
+}
+
+.btn:active,
+.pm-choice.idle:active,
+.aqm-choice.idle:active {
+  transform: scale(0.98);
+}
