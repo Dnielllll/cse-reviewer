@@ -77,7 +77,7 @@ export default function Navbar() {
             </div>
           </Link>
 
-          {/* Desktop Navigation Links + Streak */}
+          {/* Desktop Navigation Links (centered) */}
           <div className="nav-items hide-mobile">
             {NAV_LINKS.map((link) => {
               const isActive = location.pathname === link.path
@@ -91,10 +91,12 @@ export default function Navbar() {
                 </Link>
               )
             })}
-            <div className={`nav-streak-pill ${streak.studiedToday ? 'active' : ''}`} title={`Best: ${streak.longestStreak} day(s)`}>
-              <span className="nav-streak-fire">{streak.currentStreak > 0 ? '🔥' : '⚡'}</span>
-              <span>{streak.currentStreak > 0 ? `${streak.currentStreak}d Streak` : '0d Streak'}</span>
-            </div>
+          </div>
+
+          {/* Desktop Streak pill — separate far-right element */}
+          <div className={`nav-streak-pill hide-mobile ${streak.studiedToday ? 'active' : ''}`} title={`Best: ${streak.longestStreak} day(s)`}>
+            <span className="nav-streak-fire">{streak.currentStreak > 0 ? '🔥' : '⚡'}</span>
+            <span>{streak.currentStreak > 0 ? `${streak.currentStreak}d Streak` : '0d Streak'}</span>
           </div>
 
           {/* Mobile Top Right Streak */}
@@ -148,7 +150,7 @@ export default function Navbar() {
         .nav-content {
           display: flex;
           align-items: center;
-          justify-content: flex-start;
+          justify-content: space-between;
           height: 64px;
           gap: 0;
         }
@@ -183,8 +185,6 @@ export default function Navbar() {
           display: flex;
           align-items: center;
           gap: 4px;
-          flex: 1;
-          justify-content: flex-end;
         }
         .nav-btn {
           display: flex;
@@ -217,7 +217,7 @@ export default function Navbar() {
           border-radius: var(--radius-full);
           font-size: 0.8rem;
           font-weight: 700;
-          margin-left: 16px;
+          margin-left: 0;
           white-space: nowrap;
         }
         .nav-streak-pill.active {
