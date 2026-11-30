@@ -1,10 +1,11 @@
 {
-  "name": "cse-reviewer-hub",
+  "name": "cse-reviewer",
   "version": "1.0.0",
-  "description": "Civil Service Reviewer Hub - Online Examination Platform",
+  "private": true,
   "scripts": {
     "dev": "npm --prefix frontend run dev",
     "build": "npm --prefix frontend run build",
-    "preview": "npm --prefix frontend run preview"
+    "preview": "npm --prefix frontend run preview",
+    "lint": "npm --prefix frontend run lint"
   }
 }
