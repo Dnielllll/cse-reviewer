@@ -45,9 +45,13 @@ function StatsCounter() {
   const ref = useRef(null)
   const [visible, setVisible] = useState(false)
   useEffect(() => {
-    const obs = new IntersectionObserver(([e]) => { if (e.isIntersecting) setVisible(true) }, { threshold: 0.3 })
+    const obs = new IntersectionObserver(([e]) => { if (e.isIntersecting) setVisible(true) }, { threshold: 0.05 })
     if (ref.current) obs.observe(ref.current)
-    return () => obs.disconnect()
+    const fallback = setTimeout(() => setVisible(true), 250)
+    return () => {
+      obs.disconnect()
+      clearTimeout(fallback)
+    }
   }, [])
   const q = useCountUp(912, 1600, visible)
   const r = useCountUp(3, 900, visible)
@@ -899,27 +903,38 @@ export default function LandingPage() {
           .hide-mobile { display: none !important; }
 
           .hero-stats-bar {
-            padding: 16px 12px;
-            gap: 0;
-            border-radius: 14px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            padding: 14px;
+            border-radius: 16px;
+            margin-bottom: 18px;
           }
-          .hero-stat-num { font-size: 1.35rem; }
-          .hero-stat-label { font-size: 0.65rem; }
-          .hero-stat-divider { margin: 0 8px; height: 32px; }
+          .hero-stat-item {
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 12px;
+            padding: 12px 8px;
+          }
+          .hero-stat-num { font-size: 1.45rem; }
+          .hero-stat-label { font-size: 0.68rem; }
+          .hero-stat-divider { display: none; }
 
           .hero-section {
-            padding: 24px 0 20px;
+            padding: 16px 0 22px;
           }
 
           .hero-top-row {
             flex-direction: column;
             align-items: stretch;
             gap: 0;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
           }
 
           .hero-content {
             max-width: 100%;
+            width: 100%;
+            min-width: 0;
             display: flex;
             flex-direction: column;
             align-items: stretch;
@@ -930,8 +945,9 @@ export default function LandingPage() {
             flex-direction: row !important;
             align-items: center !important;
             justify-content: space-between !important;
-            gap: 12px;
+            gap: 10px;
             width: 100%;
+            min-width: 0;
           }
 
           .hero-text-col {
@@ -943,6 +959,7 @@ export default function LandingPage() {
             font-size: 0.6875rem;
             padding: 3px 10px;
             margin-bottom: 6px;
+            max-width: 100%;
           }
 
           .hero-headline {
@@ -959,11 +976,18 @@ export default function LandingPage() {
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
+            width: 124px;
+            max-width: 34vw;
+          }
+
+          .hero-animated-mascot-mobile {
+            width: 124px;
+            max-width: 100%;
           }
 
           .hero-owl-img-mobile {
-            width: 165px;
-            max-width: 44vw;
+            width: 124px;
+            max-width: 100%;
             height: auto;
             object-fit: contain;
             filter: drop-shadow(0 8px 24px rgba(37, 99, 235, 0.22));
@@ -976,24 +1000,35 @@ export default function LandingPage() {
           }
 
           .hero-subtext {
-            font-size: 0.85rem;
+            font-size: 0.875rem;
             line-height: 1.55;
             margin-top: 12px;
-            margin-bottom: 18px;
+            margin-bottom: 16px;
             max-width: 100%;
             text-align: left;
           }
 
           .hero-cta-group {
-            flex-direction: column;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
             width: 100%;
             gap: 10px;
           }
 
-          .hero-btn-primary, .hero-btn-outline {
+          .hero-btn-primary {
+            grid-column: 1 / -1;
             width: 100%;
             justify-content: center;
             text-align: center;
+            padding: 13px 18px;
+          }
+
+          .hero-btn-outline {
+            width: 100%;
+            justify-content: center;
+            text-align: center;
+            padding: 10px 10px;
+            font-size: 0.84rem;
           }
 
           .study-card-container {
@@ -1006,12 +1041,20 @@ export default function LandingPage() {
             gap: 10px;
           }
 
-          .section-heading { font-size: 1.5rem; }
-          .study-modes-grid { grid-template-columns: 1fr; gap: 16px; }
-          .pillars-grid { grid-template-columns: 1fr; }
-          .syllabus-columns { grid-template-columns: 1fr; }
-          .syllabus-card { padding: 18px; }
+          .study-mini-card {
+            padding: 12px 14px;
+          }
+
+          .section-heading { font-size: 1.45rem; }
+          .study-modes-grid { grid-template-columns: 1fr; gap: 14px; }
+          .mode-card { padding: 20px 18px; border-radius: 16px; }
+          .pillars-grid { grid-template-columns: 1fr; gap: 12px; }
+          .pillar-card { padding: 18px; }
+          .syllabus-columns { grid-template-columns: 1fr; gap: 14px; }
+          .syllabus-card { padding: 18px; border-radius: 16px; }
+          .syllabus-box { padding: 16px; }
           .section-spacing { padding-top: 28px; padding-bottom: 28px; }
+          .pillars-section { padding: 32px 0; }
         }
       `}</style>
     </div>

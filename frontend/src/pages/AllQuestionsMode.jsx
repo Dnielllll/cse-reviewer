@@ -1170,4 +1170,19 @@ const allStyles = `
   .aqm-retake-btn:hover {
     background: #D97706;
   }
+
+  @media (max-width: 640px) {
+    .aqm-page { padding-top: 16px; padding-bottom: 72px; }
+    .aqm-topbar { margin-bottom: 14px; gap: 10px; }
+    .aqm-progress-wrap { padding: 12px 14px; margin-bottom: 14px; }
+    .aqm-question-card { padding: 18px 16px; border-radius: 14px; margin-bottom: 14px; }
+    .aqm-q-text { font-size: 1rem; margin-bottom: 18px; }
+    .aqm-choice { padding: 12px 14px; font-size: 0.875rem; gap: 10px; }
+    .aqm-explanation { padding: 16px; }
+    .aqm-nav-row { gap: 10px; margin-bottom: 16px; }
+    .aqm-nav-btn { flex: 1; justify-content: center; padding: 11px 12px; font-size: 0.875rem; }
+    .aqm-palette-card { padding: 16px; }
+    .aqm-result-card { padding: 32px 20px; margin: 20px auto; }
+    .aqm-result-actions .btn { min-width: 0; width: 100%; }
+  }
 `

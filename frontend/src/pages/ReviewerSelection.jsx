@@ -225,8 +225,8 @@ export default function ReviewerSelection() {
 
         .reviewers-cards-grid {
           display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-          gap: 28px;
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+          gap: 24px;
         }
 
         .reviewer-edition-card {
@@ -405,19 +405,19 @@ export default function ReviewerSelection() {
 
         @media (max-width: 640px) {
           .reviewers-page-wrapper {
-            padding: 20px 0 48px;
+            padding: 16px 0 48px;
           }
           .peeking-owl-container {
-            top: 2px;
+            top: 4px;
             right: 0px;
           }
           .peeking-owl-img {
-            width: 165px;
-            max-width: 44vw;
+            width: 120px;
+            max-width: 34vw;
           }
           .reviewers-top-header {
-            padding-right: 155px;
-            margin-bottom: 20px;
+            padding-right: 122px;
+            margin-bottom: 18px;
           }
           .step-pill {
             font-size: 0.70rem;
@@ -433,8 +433,14 @@ export default function ReviewerSelection() {
             font-size: 0.82rem;
             line-height: 1.45;
           }
-          .reviewer-edition-card {
-            padding: 22px;
+          .reviewers-cards-grid {
+            gap: 18px;
+          }
+          .card-cover-banner {
+            padding: 16px 18px;
+          }
+          .card-body-inner {
+            padding: 18px 18px 22px;
           }
           .card-edition-title {
             font-size: 1.15rem;

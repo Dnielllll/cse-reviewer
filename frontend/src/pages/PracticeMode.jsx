@@ -1103,4 +1103,24 @@ const resultStyles = `
   .pm-retake-btn:hover {
     background: #D97706;
   }
+
+  @media (max-width: 640px) {
+    .pm-page { padding-top: 16px; padding-bottom: 72px; }
+    .pm-header { margin-bottom: 14px; }
+    .pm-progress-wrap {
+      flex-wrap: wrap;
+      padding: 12px 14px;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .pm-progress-info { min-width: 0; flex: 1; }
+    .pm-progress-bar { order: 3; flex: 1 0 100%; }
+    .pm-question-card { padding: 18px 16px; border-radius: 14px; }
+    .pm-q-text { font-size: 1rem; margin-bottom: 18px; }
+    .pm-choice { padding: 12px 14px; font-size: 0.875rem; gap: 10px; }
+    .pm-explanation { padding: 16px; }
+    .pm-next-btn { width: 100%; justify-content: center; }
+    .pm-result-card { padding: 32px 20px; margin: 20px auto; }
+    .pm-result-actions .btn { min-width: 0; width: 100%; }
+  }
 `

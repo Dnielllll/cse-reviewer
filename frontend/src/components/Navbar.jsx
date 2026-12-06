@@ -152,13 +152,15 @@ export default function Navbar() {
           align-items: center;
           justify-content: space-between;
           height: 64px;
-          gap: 0;
+          gap: 10px;
+          min-width: 0;
         }
         .brand-logo {
           display: flex;
           align-items: center;
           gap: 10px;
           text-decoration: none;
+          min-width: 0;
         }
         .brand-icon {
           width: 36px;
@@ -341,7 +343,9 @@ export default function Navbar() {
             gap: 3px;
             text-decoration: none;
             color: #64748B;
-            padding: 6px 0;
+            padding: 6px 4px;
+            margin: 4px 4px;
+            border-radius: 12px;
             transition: all 0.15s ease;
             position: relative;
             outline: none;
@@ -364,6 +368,7 @@ export default function Navbar() {
 
           .bottom-nav-item.active {
             color: #2563EB;
+            background: #EFF6FF;
           }
 
           .bottom-nav-item.active .bottom-nav-label {
@@ -376,13 +381,7 @@ export default function Navbar() {
           }
 
           .bottom-nav-item.active::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            width: 24px;
-            height: 3px;
-            background: #2563EB;
-            border-radius: 9999px;
+            display: none;
           }
         }
       `}</style>

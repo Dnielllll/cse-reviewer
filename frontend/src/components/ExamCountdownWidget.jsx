@@ -225,13 +225,18 @@ export default function ExamCountdownWidget() {
           .exam-countdown-card {
             flex-direction: column;
             text-align: center;
-            padding: 14px 16px;
-            gap: 12px;
+            padding: 14px 14px;
+            gap: 10px;
+            border-radius: 16px;
+            margin-bottom: 18px;
           }
-          .countdown-info { align-items: center; }
-          .time-block { padding: 6px 8px; min-width: 48px; }
-          .time-digit { font-size: 1.1rem; }
-          .time-colon { margin-bottom: 10px; }
+          .countdown-info { align-items: center; width: 100%; }
+          .countdown-badge { font-size: 0.64rem; padding: 3px 9px; }
+          .countdown-title { font-size: 0.96rem; justify-content: center; }
+          .countdown-timer-grid { width: 100%; justify-content: center; gap: 5px; }
+          .time-block { flex: 1; min-width: 0; max-width: 72px; padding: 7px 4px; border-radius: 10px; }
+          .time-digit { font-size: 1.15rem; }
+          .time-colon { margin-bottom: 10px; font-size: 1.1rem; }
         }
       `}</style>
     </div>

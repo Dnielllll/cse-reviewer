@@ -486,6 +486,13 @@ export default function SubjectSelection() {
           border-color: #93C5FD;
           color: #1D4ED8;
         }
+        @media (max-width: 640px) {
+          .subjects-page { padding-top: 16px; padding-bottom: 64px; }
+          .hero-subject-card { padding: 20px 18px; border-radius: 16px; }
+          .hero-subj-title { font-size: 1.45rem; }
+          .subject-item-card { padding: 20px 18px; border-radius: 16px; }
+          .subjects-cards-grid { gap: 16px; }
+        }
       `}</style>
     </div>
   )
