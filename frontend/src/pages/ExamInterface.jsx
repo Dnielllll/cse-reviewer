@@ -515,7 +515,8 @@ export default function ExamInterface() {
           font-size: 0.9375rem;
           color: var(--color-text-main);
           line-height: 1.5;
-          flex-grow: 1;
+          flex: 1;
+          min-width: 0;
         }
         .choice-circle {
           width: 20px;
@@ -523,6 +524,7 @@ export default function ExamInterface() {
           border-radius: 50%;
           border: 2px solid var(--color-border);
           position: relative;
+          flex-shrink: 0;
         }
         .choice-tile.active .choice-circle {
           border-color: var(--color-secondary);
